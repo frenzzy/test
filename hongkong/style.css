@@ -17,6 +17,12 @@ h3{font-size:18px}
 .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:8px;z-index:50}.skip:focus{left:8px}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .hero{background:var(--hk);color:#fff;padding:28px 0 22px}
+.hero .wrap{position:relative}
+.langs{position:absolute;top:0;right:max(16px,env(safe-area-inset-right));display:flex;gap:2px;background:rgb(0 0 0/.18);border-radius:999px;padding:3px}
+.langs button{border:0;background:none;color:#fff;font:600 13px/1 inherit;letter-spacing:.02em;min-width:40px;min-height:32px;border-radius:999px;cursor:pointer;touch-action:manipulation}
+.langs button[aria-pressed=true]{background:#fff;color:var(--hk)}
+.langs button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.hero h1{padding-right:150px}
 .lead{margin:10px 0 0;max-width:68ch;font-size:17px}
 .facts{display:flex;flex-wrap:wrap;gap:8px 26px;margin:16px 0 0;font-size:15px}
 .facts div{display:flex;gap:6px}.facts dt{font-weight:700}.facts dd{margin:0}

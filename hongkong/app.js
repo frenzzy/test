@@ -2,9 +2,25 @@
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const KEY = 'hk-plan-v1', TODO_KEY = 'hk-todo-v1';
+const LANG = window.pickLang(), T = window.I18N[LANG], SFX = LANG === 'ru' ? '' : '.' + LANG;
+const KEY = LANG === 'ru' ? 'hk-plan-v1' : 'hk-plan-v1-' + LANG, TODO_KEY = 'hk-todo-v1';
 const W_EN = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
-const W_RU = {Monday:'пн',Tuesday:'вт',Wednesday:'ср',Thursday:'чт',Friday:'пт',Saturday:'сб',Sunday:'вс'};
+const W_LOC = T.wd;
+// ---------- static text & language switcher ----------
+document.documentElement.lang = LANG;
+document.title = T.title;
+document.querySelector('meta[name=description]')?.setAttribute('content', T.desc);
+document.querySelectorAll('[data-i18n]').forEach(el => { const v = T[el.dataset.i18n]; if (v != null) el.textContent = v; });
+document.querySelectorAll('[data-i18n-aria]').forEach(el => { const v = T[el.dataset.i18nAria]; if (v == null) return; el.setAttribute('aria-label', v); if (el.hasAttribute('title')) el.title = v; });
+document.querySelectorAll('[data-lang]').forEach(b => {
+  b.setAttribute('aria-pressed', b.dataset.lang === LANG);
+  b.title = window.I18N[b.dataset.lang].name;
+  b.addEventListener('click', () => {
+    if (b.dataset.lang === LANG) return;
+    try { localStorage.setItem('hk-lang', b.dataset.lang); } catch {}
+    const u = new URL(location.href); u.searchParams.set('lang', b.dataset.lang); location.href = u.toString();
+  });
+});
 let P = {}, BASE = null, INFO = null, plan = null, cur = 'all', editing = false, hl = null;
 
 // ---------- storage & sharing ----------
@@ -51,7 +67,7 @@ function photo(p, i = 0, big = false){ const ph = p.photos?.[i]; return ph ? (bi
 function dayOfPlace(pid){ return plan.days.find(d => d.items.some(i => i.pid === pid) || d.food.includes(pid)); }
 const c24 = (h, m, a) => String(+h % 12 + (a === 'PM' ? 12 : 0)).padStart(2, '0') + ':' + (m || '00');
 const to24 = s => s.replace(/(\d{1,2})(?::(\d\d))?(?:\s*(AM|PM))?\s*–\s*(\d{1,2})(?::(\d\d))?\s*(AM|PM)/g, (_, h1, m1, a1, h2, m2, a2) => c24(h1, m1, a1 || a2) + '–' + c24(h2, m2, a2))
-  .replace(/(\d{1,2})(?::(\d\d))?\s*(AM|PM)/g, (_, h, m, a) => c24(h, m, a)).replace('Open 24 hours', 'круглосуточно').replace('Closed', 'выходной');
+  .replace(/(\d{1,2})(?::(\d\d))?\s*(AM|PM)/g, (_, h, m, a) => c24(h, m, a)).replace('Open 24 hours', T.h24).replace('Closed', T.closed);
 function hoursFor(p, d){
   if (!p.hours?.length) return '';
   if (!d) return '';
@@ -65,7 +81,7 @@ function mapLinks(p){
   let h = `<a class="btn sm" href="${esc(gmLink(p))}" target="_blank" rel="noopener">Google Maps</a>`;
   h += `<a class="btn sm" href="https://maps.apple.com/?ll=${p.lat},${p.lon}&q=${encodeURIComponent(p.zh || p.en || p.n)}" target="_blank" rel="noopener">Apple Maps</a>`;
   if (p.city === 'sz') h += `<a class="btn sm" href="https://uri.amap.com/marker?position=${p.lon},${p.lat}&name=${encodeURIComponent(p.zh || p.n)}&coordinate=wgs84&callnative=1" target="_blank" rel="noopener">Amap</a>`;
-  if (p.zh) h += `<button class="btn sm" type="button" data-copy="${esc(p.zh)}">Копировать 中文</button>`;
+  if (p.zh) h += `<button class="btn sm" type="button" data-copy="${esc(p.zh)}">${T.copy_zh}</button>`;
   return h;
 }
 let tt; function toast(m){ const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2200); }
@@ -74,7 +90,7 @@ let tt; function toast(m){ const t = $('#toast'); t.textContent = m; t.classList
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 const darkQ = matchMedia('(prefers-color-scheme: dark)');
 const map = L.map('map', {zoomSnap: 0.5, zoomControl: true, attributionControl: true, tap: true}).setView([22.4, 114.08], 10);
-const ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">участники OpenStreetMap</a>';
+const ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">' + T.osm + '</a>';
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: ATTR, className: 'osm'}).addTo(map);
 
 const layer = L.layerGroup().addTo(map);
@@ -121,46 +137,46 @@ new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => { map.invalid
 
 // ---------- day list ----------
 function chips(){
-  $('#chips').innerHTML = `<button class="chip" role="tab" data-day="all" aria-selected="${cur === 'all'}">Обзор<small>все дни</small></button>` +
-    plan.days.map(d => `<button class="chip" role="tab" data-day="${d.id}" aria-selected="${cur === d.id}" style="--c:${col(d.city)}">${esc(d.d)}<small>${esc(d.w)}, ${d.city === 'sz' ? 'Шэньчжэнь' : 'Гонконг'}</small></button>`).join('');
+  $('#chips').innerHTML = `<button class="chip" role="tab" data-day="all" aria-selected="${cur === 'all'}">${T.overview}<small>${T.all_days}</small></button>` +
+    plan.days.map(d => `<button class="chip" role="tab" data-day="${d.id}" aria-selected="${cur === d.id}" style="--c:${col(d.city)}">${esc(d.d)}<small>${esc(d.w)}, ${d.city === 'sz' ? T.sz : T.hk}</small></button>`).join('');
   requestAnimationFrame(() => { const a = $('.chip[aria-selected=true]'), box = $('#chips'); if (a && box) box.scrollTo({left: a.offsetLeft - (box.clientWidth - a.offsetWidth) / 2, behavior: 'auto'}); });
 }
 function stepHtml(it, idx, d){
   const p = P[it.pid];
   const hrs = p ? hoursFor(p, d) : '';
-  const place = p ? `<button class="pl" type="button" data-place="${p.id}">${photo(p) ? `<img class="thumb" src="${esc(photo(p))}" alt="" width="72" height="54" loading="lazy">` : ''}<span><b>${esc(p.n)}</b>${hrs ? `<span class="hrs">Открыто в этот день: ${esc(hrs)}</span>` : ''}${p.dur ? `<span class="hrs">⏱ ${esc(p.dur)}</span>` : ''}</span></button>` : '';
+  const place = p ? `<button class="pl" type="button" data-place="${p.id}">${photo(p) ? `<img class="thumb" src="${esc(photo(p))}" alt="" width="72" height="54" loading="lazy">` : ''}<span><b>${esc(p.n)}</b>${hrs ? `<span class="hrs">${T.open_today}${esc(hrs)}</span>` : ''}${p.dur ? `<span class="hrs">⏱ ${esc(p.dur)}</span>` : ''}</span></button>` : '';
   let edit = '';
   if (editing) {
     const opts = plan.days.map(x => `<option value="${x.id}" ${x.id === d.id ? 'selected' : ''}>${esc(x.d)} ${esc(x.w)}</option>`).join('');
     edit = `<div class="edit" data-idx="${idx}">
-      <label class="vh" for="t-${idx}">Время</label><input id="t-${idx}" class="time" type="text" value="${esc(it.t)}" data-f="t" aria-label="Время" autocomplete="off">
-      <button class="btn sm" type="button" data-act="up" aria-label="Выше" ${idx === 0 ? 'disabled' : ''}>↑</button>
-      <button class="btn sm" type="button" data-act="down" aria-label="Ниже" ${idx === d.items.length - 1 ? 'disabled' : ''}>↓</button>
-      <select data-f="move" aria-label="Перенести в день">${opts}</select>
-      <button class="btn sm" type="button" data-act="del">Удалить</button>
-      <textarea data-f="txt" aria-label="Описание">${esc(it.txt)}</textarea></div>`;
+      <label class="vh" for="t-${idx}">${T.time}</label><input id="t-${idx}" class="time" type="text" value="${esc(it.t)}" data-f="t" aria-label="${T.time}" autocomplete="off">
+      <button class="btn sm" type="button" data-act="up" aria-label="${T.up}" ${idx === 0 ? 'disabled' : ''}>↑</button>
+      <button class="btn sm" type="button" data-act="down" aria-label="${T.down}" ${idx === d.items.length - 1 ? 'disabled' : ''}>↓</button>
+      <select data-f="move" aria-label="${T.move}">${opts}</select>
+      <button class="btn sm" type="button" data-act="del">${T.del}</button>
+      <textarea data-f="txt" aria-label="${T.descr}">${esc(it.txt)}</textarea></div>`;
   }
   return `<li class="step" style="--c:${col(d.city)};--ci:${ink(d.city)}"><div class="tm">${esc(it.t)}</div><div>${place}${it.txt ? `<div class="txt">${esc(it.txt)}</div>` : ''}${edit}</div></li>`;
 }
 function foodHtml(id){
   const f = P[id]; if (!f) return '';
-  return `<div class="fc"><button class="open" type="button" data-place="${id}">${photo(f) ? `<img src="${esc(photo(f))}" alt="" width="240" height="130" loading="lazy">` : ''}<div class="bd"><b>${esc(f.n)}</b>${f.zh ? `<div class="zh">${esc(f.zh)}</div>` : ''}<div class="m">${f.rating ? `<b>★ ${esc(f.rating)}</b>${f.reviews ? ` (${esc(f.reviews)})` : ''} · ` : ''}${esc(f.p)} на человека</div><div class="m">${esc(f.c)}</div><div class="k">Ребёнку: ${esc(f.k)}</div>${f.b ? `<div class="m">${esc(f.b)}</div>` : ''}</div></button></div>`;
+  return `<div class="fc"><button class="open" type="button" data-place="${id}">${photo(f) ? `<img src="${esc(photo(f))}" alt="" width="240" height="130" loading="lazy">` : ''}<div class="bd"><b>${esc(f.n)}</b>${f.zh ? `<div class="zh">${esc(f.zh)}</div>` : ''}<div class="m">${f.rating ? `<b>★ ${esc(f.rating)}</b>${f.reviews ? ` (${esc(f.reviews)})` : ''} · ` : ''}${esc(f.p)} ${T.per_person}</div><div class="m">${esc(f.c)}</div><div class="k">${T.child}${esc(f.k)}</div>${f.b ? `<div class="m">${esc(f.b)}</div>` : ''}</div></button></div>`;
 }
 function render(){
   chips();
   const el = $('#plan');
   if (cur === 'all') {
-    el.innerHTML = `<div class="dayhead"><h2>Весь маршрут</h2><p class="sum">Гонконг 24–30 декабря, Шэньчжэнь 30 декабря – 2 января. Нажмите на день, чтобы увидеть план, кафе и точки на карте.</p></div>
+    el.innerHTML = `<div class="dayhead"><h2>${T.all_title}</h2><p class="sum">${T.all_sum}</p></div>
     <ol class="steps">${plan.days.map(d => `<li class="step" style="--c:${col(d.city)};--ci:${ink(d.city)}"><div class="tm">${esc(d.d)}<br><small>${esc(d.w)}</small></div><div><button class="pl" type="button" data-day="${d.id}">${photo(P[d.cover] || {}) ? `<img class="thumb" src="${esc(photo(P[d.cover]))}" alt="" width="72" height="54" loading="lazy">` : ''}<span><b>${esc(d.t)}</b><span class="hrs">${esc(d.sum)}</span></span></button></div></li>`).join('')}</ol>`;
   } else {
     const d = day(cur), ids = dayPts(d);
     const route = ids.length > 1 ? `https://www.google.com/maps/dir/?api=1&origin=${P[ids[0]].lat},${P[ids[0]].lon}&destination=${P[ids.at(-1)].lat},${P[ids.at(-1)].lon}${ids.length > 2 ? '&waypoints=' + ids.slice(1, -1).map(i => P[i].lat + ',' + P[i].lon).join('|') : ''}` : '';
     el.innerHTML = `<div class="dayhead"><h2 style="color:${ink(d.city)}">${esc(d.d)}, ${esc(d.w)} — ${esc(d.t)}</h2><p class="sum">${esc(d.sum)}</p></div>
-    <div class="toolbar">${route ? `<a class="btn" href="${esc(route)}" target="_blank" rel="noopener">Маршрут дня в Google Maps</a>` : ''}<button class="btn ${editing ? 'primary' : ''}" type="button" data-act="edit" aria-pressed="${editing}">${editing ? 'Готово' : 'Изменить план'}</button>${editing ? `<button class="btn" type="button" data-act="add">+ Место</button><button class="btn" type="button" data-act="note">+ Заметка</button>` : ''}</div>
+    <div class="toolbar">${route ? `<a class="btn" href="${esc(route)}" target="_blank" rel="noopener">${T.route}</a>` : ''}<button class="btn ${editing ? 'primary' : ''}" type="button" data-act="edit" aria-pressed="${editing}">${editing ? T.done : T.edit}</button>${editing ? `<button class="btn" type="button" data-act="add">${T.add_place}</button><button class="btn" type="button" data-act="note">${T.add_note}</button>` : ''}</div>
     <ol class="steps">${d.items.map((it, i) => stepHtml(it, i, d)).join('')}</ol>
-    ${d.food.length ? `<h3 style="margin-top:20px">Где поесть рядом</h3><div class="food">${d.food.map(foodHtml).join('')}</div>` : ''}
+    ${d.food.length ? `<h3 style="margin-top:20px">${T.eat}</h3><div class="food">${d.food.map(foodHtml).join('')}</div>` : ''}
     ${d.tip ? `<div class="tip">${esc(d.tip)}</div>` : ''}
-    ${d.rain ? `<div class="tip rain"><b>Если дождь:</b> ${esc(d.rain)}</div>` : ''}`;
+    ${d.rain ? `<div class="tip rain"><b>${T.rain}</b> ${esc(d.rain)}</div>` : ''}`;
   }
   draw();
 }
@@ -173,29 +189,29 @@ function setDay(id, focus){
 
 // ---------- edits ----------
 function mutate(fn, msg){ const before = structuredClone(plan.days); fn(); save(); render(); draw();
-  if (msg) { const t = $('#toast'); t.innerHTML = `${esc(msg)} <button class="linkish" type="button" id="undo">Вернуть</button>`; t.classList.add('on'); t.style.pointerEvents = 'auto'; clearTimeout(tt); tt = setTimeout(() => { t.classList.remove('on'); t.style.pointerEvents = 'none'; }, 5000);
+  if (msg) { const t = $('#toast'); t.innerHTML = `${esc(msg)} <button class="linkish" type="button" id="undo">${T.undo}</button>`; t.classList.add('on'); t.style.pointerEvents = 'auto'; clearTimeout(tt); tt = setTimeout(() => { t.classList.remove('on'); t.style.pointerEvents = 'none'; }, 5000);
     $('#undo').onclick = () => { plan.days = before; save(); render(); t.classList.remove('on'); }; } }
 $('#plan').addEventListener('click', e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
   const d = day(cur), act = b.dataset.act, idx = +b.closest('[data-idx]')?.dataset.idx;
   if (act === 'edit') { editing = !editing; render(); return; }
   if (act === 'add') { openPicker(); return; }
-  if (act === 'note') { mutate(() => d.items.push({t: '', pid: '', txt: 'Новая заметка'})); return; }
+  if (act === 'note') { mutate(() => d.items.push({t: '', pid: '', txt: T.new_note})); return; }
   if (act === 'up' && idx > 0) mutate(() => d.items.splice(idx - 1, 0, d.items.splice(idx, 1)[0]));
   if (act === 'down' && idx < d.items.length - 1) mutate(() => d.items.splice(idx + 1, 0, d.items.splice(idx, 1)[0]));
-  if (act === 'del') mutate(() => d.items.splice(idx, 1), 'Пункт удалён');
+  if (act === 'del') mutate(() => d.items.splice(idx, 1), T.removed);
 });
 $('#plan').addEventListener('change', e => {
   const f = e.target.dataset.f; if (!f) return;
   const d = day(cur), idx = +e.target.closest('[data-idx]').dataset.idx, it = d.items[idx];
-  if (f === 'move') { const to = day(e.target.value); mutate(() => { d.items.splice(idx, 1); to.items.push(it); }, `Перенесено на ${to.d}`); return; }
+  if (f === 'move') { const to = day(e.target.value); mutate(() => { d.items.splice(idx, 1); to.items.push(it); }, T.moved + to.d); return; }
   it[f] = e.target.value; save(); if (f === 't') render();
 });
 function openPicker(){
   const list = Object.values(P).filter(p => p.kind !== 'move').sort((a, b) => (a.kind === 'extra' ? 0 : 1) - (b.kind === 'extra' ? 0 : 1));
   const d = day(cur);
-  const row = p => `<button type="button" data-pick="${p.id}">${photo(p) ? `<img src="${esc(photo(p))}" alt="" width="64" height="48" loading="lazy">` : '<span class="thumb"></span>'}<span><b>${esc(p.n)}</b><br><span class="m">${p.kind === 'food' ? 'Кафе' : p.kind === 'extra' ? 'В запасе' : 'Место'} · ${p.city === 'sz' ? 'Шэньчжэнь' : 'Гонконг'}</span></span></button>`;
-  $('#picker-in').innerHTML = `<div class="sh-top"><h2 id="picker-title">Добавить в ${esc(d.d)}</h2><button class="x" type="button" data-close aria-label="Закрыть">×</button></div><div class="sh-body"><input class="search" type="search" id="pq" placeholder="Поиск: музей, пицца, OCT…" aria-label="Поиск места" autocomplete="off"><div class="pick-list" id="plist">${list.map(row).join('')}</div></div>`;
+  const row = p => `<button type="button" data-pick="${p.id}">${photo(p) ? `<img src="${esc(photo(p))}" alt="" width="64" height="48" loading="lazy">` : '<span class="thumb"></span>'}<span><b>${esc(p.n)}</b><br><span class="m">${p.kind === 'food' ? T.k_cafe : p.kind === 'extra' ? T.k_extra : T.k_place} · ${p.city === 'sz' ? T.sz : T.hk}</span></span></button>`;
+  $('#picker-in').innerHTML = `<div class="sh-top"><h2 id="picker-title">${T.add_to}${esc(d.d)}</h2><button class="x" type="button" data-close aria-label="${T.close}">×</button></div><div class="sh-body"><input class="search" type="search" id="pq" placeholder="${T.search_ph}" aria-label="${T.search}" autocomplete="off"><div class="pick-list" id="plist">${list.map(row).join('')}</div></div>`;
   $('#picker').showModal();
   $('#pq').addEventListener('input', e => { const q = e.target.value.toLowerCase(); $('#plist').innerHTML = list.filter(p => [p.n, p.short, p.en, p.zh, p.q, p.c].join(' ').toLowerCase().includes(q)).map(row).join(''); });
 }
@@ -203,26 +219,26 @@ $('#picker').addEventListener('click', e => {
   if (e.target === $('#picker') || e.target.closest('[data-close]')) { $('#picker').close(); return; }
   const b = e.target.closest('[data-pick]'); if (!b) return;
   const d = day(cur), p = P[b.dataset.pick];
-  mutate(() => d.items.push({t: '', pid: p.id, txt: ''}), `Добавлено: ${short(p)}`);
+  mutate(() => d.items.push({t: '', pid: p.id, txt: ''}), T.added + short(p));
   $('#picker').close();
 });
 function showLink(url){
-  $('#picker-in').innerHTML = `<div class="sh-top"><h2 id="picker-title">Ссылка на изменённый план</h2><button class="x" type="button" data-close aria-label="Закрыть">×</button></div><div class="sh-body"><p>Скопируйте и отправьте в чат. По ссылке откроется этот план, и он сохранится в браузере получателя.</p><input class="search" id="linkbox" readonly aria-label="Ссылка" value="${esc(url)}"></div>`;
+  $('#picker-in').innerHTML = `<div class="sh-top"><h2 id="picker-title">${T.link_h}</h2><button class="x" type="button" data-close aria-label="${T.close}">×</button></div><div class="sh-body"><p>${T.link_p}</p><input class="search" id="linkbox" readonly aria-label="${T.link}" value="${esc(url)}"></div>`;
   $('#picker').showModal(); $('#linkbox').select();
 }
 function banner(){
   const el = $('#edited'), changed = !same(plan, BASE);
   el.hidden = !changed;
-  if (changed) el.innerHTML = `<span>План изменён в этом браузере.</span><button class="btn sm" type="button" id="share">Поделиться изменённым планом</button><button class="btn sm" type="button" id="reset">Вернуть исходный план</button>`;
+  if (changed) el.innerHTML = `<span>${T.edited}</span><button class="btn sm" type="button" id="share">${T.share}</button><button class="btn sm" type="button" id="reset">${T.reset}</button>`;
 }
 document.addEventListener('click', async e => {
   if (e.target.id === 'share') {
-    const url = location.origin + location.pathname + '#p=' + await pack(slim(plan));
-    if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({title: 'План поездки: Гонконг и Шэньчжэнь', url}); return; } catch (err) { if (err.name === 'AbortError') return; } }
-    try { await navigator.clipboard.writeText(url); toast('Ссылка скопирована — отправьте её в чат'); }
+    const url = location.origin + location.pathname + '?lang=' + LANG + '#p=' + await pack(slim(plan));
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({title: T.share_title, url}); return; } catch (err) { if (err.name === 'AbortError') return; } }
+    try { await navigator.clipboard.writeText(url); toast(T.copied_link); }
     catch { showLink(url); }
   }
-  if (e.target.id === 'reset') { if (confirm('Вернуть исходный план? Ваши изменения в этом браузере пропадут.')) { plan = structuredClone(BASE); save(); render(); draw(); toast('Исходный план восстановлен'); } }
+  if (e.target.id === 'reset') { if (confirm(T.reset_q)) { plan = structuredClone(BASE); save(); render(); draw(); toast(T.reset_done); } }
 });
 
 // ---------- place sheet & gallery ----------
@@ -230,24 +246,24 @@ function openPlace(id){
   const p = P[id]; if (!p) return;
   hl = id; draw();
   const d = dayOfPlace(id);
-  const gal = (p.photos || []).map((ph, i) => `<button type="button" data-lb="${id}:${i}" aria-label="Фото ${i + 1}"><img src="${esc(ph.t)}" alt="" height="180" loading="${i < 3 ? 'eager' : 'lazy'}"></button>`).join('');
-  const hrs = p.hours?.length ? `<div class="sec"><h3>Часы работы (Google Maps)</h3><table>${p.hours.map(h => { const m = h.match(/^(\w+day)(\([^)]*\))?(.*)$/); if (!m) return ''; const wd = W_EN[new Date((d?.iso || '2026-12-25') + 'T12:00:00').getDay()]; return `<tr class="${d && m[1] === wd ? 'today' : ''}"><td>${W_RU[m[1]] || m[1]}${m[2] ? ' ' + esc(m[2].replace('Christmas','Рождество').replace('Boxing Day','Boxing Day').replace("New Year's Day",'Новый год').replace("New Year's Eve",'канун НГ')) : ''}</td><td>${esc(to24(m[3]).replace('Hours might differ','· часы могут отличаться'))}</td></tr>`; }).join('')}</table></div>` : '';
-  const food = p.kind === 'food' ? `<div class="sec"><h3>Что там есть</h3><p>${esc(p.c)}. Ребёнку: ${esc(p.k)}.</p><p>Цена: ${esc(p.p)} на человека. Часы: ${esc(p.h)}.${p.b ? ' ' + esc(p.b) + '.' : ''}</p></div>` : '';
+  const gal = (p.photos || []).map((ph, i) => `<button type="button" data-lb="${id}:${i}" aria-label="${T.photo} ${i + 1}"><img src="${esc(ph.t)}" alt="" height="180" loading="${i < 3 ? 'eager' : 'lazy'}"></button>`).join('');
+  const hrs = p.hours?.length ? `<div class="sec"><h3>${T.hours_h}</h3><table>${p.hours.map(h => { const m = h.match(/^(\w+day)(\([^)]*\))?(.*)$/); if (!m) return ''; const wd = W_EN[new Date((d?.iso || '2026-12-25') + 'T12:00:00').getDay()]; return `<tr class="${d && m[1] === wd ? 'today' : ''}"><td>${W_LOC[m[1]] || m[1]}${m[2] ? ' ' + esc(m[2].replace('Christmas', T.christmas).replace('Boxing Day', T.boxing).replace("New Year's Day", T.newyear).replace("New Year's Eve", T.nye)) : ''}</td><td>${esc(to24(m[3]).replace('Hours might differ', T.differ))}</td></tr>`; }).join('')}</table></div>` : '';
+  const food = p.kind === 'food' ? `<div class="sec"><h3>${T.there}</h3><p>${esc(p.c)}. ${T.child}${esc(p.k)}.</p><p>${T.price}${esc(p.p)} ${T.per_person}. ${T.hours}${esc(p.h)}.${p.b ? ' ' + esc(p.b) + '.' : ''}</p></div>` : '';
   const sec = (t, v) => v ? `<div class="sec"><h3>${t}</h3>${Array.isArray(v) ? `<ul>${v.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(v)}</p>`}</div>` : '';
-  $('#sheet-in').innerHTML = `<div class="sh-top"><h2 id="sheet-title">${esc(p.n)}</h2><button class="x" type="button" data-close aria-label="Закрыть">×</button></div>
+  $('#sheet-in').innerHTML = `<div class="sh-top"><h2 id="sheet-title">${esc(p.n)}</h2><button class="x" type="button" data-close aria-label="${T.close}">×</button></div>
   ${gal ? `<div class="gal">${gal}</div>` : ''}
   <div class="sh-body">
    ${p.zh || p.en ? `<div class="zh" translate="no">${esc([p.en, p.zh].filter(Boolean).join(' · '))}</div>` : ''}
-   <div class="meta">${p.rating ? `<span>★ ${esc(p.rating)}${p.reviews ? ` (${esc(p.reviews)} отзывов)` : ''}</span>` : ''}${d ? `<span>В плане: ${esc(d.d)} ${esc(d.w)}</span>` : ''}${p.dur ? `<span>⏱ ${esc(p.dur)}</span>` : ''}${p.status ? `<span style="color:var(--hk)">${esc(p.status)}</span>` : ''}</div>
+   <div class="meta">${p.rating ? `<span>★ ${esc(p.rating)}${p.reviews ? ` (${esc(p.reviews)} ${T.reviews})` : ''}</span>` : ''}${d ? `<span>${T.in_plan}${esc(d.d)} ${esc(d.w)}</span>` : ''}${p.dur ? `<span>⏱ ${esc(p.dur)}</span>` : ''}${p.status ? `<span style="color:var(--hk)">${esc(p.status)}</span>` : ''}</div>
    ${p.note ? `<p>${esc(p.note)}</p>` : ''}
-   ${p.kids ? `<div class="sec"><h3>Детям</h3><p>${esc(p.kids)}</p></div>` : ''}
+   ${p.kids ? `<div class="sec"><h3>${T.kids_h}</h3><p>${esc(p.kids)}</p></div>` : ''}
    ${food}
-   ${sec('Билеты и цены', p.price)}
-   ${sec('Советы', p.tips)}
+   ${sec(T.tickets_h, p.price)}
+   ${sec(T.tips_h, p.tips)}
    ${hrs}
-   ${sec('Адрес', p.address)}
-   <div class="links">${mapLinks(p)}${p.website ? `<a class="btn sm" href="${esc(p.website)}" target="_blank" rel="noopener">Сайт</a>` : ''}${p.social ? `<a class="btn sm" href="${esc(p.social)}" target="_blank" rel="noopener">Соцсети</a>` : ''}${p.phone ? `<a class="btn sm" href="tel:${esc(p.phone.replace(/\s/g, ''))}">${esc(p.phone)}</a>` : ''}</div>
-   ${p.photos?.length ? `<p class="m" style="margin-top:12px">Фото: ${esc([...new Set(p.photos.map(x => x.src))].join(', '))}</p>` : ''}
+   ${sec(T.address_h, p.address)}
+   <div class="links">${mapLinks(p)}${p.website ? `<a class="btn sm" href="${esc(p.website)}" target="_blank" rel="noopener">${T.site}</a>` : ''}${p.social ? `<a class="btn sm" href="${esc(p.social)}" target="_blank" rel="noopener">${T.social}</a>` : ''}${p.phone ? `<a class="btn sm" href="tel:${esc(p.phone.replace(/\s/g, ''))}">${esc(p.phone)}</a>` : ''}</div>
+   ${p.photos?.length ? `<p class="m" style="margin-top:12px">${T.photos_src}${esc([...new Set(p.photos.map(x => x.src))].join(', '))}</p>` : ''}
   </div>`;
   if (!$('#sheet').open) $('#sheet').showModal();
   $('#sheet .x').focus();
@@ -256,8 +272,8 @@ $('#sheet').addEventListener('click', e => { if (e.target === $('#sheet') || e.t
 $('#sheet').addEventListener('close', () => { hl = null; draw(); });
 function openLb(id, i){
   const p = P[id], n = p.photos.length;
-  $('#lb-in').innerHTML = `<div class="lb-bar"><span>${esc(p.n)} · <span id="lbn">${i + 1}</span> / ${n}</span><span><button type="button" data-lbm="-1" aria-label="Предыдущее">‹</button> <button type="button" data-lbm="1" aria-label="Следующее">›</button> <button type="button" data-close aria-label="Закрыть">×</button></span></div>
-  <div class="lb-track" id="lbt">${p.photos.map((ph, k) => `<figure><img src="${esc(ph.f)}" alt="${esc(p.n)}, фото ${k + 1}" loading="${Math.abs(k - i) < 2 ? 'eager' : 'lazy'}"><figcaption>${esc(ph.src)}</figcaption></figure>`).join('')}</div>`;
+  $('#lb-in').innerHTML = `<div class="lb-bar"><span>${esc(p.n)} · <span id="lbn">${i + 1}</span> / ${n}</span><span><button type="button" data-lbm="-1" aria-label="${T.prev}">‹</button> <button type="button" data-lbm="1" aria-label="${T.next}">›</button> <button type="button" data-close aria-label="${T.close}">×</button></span></div>
+  <div class="lb-track" id="lbt">${p.photos.map((ph, k) => `<figure><img src="${esc(ph.f)}" alt="${esc(p.n)}, ${T.photo} ${k + 1}" loading="${Math.abs(k - i) < 2 ? 'eager' : 'lazy'}"><figcaption>${esc(ph.src)}</figcaption></figure>`).join('')}</div>`;
   $('#lightbox').showModal();
   const t = $('#lbt'); t.scrollLeft = t.clientWidth * i;
   t.addEventListener('scroll', () => { $('#lbn').textContent = Math.round(t.scrollLeft / t.clientWidth) + 1; }, {passive: true});
@@ -268,7 +284,7 @@ $('#lightbox').addEventListener('keydown', e => { if (e.key === 'ArrowRight') lb
 
 // ---------- global clicks ----------
 document.addEventListener('click', e => {
-  const c = e.target.closest('[data-copy]'); if (c) { navigator.clipboard?.writeText(c.dataset.copy).then(() => toast('Скопировано: ' + c.dataset.copy), () => toast('Не удалось скопировать')); return; }
+  const c = e.target.closest('[data-copy]'); if (c) { navigator.clipboard?.writeText(c.dataset.copy).then(() => toast(T.copied + c.dataset.copy), () => toast(T.copy_fail)); return; }
   const lb = e.target.closest('[data-lb]'); if (lb) { const [id, i] = lb.dataset.lb.split(':'); openLb(id, +i); return; }
   const dd = e.target.closest('[data-day]'); if (dd) { setDay(dd.dataset.day, dd.classList.contains('pl')); return; }
   const pl = e.target.closest('[data-place]'); if (pl && !pl.closest('#map')) openPlace(pl.dataset.place);
@@ -287,13 +303,13 @@ function statics(){
 
 // ---------- boot ----------
 async function boot(){
-  const [places, base, info] = await Promise.all(['data/places.json', 'data/plan.json', 'data/info.json'].map(u => fetch(u).then(r => r.json())));
+  const [places, base, info] = await Promise.all(['places', 'plan', 'info'].map(n => `data/${n}${SFX}.json`).map(u => fetch(u).then(r => r.json())));
   places.forEach(p => P[p.id] = p); BASE = base; INFO = info;
   plan = structuredClone(BASE);
   const h = location.hash.slice(1);
   if (h.startsWith('p=')) {
-    try { plan = unslim(await unpack(h.slice(2))); save(); toast('Открыт план из ссылки — он сохранён в этом браузере'); } catch { toast('Не удалось прочитать план из ссылки'); }
-    history.replaceState(null, '', location.pathname);
+    try { plan = unslim(await unpack(h.slice(2))); save(); toast(T.opened); } catch { toast(T.link_fail); }
+    history.replaceState(null, '', location.pathname + location.search);
   } else {
     const s = store.get(KEY);
     if (s?.days) plan = unslim(s.days);
@@ -302,5 +318,5 @@ async function boot(){
   banner(); statics(); render(); fitNow(false);
   addEventListener('hashchange', () => { const id = location.hash.slice(1); if (plan.days.some(d => d.id === id) && id !== cur) setDay(id); });
 }
-boot().catch(err => { $('#plan').innerHTML = `<p>Не удалось загрузить данные: ${esc(err.message)}. Обновите страницу.</p>`; });
+boot().catch(err => { $('#plan').innerHTML = `<p>${esc(T.load_fail.replace('{e}', err.message))}</p>`; });
 }

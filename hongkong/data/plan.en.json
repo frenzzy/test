@@ -1,0 +1,538 @@
+{
+ "version": "2026-12-22a",
+ "days": [
+  {
+   "id": "d24",
+   "d": "24.12",
+   "w": "Thu",
+   "iso": "2026-12-24",
+   "city": "hk",
+   "cover": "hkg",
+   "t": "Arrival",
+   "sum": "We land in the evening, grab a snack at the airport and go to the hotel.",
+   "items": [
+    {
+     "t": "16:50",
+     "pid": "",
+     "txt": "Flight from Da Nang, HX549"
+    },
+    {
+     "t": "19:45",
+     "pid": "hkg",
+     "txt": "Land at T1. Adults use the Octopus for Tourists app (set it up in advance). Buy the child's card on 25.12 at a metro station"
+    },
+    {
+     "t": "20:30",
+     "pid": "",
+     "txt": "Snack at the airport: McDonald's on the L8 mezzanine (before security), or near the hotel, where there is a 24-hour McDonald's"
+    },
+    {
+     "t": "21:00",
+     "pid": "dorsett",
+     "txt": "Taxi to the hotel, about 30 minutes, roughly HK$250–300. With four suitcases, take two taxis or a large taxi"
+    }
+   ],
+   "food": [
+    "mcdt1",
+    "mcdtw",
+    "saizshek",
+    "shakemp"
+   ],
+   "tip": "The hotel café is open until 16:30. The nearest supermarket open late is Wellcome in Kwai Chung, until 23:00.",
+   "rain": ""
+  },
+  {
+   "id": "d25",
+   "d": "25.12",
+   "w": "Fri",
+   "iso": "2026-12-25",
+   "city": "hk",
+   "cover": "space",
+   "t": "Space, LEGO and the Christmas market",
+   "sum": "All day in Tsim Sha Tsui, then the Christmas village in West Kowloon in the evening.",
+   "items": [
+    {
+     "t": "9:45",
+     "pid": "dorsett",
+     "txt": "A calm morning after the late arrival. At Tai Wo Hau station, buy the child a children's Octopus (the airport only sells adult tourist cards). Metro to Tsim Sha Tsui with no changes, about 25 minutes"
+    },
+    {
+     "t": "10:30",
+     "pid": "space",
+     "txt": "Space Museum: one show in the dome (Space Theatre, book ahead on URBTIX, English shows are marked with a star) and the exhibition halls, 1.5–2 hours"
+    },
+    {
+     "t": "12:30",
+     "pid": "",
+     "txt": "Lunch: Pici or Flat Iron Burger nearby"
+    },
+    {
+     "t": "14:00",
+     "pid": "k11",
+     "txt": "LEGOLAND Discovery Centre, 2–3 hours. Online ticket from HK$199"
+    },
+    {
+     "t": "16:30",
+     "pid": "avenue",
+     "txt": "Waterfront promenade and Avenue of Stars"
+    },
+    {
+     "t": "17:30",
+     "pid": "",
+     "txt": "Dinner at Elements, reserved: Luigi's (table inside, not on the roof) or Tian Tian. To Elements: taxi 10 minutes (~HK$40–50) or metro East Tsim Sha Tsui → Austin and an 8-minute walk"
+    },
+    {
+     "t": "19:00",
+     "pid": "westk",
+     "txt": "WestK Christmas at Art Park: 12 m tree, market, performances, free entry, open until 01:00 on 25.12"
+    },
+    {
+     "t": "20:30",
+     "pid": "dorsett",
+     "txt": "Home by metro: from Kowloon station take the Tung Chung line to Lai King, then the Tsuen Wan line to Tai Wo Hau, about 20 minutes. Taxis at Elements have a queue on the holiday"
+    }
+   ],
+   "food": [
+    "luigi",
+    "tiantian",
+    "thwwk",
+    "shakeel",
+    "flatiron",
+    "picitst",
+    "cheese"
+   ],
+   "tip": "25 and 26 December are public holidays in Hong Kong. Book dinner ahead or arrive before 18:00.",
+   "rain": "The day is mostly indoors anyway: instead of the waterfront, go to K11 MUSEA and Harbour City."
+  },
+  {
+   "id": "d26",
+   "d": "26.12",
+   "w": "Sat",
+   "iso": "2026-12-26",
+   "city": "hk",
+   "cover": "peak",
+   "t": "The Peak, SoHo and an evening ferry",
+   "sum": "Peak Tram in the morning, the Peak and lunch at the top, SoHo and the escalator, then the ferry with the lights in the evening.",
+   "items": [
+    {
+     "t": "8:15",
+     "pid": "dorsett",
+     "txt": "Metro to Central (no changes, about 30 minutes), exit J2, then a 10–15 minute walk to Garden Road"
+    },
+    {
+     "t": "9:00",
+     "pid": "peaktram",
+     "txt": "Peak Tram at 9:00–9:15, while the boarding queue is short. Buy the Sky Terrace combo online in advance"
+    },
+    {
+     "t": "9:30",
+     "pid": "peak",
+     "txt": "Sky Terrace 428 and the loop walk around the Peak"
+    },
+    {
+     "t": "11:30",
+     "pid": "",
+     "txt": "Lunch at the top: Shake Shack or Peak Pizza (open from the morning). Bubba Gump opens at 12:00, so go down at 13:30"
+    },
+    {
+     "t": "12:45",
+     "pid": "",
+     "txt": "Go down by bus 15 or green minibus 1, about 30–40 minutes, with no tram queue"
+    },
+    {
+     "t": "14:15",
+     "pid": "escalator",
+     "txt": "Mid-Levels Escalator up to SoHo, afternoon snack, then walk down the stairs"
+    },
+    {
+     "t": "16:45",
+     "pid": "starferry",
+     "txt": "Star Ferry from Central to Tsim Sha Tsui, on the water at sunset (17:45), upper deck"
+    },
+    {
+     "t": "17:30",
+     "pid": "",
+     "txt": "Dinner in Tsim Sha Tsui, then home by metro from Tsim Sha Tsui to Tai Wo Hau with no changes"
+    }
+   ],
+   "food": [
+    "shakepeak",
+    "peakpizza",
+    "bubba",
+    "falcone",
+    "pizzaproj",
+    "thwcen",
+    "pici",
+    "picitst",
+    "flatiron",
+    "shakeaos"
+   ],
+   "tip": "Come back from the Peak by bus 15: the tram down also has a queue on the holiday (there is a Queue Easy electronic queue). It is windy on the ferry in the evening, so bring jackets.",
+   "rain": "In fog or rain the Peak is pointless: make 26.12 a calm indoor day (Hong Kong Science Museum in TST East) and move the Peak to 28.12."
+  },
+  {
+   "id": "d27",
+   "d": "27.12",
+   "w": "Sun",
+   "iso": "2026-12-27",
+   "city": "hk",
+   "cover": "ocean",
+   "t": "Ocean Park",
+   "sum": "A full day at the park: pandas, penguins, the aquarium and the cable car over the sea.",
+   "items": [
+    {
+     "t": "9:00",
+     "pid": "dorsett",
+     "txt": "Metro: Tai Wo Hau → Admiralty (no changes) → South Island Line → Ocean Park, about 45 minutes"
+    },
+    {
+     "t": "10:00",
+     "pid": "ocean",
+     "txt": "Morning at the Waterfront: pandas, Grand Aquarium, the Whiskers Harbour kids' area, carousels"
+    },
+    {
+     "t": "12:30",
+     "pid": "",
+     "txt": "Lunch downstairs: Neptune's by the aquarium window"
+    },
+    {
+     "t": "14:00",
+     "pid": "",
+     "txt": "Cable car to The Summit (shorter queue after lunch): penguins in Polar Adventure, Arctic Blast (OK at 121 cm). Go down on the Ocean Express train"
+    },
+    {
+     "t": "17:30",
+     "pid": "",
+     "txt": "Dinner at The Southside (one station): N+ Burger or Chef's Cuts, home in about 45 minutes"
+    }
+   ],
+   "food": [
+    "tuxedos",
+    "neptune",
+    "pizzaois",
+    "nplus",
+    "chefscuts"
+   ],
+   "tip": "Tickets: adult HK$538, child HK$269, usually HK$20–60 cheaper on Klook. Check the 27.12 opening hours the day before in the Daily Schedule on the park's website (in December 2025 it was 10:00–19:00).",
+   "rain": "Ocean Park in the rain: Grand Aquarium, pandas and penguins are indoors. The cable car may be stopped, so go up on the Ocean Express train."
+  },
+  {
+   "id": "d28",
+   "d": "28.12",
+   "w": "Mon",
+   "iso": "2026-12-28",
+   "city": "hk",
+   "cover": "braemar",
+   "t": "A calm day before the birthday",
+   "sum": "A slow morning, a short walk to the Braemar Hill viewpoint and a ride on the Ding Ding tram.",
+   "items": [
+    {
+     "t": "morning",
+     "pid": "dorsett",
+     "txt": "Sleep in. The hotel has a kids' room and a 24/7 laundry"
+    },
+    {
+     "t": "11:00",
+     "pid": "braemar",
+     "txt": "Metro to Tin Hau, then green minibus 49M to the terminus, then 10–15 minutes on a path. Slippery rocks at the end, hold the child's hand"
+    },
+    {
+     "t": "12:45",
+     "pid": "",
+     "txt": "Go down by green minibus 25 straight to Causeway Bay. Lunch: Paradise Dynasty (xiaolongbao, noodles) or Pici"
+    },
+    {
+     "t": "14:00",
+     "pid": "dingding",
+     "txt": "Ding Ding tram from Causeway Bay to Central, about 25 minutes. Upper deck, front row. HK$3.3 adult, HK$1.6 child"
+    },
+    {
+     "t": "15:00",
+     "pid": "dorsett",
+     "txt": "Metro home from Central. Early dinner near the hotel: Shake Shack at Metroplaza (hotel shuttle). Disney prep: link the tickets and DPA in the app, check the park hours"
+    }
+   ],
+   "food": [
+    "paradise",
+    "picicwb",
+    "thwcen",
+    "shakeifc",
+    "shakemp",
+    "feather"
+   ],
+   "tip": "If you don't feel like walking: the Goldfish Market in Mong Kok (roughly 10:00–20:00) and the Flower Market next to it.",
+   "rain": "Hong Kong Science Museum (open on Monday). The Goldfish Market and Braemar Hill are no good in the rain."
+  },
+  {
+   "id": "d29",
+   "d": "29.12",
+   "w": "Tue",
+   "iso": "2026-12-29",
+   "city": "hk",
+   "cover": "disney",
+   "t": "Disneyland, our daughter's birthday",
+   "sum": "She turns 6. Tickets and Premier Access for 8 rides are already bought.",
+   "items": [
+    {
+     "t": "8:30",
+     "pid": "dorsett",
+     "txt": "Taxi about 25 minutes, roughly HK$200. Or metro with changes, about 50 minutes, with Mickey-window trains on the last section"
+    },
+    {
+     "t": "9:15",
+     "pid": "disney",
+     "txt": "At the gate 45 minutes before opening. Get a free Happy Birthday badge at City Hall"
+    },
+    {
+     "t": "10:00",
+     "pid": "",
+     "txt": "From opening, do what is not in the DPA: Wandering Oaken's Sliding Sleighs and Toy Story Land. Frozen Ever After, Mystic Manor, Big Grizzly and Hyperspace Mountain by DPA during the day (exact list is on the voucher)"
+    },
+    {
+     "t": "12:00",
+     "pid": "",
+     "txt": "Lunch. Meeting Elsa (Playhouse in the Woods): check in the app in the morning whether a pass is needed"
+    },
+    {
+     "t": "13:00",
+     "pid": "",
+     "txt": "Peak queues: indoor shows, Mickey and the Wondrous Book and Festival of the Lion King. Daytime parade Friendtastic! (time in the app)"
+    },
+    {
+     "t": "18:15",
+     "pid": "",
+     "txt": "On Main Street, the tree lighting with snow and drones. Then Momentous at the castle at closing (per an aggregator the park is open until 20:30). Best spot: Castle Hub, to the right of the castle"
+    },
+    {
+     "t": "21:00",
+     "pid": "dorsett",
+     "txt": "Taxi to the hotel"
+    }
+   ],
+   "food": [
+    "mainst",
+    "starliner",
+    "royal",
+    "inkplate"
+   ],
+   "tip": "Hong Kong Disneyland Hotel has been closed since 12.10.2026. Character lunch is at Ink & Plate in Hollywood Hotel: it means leaving the park for 2–2.5 hours and costs roughly HK$2,000–2,600 for four (estimate). Decide before booking. Whether you can re-enter the park the same day is not officially confirmed.",
+   "rain": "Bring rain ponchos; drones and some shows may be cancelled, but indoor rides and shows run."
+  },
+  {
+   "id": "d30",
+   "d": "30.12",
+   "w": "Wed",
+   "iso": "2026-12-30",
+   "city": "sz",
+   "cover": "wk",
+   "t": "High-speed train to Shenzhen",
+   "sum": "14 minutes on the train, and we clear both borders at the station in Hong Kong. COCO Park after lunch.",
+   "items": [
+    {
+     "t": "10:30",
+     "pid": "dorsett",
+     "txt": "Leave the hotel (check-out by 11:00). Taxi to West Kowloon: about 25 minutes, HK$130–170; with luggage, a large taxi or two regular ones is better"
+    },
+    {
+     "t": "11:00",
+     "pid": "wk",
+     "txt": "West Kowloon station: security and both borders. Entry opens 120 minutes before the train; be there no later than 75–90 minutes before. Families with children go to the staffed counter (Staff Assistance). There is no food past the border, so eat before going in"
+    },
+    {
+     "t": "12:34",
+     "pid": "",
+     "txt": "Train T5756 West Kowloon → Futian, 14 minutes, car 4. Tickets are bought; pass through with the passports the tickets are issued to"
+    },
+    {
+     "t": "12:48",
+     "pid": "futianst",
+     "txt": "Futian station. Taxi or DiDi to the hotel: about 4 km, 10–15 minutes, ¥15–25. Or metro line 3 to the terminus Futian Bonded Area (4 stops) and a 600 m walk"
+    },
+    {
+     "t": "13:15",
+     "pid": "qiuguo",
+     "txt": "Hotel: check-in from 14:00, leave luggage at reception. Futian Bonded Area metro is nearby, line 3"
+    },
+    {
+     "t": "13:45",
+     "pid": "coco",
+     "txt": "COCO Park: metro 3 stops with no changes (Shopping Park) or a 10-minute taxi. Lunch, gifts, playground. Check Alipay, DiDi and the eSIM. If Moomin Café is open, it's a surprise for the child, but don't promise it in advance"
+    },
+    {
+     "t": "18:00",
+     "pid": "",
+     "txt": "Dinner at COCO Park, early to bed"
+    }
+   ],
+   "food": [
+    "ninety",
+    "shakecoco",
+    "gagacoco",
+    "popo",
+    "sushiro",
+    "moomincoco"
+   ],
+   "tip": "Luggage on the train: up to 20 kg per adult, sum of a piece's sides up to 130 cm. A 24\" suitcase is slightly over, but this is rarely checked. Around the hotel there are only offices and spicy Hunan cafés, so we go to COCO Park to eat.",
+   "rain": "COCO Park is entirely indoors."
+  },
+  {
+   "id": "d31",
+   "d": "31.12",
+   "w": "Thu",
+   "iso": "2026-12-31",
+   "city": "sz",
+   "cover": "splendid",
+   "t": "OCT Harbour and New Year",
+   "sum": "Daytime at the Nickelodeon playground and the waterfront, rest at the hotel after lunch, early dinner and the drone show at Splendid China in the evening.",
+   "items": [
+    {
+     "t": "10:30",
+     "pid": "qiuguo",
+     "txt": "A calm morning. DiDi to OCT Harbour, about 25 minutes"
+    },
+    {
+     "t": "11:00",
+     "pid": "octharbour",
+     "txt": "Nickelodeon Playtime (10:00–21:00), 2 hours, then the waterfront"
+    },
+    {
+     "t": "13:00",
+     "pid": "",
+     "txt": "Lunch at OCT Harbour"
+    },
+    {
+     "t": "14:00",
+     "pid": "qiuguo",
+     "txt": "Rest at the hotel"
+    },
+    {
+     "t": "16:00",
+     "pid": "",
+     "txt": "Leave; at 16:30, early New Year dinner at OCT Harbour with a reservation (or Pizza Hut there, no reservation and predictable)"
+    },
+    {
+     "t": "17:45",
+     "pid": "splendid",
+     "txt": "DiDi 5–10 minutes to Splendid China, entry around 18:00. Tech Carnival: 1000+ drone show, robots, snow park, fire show. Ticket on Trip.com by passport; a real passport is needed at the entrance. Carnival prices and times are not published yet"
+    },
+    {
+     "t": "21:30",
+     "pid": "qiuguo",
+     "txt": "Home by metro: on New Year's Eve taxis and DiDi are overloaded. There are no fireworks in Futian, so we welcome the New Year in the room"
+    }
+   ],
+   "food": [
+    "pizzahutoct",
+    "xunwei",
+    "greentea",
+    "marriott"
+   ],
+   "tip": "Bring for the evening: original passports, jackets and a hat for the child (3–4 hours outside), a power bank, a card with the hotel address in Chinese, ¥200–300 in cash. Agree on a meeting point and put a note with a phone number in the child's pocket. Backup for the evening: Window of the World with fireworks at midnight, but it will be very crowded.",
+   "rain": "If it rains, spend the whole evening at OCT Harbour (Nickelodeon until 21:00, dinner there). That is why the Splendid China ticket should be bought on the morning of 31.12, not earlier."
+  },
+  {
+   "id": "d01",
+   "d": "01.01",
+   "w": "Fri",
+   "iso": "2027-01-01",
+   "city": "sz",
+   "cover": "seaworld",
+   "t": "Shekou and the light show",
+   "sum": "Daytime at the square by the liner in Shekou and lunch with a view, then rest, and the skyscraper light show in the evening.",
+   "items": [
+    {
+     "t": "10:00",
+     "pid": "fuhua",
+     "txt": "Optional: New Year parade on Fuhua Rd by COCO Park, if it is announced for 2027"
+    },
+    {
+     "t": "11:30",
+     "pid": "seaworld",
+     "txt": "DiDi to Sea World in Shekou, about 30 minutes: the Minghua liner, the octopus slide"
+    },
+    {
+     "t": "12:30",
+     "pid": "",
+     "txt": "Lunch with a view of the liner: pLeace island, Alla Torre or BAIA (McDonald's in zone C is the backup)"
+    },
+    {
+     "t": "14:00",
+     "pid": "bay",
+     "txt": "Optional: Shenzhen Bay Park nearby (kids' bikes at the \"山海驿\" stations). Or go straight to the hotel"
+    },
+    {
+     "t": "15:30",
+     "pid": "qiuguo",
+     "txt": "Rest at the hotel"
+    },
+    {
+     "t": "17:30",
+     "pid": "coco",
+     "txt": "Early dinner at COCO Park (metro 3 stops on line 3)"
+    },
+    {
+     "t": "18:45",
+     "pid": "lianhua",
+     "txt": "Light show at Civic Center at 19:00: from the square by reservation, or from the foot of Lianhuashan hill, or from the square by Book City (Children's Palace station, +2 stops on line 3). Go to the top only if you have the energy. Home by 20:00"
+    }
+   ],
+   "food": [
+    "pleaceis",
+    "allatorre",
+    "baia",
+    "tequila",
+    "mcdsea",
+    "shakecoco",
+    "ninety",
+    "gagacoco"
+   ],
+   "tip": "The fountain by the liner in Sea World on 1.01 runs every 30 minutes from 19:00 to 21:30. If you stay in Shekou, you can skip the light show. Instead of Shekou you can visit the Science Museum in Guangming: on 1.01 it is open 09:30–17:00, ¥50, tickets in a WeChat mini-program 6 days ahead.",
+   "rain": "Shenzhen Bay MixC (DADO is there), COCO Park or the Science Museum in Guangming."
+  },
+  {
+   "id": "d02",
+   "d": "02.01",
+   "w": "Sat",
+   "iso": "2027-01-02",
+   "city": "sz",
+   "cover": "qiuguo",
+   "t": "Trip to the airport and flight home",
+   "sum": "Most likely a car from the hotel at 9:00 straight to the airport. Backups: the ferry from Shekou or the train. Flight at 14:55.",
+   "items": [
+    {
+     "t": "7:30",
+     "pid": "qiuguo",
+     "txt": "Breakfast, pack. Take a snack for the road"
+    },
+    {
+     "t": "8:45",
+     "pid": "qiuguo",
+     "txt": "Leave the hotel, bags downstairs by 8:50"
+    },
+    {
+     "t": "9:00",
+     "pid": "qiuguo",
+     "txt": "Chosen (most likely): car from the hotel to Hong Kong airport, Trip.com, 6-seat minivan, about ₫2.47M per car, free cancellation until 05:00 on 02.01. The driver waits 30 minutes free. A child seat is mandatory in Hong Kong, so ask the provider for one"
+    },
+    {
+     "t": "10:00",
+     "pid": "",
+     "txt": "Border (usually Shenzhen Bay): on the Chinese side passengers walk through passport control while the car waits beyond the checkpoint. On a holiday it can add 30–60 minutes"
+    },
+    {
+     "t": "11:00",
+     "pid": "hkg",
+     "txt": "Airport, Terminal 2, around 11:00–11:30. Hong Kong Airlines check-in (counters usually open about 3 hours before and close 60 minutes before). Lunch at the airport, play areas near the gates"
+    },
+    {
+     "t": "14:55",
+     "pid": "",
+     "txt": "Flight HX548, arriving in Da Nang at 15:50"
+    }
+   ],
+   "food": [],
+   "tip": "Backups. Ferry: taxi to Shekou port 25–35 minutes, ferry at 11:00 (be at the port by 9:30), luggage is checked in right at the port, no Hong Kong border, about ₫1M per person (a 6-year-old pays the adult fare). Train: from Futian at 10:53 (seats were available), to the airport via West Kowloon and the Airport Express, check-in in town at Kowloon station. At the T1 gates there are Buzz Zones play areas (gates 31, 41, 62).",
+   "rain": ""
+  }
+ ]
+}

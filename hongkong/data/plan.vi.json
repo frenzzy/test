@@ -1,0 +1,538 @@
+{
+ "version": "2026-12-22a",
+ "days": [
+  {
+   "id": "d24",
+   "d": "24.12",
+   "w": "T5",
+   "iso": "2026-12-24",
+   "city": "hk",
+   "cover": "hkg",
+   "t": "Đến nơi",
+   "sum": "Tối đến nơi, ăn nhẹ ở sân bay rồi về khách sạn.",
+   "items": [
+    {
+     "t": "16:50",
+     "pid": "",
+     "txt": "Bay từ Đà Nẵng, HX549"
+    },
+    {
+     "t": "19:45",
+     "pid": "hkg",
+     "txt": "Đến T1. Người lớn dùng app Octopus for Tourists (cài sẵn trước). Thẻ trẻ em mua ngày 25.12 ở ga tàu điện ngầm"
+    },
+    {
+     "t": "20:30",
+     "pid": "",
+     "txt": "Ăn nhẹ ở sân bay: McDonald's tầng lửng L8 (trước khi qua kiểm soát) hoặc gần khách sạn, có McDonald's mở 24/24"
+    },
+    {
+     "t": "21:00",
+     "pid": "dorsett",
+     "txt": "Taxi về khách sạn khoảng 30 phút, tầm HK$250–300. Có bốn vali: đi hai taxi hoặc một taxi lớn"
+    }
+   ],
+   "food": [
+    "mcdt1",
+    "mcdtw",
+    "saizshek",
+    "shakemp"
+   ],
+   "tip": "Quán cà phê trong khách sạn mở đến 16:30. Siêu thị gần khách sạn nhất mở khuya là Wellcome ở Kwai Chung, đến 23:00.",
+   "rain": ""
+  },
+  {
+   "id": "d25",
+   "d": "25.12",
+   "w": "T6",
+   "iso": "2026-12-25",
+   "city": "hk",
+   "cover": "space",
+   "t": "Vũ trụ, LEGO và hội chợ Giáng sinh",
+   "sum": "Cả ngày ở Tsim Sha Tsui, tối đến khu Giáng sinh ở West Kowloon.",
+   "items": [
+    {
+     "t": "9:45",
+     "pid": "dorsett",
+     "txt": "Buổi sáng thong thả sau chuyến bay muộn. Ở ga Tai Wo Hau mua thẻ Octopus trẻ em cho bé (sân bay chỉ bán thẻ du lịch người lớn). Tàu điện ngầm đến Tsim Sha Tsui không phải đổi tuyến, khoảng 25 phút"
+    },
+    {
+     "t": "10:30",
+     "pid": "space",
+     "txt": "Bảo tàng Vũ trụ: một suất ở mái vòm (Space Theatre, đặt trước trên URBTIX, chọn suất tiếng Anh có dấu sao) và các phòng trưng bày, 1,5–2 giờ"
+    },
+    {
+     "t": "12:30",
+     "pid": "",
+     "txt": "Ăn trưa: Pici hoặc Flat Iron Burger gần đó"
+    },
+    {
+     "t": "14:00",
+     "pid": "k11",
+     "txt": "LEGOLAND Discovery Centre, 2–3 giờ. Vé online từ HK$199"
+    },
+    {
+     "t": "16:30",
+     "pid": "avenue",
+     "txt": "Đi dạo bờ cảng và Avenue of Stars"
+    },
+    {
+     "t": "17:30",
+     "pid": "",
+     "txt": "Ăn tối ở Elements đã đặt bàn: Luigi's (bàn trong nhà, không ngồi sân thượng) hoặc Tian Tian. Đến Elements đi taxi 10 phút (~HK$40–50) hoặc tàu East Tsim Sha Tsui → Austin rồi đi bộ 8 phút"
+    },
+    {
+     "t": "19:00",
+     "pid": "westk",
+     "txt": "WestK Christmas ở Art Park: cây thông 12 m, hội chợ, biểu diễn, vào cổng miễn phí, ngày 25.12 mở đến 01:00"
+    },
+    {
+     "t": "20:30",
+     "pid": "dorsett",
+     "txt": "Về bằng tàu điện ngầm: từ ga Kowloon đi tuyến Tung Chung đến Lai King, đổi sang Tsuen Wan line đến Tai Wo Hau, khoảng 20 phút. Taxi ở Elements ngày lễ phải xếp hàng"
+    }
+   ],
+   "food": [
+    "luigi",
+    "tiantian",
+    "thwwk",
+    "shakeel",
+    "flatiron",
+    "picitst",
+    "cheese"
+   ],
+   "tip": "Ngày 25 và 26 tháng 12 ở Hồng Kông là ngày nghỉ. Nên đặt bàn ăn tối trước hoặc đến trước 18:00.",
+   "rain": "Cả ngày gần như trong nhà: thay cho bờ cảng thì đi K11 MUSEA và Harbour City."
+  },
+  {
+   "id": "d26",
+   "d": "26.12",
+   "w": "T7",
+   "iso": "2026-12-26",
+   "city": "hk",
+   "cover": "peak",
+   "t": "Đỉnh Peak, SoHo và phà buổi tối",
+   "sum": "Sáng đi Peak Tram, lên Peak và ăn trưa trên đó, rồi SoHo và thang cuốn, tối đi phà ngắm đèn.",
+   "items": [
+    {
+     "t": "8:15",
+     "pid": "dorsett",
+     "txt": "Tàu điện ngầm đến Central (không đổi tuyến, khoảng 30 phút), cửa J2, rồi đi bộ 10–15 phút đến Garden Road"
+    },
+    {
+     "t": "9:00",
+     "pid": "peaktram",
+     "txt": "Lên Peak Tram lúc 9:00–9:15, khi hàng chờ còn ngắn. Mua trước online vé combo kèm Sky Terrace"
+    },
+    {
+     "t": "9:30",
+     "pid": "peak",
+     "txt": "Sky Terrace 428 và đi dạo vòng quanh đỉnh Peak"
+    },
+    {
+     "t": "11:30",
+     "pid": "",
+     "txt": "Ăn trưa trên đỉnh: Shake Shack hoặc Peak Pizza (mở từ sáng). Bubba Gump mở lúc 12:00, khi đó xuống núi lúc 13:30"
+    },
+    {
+     "t": "12:45",
+     "pid": "",
+     "txt": "Xuống bằng xe buýt 15 hoặc minibus xanh số 1, khoảng 30–40 phút, không phải xếp hàng chờ tàu"
+    },
+    {
+     "t": "14:15",
+     "pid": "escalator",
+     "txt": "Đi thang cuốn Mid-Levels lên SoHo, ăn xế, rồi đi bộ xuống bằng cầu thang"
+    },
+    {
+     "t": "16:45",
+     "pid": "starferry",
+     "txt": "Star Ferry từ Central sang Tsim Sha Tsui, ra giữa vịnh đúng lúc hoàng hôn (17:45), ngồi tầng trên"
+    },
+    {
+     "t": "17:30",
+     "pid": "",
+     "txt": "Ăn tối ở Tsim Sha Tsui, về bằng tàu điện ngầm từ Tsim Sha Tsui đến Tai Wo Hau không phải đổi tuyến"
+    }
+   ],
+   "food": [
+    "shakepeak",
+    "peakpizza",
+    "bubba",
+    "falcone",
+    "pizzaproj",
+    "thwcen",
+    "pici",
+    "picitst",
+    "flatiron",
+    "shakeaos"
+   ],
+   "tip": "Từ Peak đi về bằng xe buýt 15: ngày lễ tàu xuống cũng phải xếp hàng, ở đó có xếp hàng điện tử Queue Easy. Tối đi phà gió lớn, mang áo khoác.",
+   "rain": "Trời sương mù hoặc mưa thì lên Peak không đáng. Ngày 26 nghỉ nhẹ trong nhà (Hong Kong Science Museum ở TST East), còn Peak dời sang 28.12."
+  },
+  {
+   "id": "d27",
+   "d": "27.12",
+   "w": "CN",
+   "iso": "2026-12-27",
+   "city": "hk",
+   "cover": "ocean",
+   "t": "Ocean Park",
+   "sum": "Cả ngày ở công viên: gấu trúc, chim cánh cụt, thủy cung, cáp treo trên biển.",
+   "items": [
+    {
+     "t": "9:00",
+     "pid": "dorsett",
+     "txt": "Tàu điện ngầm: Tai Wo Hau → Admiralty (không đổi tuyến) → South Island Line → Ocean Park, khoảng 45 phút"
+    },
+    {
+     "t": "10:00",
+     "pid": "ocean",
+     "txt": "Buổi sáng ở Waterfront: gấu trúc, Grand Aquarium, khu trẻ em Whiskers Harbour, vòng quay ngựa gỗ"
+    },
+    {
+     "t": "12:30",
+     "pid": "",
+     "txt": "Ăn trưa ở tầng dưới: Neptune's cạnh cửa kính thủy cung"
+    },
+    {
+     "t": "14:00",
+     "pid": "",
+     "txt": "Cáp treo lên The Summit (sau bữa trưa đỡ đông hơn): chim cánh cụt ở Polar Adventure, Arctic Blast (bé cao 121 cm chơi được). Xuống bằng tàu Ocean Express"
+    },
+    {
+     "t": "17:30",
+     "pid": "",
+     "txt": "Ăn tối ở The Southside (một ga): N+ Burger hoặc Chef's Cuts, về nhà khoảng 45 phút"
+    }
+   ],
+   "food": [
+    "tuxedos",
+    "neptune",
+    "pizzaois",
+    "nplus",
+    "chefscuts"
+   ],
+   "tip": "Vé: người lớn HK$538, trẻ em HK$269, trên Klook thường rẻ hơn HK$20–60. Giờ mở cửa ngày 27.12 xem hôm trước trong Daily Schedule trên trang của công viên (tháng 12 năm 2025 là 10:00–19:00).",
+   "rain": "Ocean Park khi mưa: Grand Aquarium, gấu trúc, chim cánh cụt đều trong nhà. Cáp treo có thể ngừng chạy, khi đó lên núi bằng tàu Ocean Express."
+  },
+  {
+   "id": "d28",
+   "d": "28.12",
+   "w": "T2",
+   "iso": "2026-12-28",
+   "city": "hk",
+   "cover": "braemar",
+   "t": "Ngày nhẹ nhàng trước sinh nhật",
+   "sum": "Sáng không vội, đi bộ ngắn đến điểm ngắm cảnh Braemar Hill và đi tàu điện Ding Ding.",
+   "items": [
+    {
+     "t": "sáng",
+     "pid": "dorsett",
+     "txt": "Ngủ bù. Khách sạn có phòng trẻ em và giặt là 24/7"
+    },
+    {
+     "t": "11:00",
+     "pid": "braemar",
+     "txt": "Tàu điện ngầm đến Tin Hau, rồi minibus xanh 49M đến bến cuối, sau đó đi bộ theo đường mòn 10–15 phút. Cuối đường có đá trơn, nắm tay bé"
+    },
+    {
+     "t": "12:45",
+     "pid": "",
+     "txt": "Xuống bằng minibus xanh 25 thẳng đến Causeway Bay. Ăn trưa: Paradise Dynasty (xiaolongbao, mì) hoặc Pici"
+    },
+    {
+     "t": "14:00",
+     "pid": "dingding",
+     "txt": "Tàu điện Ding Ding từ Causeway Bay đến Central, khoảng 25 phút. Ngồi tầng hai, hàng đầu. HK$3,3 người lớn, HK$1,6 trẻ em"
+    },
+    {
+     "t": "15:00",
+     "pid": "dorsett",
+     "txt": "Tàu điện ngầm từ Central về. Ăn tối sớm gần khách sạn: Shake Shack ở Metroplaza (có xe đưa đón của khách sạn). Chuẩn bị cho Disney: liên kết vé và DPA trong app, kiểm tra giờ mở cửa công viên"
+    }
+   ],
+   "food": [
+    "paradise",
+    "picicwb",
+    "thwcen",
+    "shakeifc",
+    "shakemp",
+    "feather"
+   ],
+   "tip": "Nếu không muốn đi bộ: chợ cá vàng ở Mong Kok (khoảng 10:00–20:00) và chợ hoa ngay cạnh.",
+   "rain": "Hong Kong Science Museum (thứ Hai vẫn mở). Chợ cá vàng và Braemar Hill không hợp khi mưa."
+  },
+  {
+   "id": "d29",
+   "d": "29.12",
+   "w": "T3",
+   "iso": "2026-12-29",
+   "city": "hk",
+   "cover": "disney",
+   "t": "Disneyland, sinh nhật của bé",
+   "sum": "Bé tròn 6 tuổi. Vé và Premier Access cho 8 trò chơi đã mua.",
+   "items": [
+    {
+     "t": "8:30",
+     "pid": "dorsett",
+     "txt": "Taxi khoảng 25 phút, tầm HK$200. Hoặc tàu điện ngầm có đổi tuyến khoảng 50 phút, chặng cuối toa tàu có cửa sổ hình Mickey"
+    },
+    {
+     "t": "9:15",
+     "pid": "disney",
+     "txt": "Có mặt ở cổng trước giờ mở cửa 45 phút. Ở City Hall lấy huy hiệu Happy Birthday miễn phí"
+    },
+    {
+     "t": "10:00",
+     "pid": "",
+     "txt": "Từ giờ mở cửa chơi những trò không có trong DPA: Wandering Oaken's Sliding Sleighs và Toy Story Land. Frozen Ever After, Mystic Manor, Big Grizzly và Hyperspace Mountain chơi bằng DPA ban ngày (danh sách chính xác ở trên voucher)"
+    },
+    {
+     "t": "12:00",
+     "pid": "",
+     "txt": "Ăn trưa. Gặp Elsa (Playhouse in the Woods): có cần pass hay không, xem trong app vào buổi sáng"
+    },
+    {
+     "t": "13:00",
+     "pid": "",
+     "txt": "Giờ cao điểm hàng chờ: xem các show trong nhà — Mickey and the Wondrous Book, Festival of the Lion King. Diễu hành ban ngày Friendtastic! (giờ xem trong app)"
+    },
+    {
+     "t": "18:15",
+     "pid": "",
+     "txt": "Ở Main Street có lễ thắp đèn cây thông với tuyết và drone. Sau đó Momentous ở lâu đài lúc đóng cửa (theo trang tổng hợp, công viên mở đến 20:30). Chỗ xem tốt nhất là Castle Hub bên phải lâu đài"
+    },
+    {
+     "t": "21:00",
+     "pid": "dorsett",
+     "txt": "Taxi về khách sạn"
+    }
+   ],
+   "food": [
+    "mainst",
+    "starliner",
+    "royal",
+    "inkplate"
+   ],
+   "tip": "Hong Kong Disneyland Hotel đóng cửa từ 12.10.2026. Bữa trưa với nhân vật là Ink & Plate ở Hollywood Hotel: phải ra khỏi công viên 2–2,5 giờ và tốn khoảng HK$2 000–2 600 cho bốn người (ước tính). Cần quyết định trước khi đặt bàn. Chưa có xác nhận chính thức về việc quay lại công viên trong cùng ngày.",
+   "rain": "Mang áo mưa; drone và một số show có thể bị hủy, các trò chơi và show trong nhà vẫn hoạt động."
+  },
+  {
+   "id": "d30",
+   "d": "30.12",
+   "w": "T4",
+   "iso": "2026-12-30",
+   "city": "sz",
+   "cover": "wk",
+   "t": "Tàu cao tốc đến Thâm Quyến",
+   "sum": "14 phút đi tàu, cả hai cửa khẩu đều làm thủ tục ngay tại ga ở Hồng Kông. Chiều đi COCO Park.",
+   "items": [
+    {
+     "t": "10:30",
+     "pid": "dorsett",
+     "txt": "Rời khách sạn (hạn chót 11:00). Taxi đến West Kowloon khoảng 25 phút, HK$130–170; có hành lý nên đi taxi lớn hoặc hai taxi thường"
+    },
+    {
+     "t": "11:00",
+     "pid": "wk",
+     "txt": "Ga West Kowloon: soi chiếu an ninh và qua cả hai cửa khẩu. Cho vào trước giờ tàu 120 phút, nên có mặt muộn nhất 75–90 phút trước. Gia đình có trẻ em đến quầy có nhân viên (Staff Assistance). Bên kia cửa khẩu không có đồ ăn, nên ăn nhẹ trước khi vào"
+    },
+    {
+     "t": "12:34",
+     "pid": "",
+     "txt": "Tàu T5756 West Kowloon → Futian, 14 phút, toa 4. Vé đã mua, đi bằng đúng hộ chiếu đã dùng để đặt vé"
+    },
+    {
+     "t": "12:48",
+     "pid": "futianst",
+     "txt": "Ga Futian. Taxi hoặc DiDi về khách sạn: khoảng 4 km, 10–15 phút, ¥15–25. Hoặc tàu điện ngầm tuyến 3 đến ga cuối Futian Bonded Area (4 ga) rồi đi bộ 600 m"
+    },
+    {
+     "t": "13:15",
+     "pid": "qiuguo",
+     "txt": "Khách sạn: nhận phòng từ 14:00, gửi hành lý ở lễ tân. Ga Futian Bonded Area ngay gần, tuyến 3"
+    },
+    {
+     "t": "13:45",
+     "pid": "coco",
+     "txt": "COCO Park: tàu điện ngầm 3 ga không đổi tuyến (Shopping Park) hoặc taxi 10 phút. Ăn trưa, mua quà, khu vui chơi trẻ em. Kiểm tra Alipay, DiDi và eSIM. Nếu quán Moomin Café mở thì là bất ngờ cho bé, nhưng đừng hứa trước"
+    },
+    {
+     "t": "18:00",
+     "pid": "",
+     "txt": "Ăn tối ở COCO Park, đi ngủ sớm"
+    }
+   ],
+   "food": [
+    "ninety",
+    "shakecoco",
+    "gagacoco",
+    "popo",
+    "sushiro",
+    "moomincoco"
+   ],
+   "tip": "Hành lý trên tàu: tối đa 20 kg mỗi người lớn, tổng ba chiều một kiện không quá 130 cm. Vali 24\" hơi quá cỡ nhưng hiếm khi bị kiểm tra. Quanh khách sạn chỉ có văn phòng và quán Hồ Nam cay, nên đi ăn ở COCO Park.",
+   "rain": "COCO Park nằm hoàn toàn trong nhà."
+  },
+  {
+   "id": "d31",
+   "d": "31.12",
+   "w": "T5",
+   "iso": "2026-12-31",
+   "city": "sz",
+   "cover": "splendid",
+   "t": "OCT Harbour và đón năm mới",
+   "sum": "Ban ngày chơi khu Nickelodeon và dạo bờ sông, chiều nghỉ ở khách sạn, tối ăn sớm rồi xem show drone ở Splendid China.",
+   "items": [
+    {
+     "t": "10:30",
+     "pid": "qiuguo",
+     "txt": "Buổi sáng thong thả. DiDi đến OCT Harbour, khoảng 25 phút"
+    },
+    {
+     "t": "11:00",
+     "pid": "octharbour",
+     "txt": "Nickelodeon Playtime (10:00–21:00) — 2 giờ, sau đó dạo bờ sông"
+    },
+    {
+     "t": "13:00",
+     "pid": "",
+     "txt": "Ăn trưa ở OCT Harbour"
+    },
+    {
+     "t": "14:00",
+     "pid": "qiuguo",
+     "txt": "Nghỉ ở khách sạn"
+    },
+    {
+     "t": "16:00",
+     "pid": "",
+     "txt": "Rời khách sạn, 16:30 ăn tối năm mới sớm ở OCT Harbour đã đặt bàn (hoặc Pizza Hut ở đó — không cần đặt và dễ đoán)"
+    },
+    {
+     "t": "17:45",
+     "pid": "splendid",
+     "txt": "DiDi 5–10 phút đến Splendid China, vào cổng khoảng 18:00. Tech Carnival: show hơn 1000 drone, robot, công viên tuyết, show lửa. Vé trên Trip.com theo hộ chiếu, khi vào cổng cần hộ chiếu thật. Giá và giờ của lễ hội chưa công bố"
+    },
+    {
+     "t": "21:30",
+     "pid": "qiuguo",
+     "txt": "Về bằng tàu điện ngầm: tối giao thừa taxi và DiDi quá tải. Futian không có pháo hoa, nên đón năm mới trong phòng"
+    }
+   ],
+   "food": [
+    "pizzahutoct",
+    "xunwei",
+    "greentea",
+    "marriott"
+   ],
+   "tip": "Mang theo buổi tối: hộ chiếu bản gốc, áo khoác và mũ cho bé (3–4 giờ ngoài trời), sạc dự phòng, thẻ ghi địa chỉ khách sạn bằng tiếng Trung, ¥200–300 tiền mặt. Hẹn trước chỗ gặp nhau, bỏ vào túi bé tờ giấy ghi số điện thoại. Phương án dự phòng cho buổi tối là Window of the World có pháo hoa lúc nửa đêm, nhưng sẽ rất đông.",
+   "rain": "Nếu mưa, cả buổi tối ở OCT Harbour (Nickelodeon mở đến 21:00, ăn tối ngay đó). Vì vậy vé Splendid China mua sáng 31.12, đừng mua trước."
+  },
+  {
+   "id": "d01",
+   "d": "01.01",
+   "w": "T6",
+   "iso": "2027-01-01",
+   "city": "sz",
+   "cover": "seaworld",
+   "t": "Shekou và show ánh sáng",
+   "sum": "Ban ngày ở quảng trường cạnh con tàu ở Shekou và ăn trưa có view, sau đó nghỉ, tối xem show ánh sáng trên các tòa nhà chọc trời.",
+   "items": [
+    {
+     "t": "10:00",
+     "pid": "fuhua",
+     "txt": "Tùy ý: diễu hành năm mới trên Fuhua Rd cạnh COCO Park — nếu có thông báo cho năm 2027"
+    },
+    {
+     "t": "11:30",
+     "pid": "seaworld",
+     "txt": "DiDi đến Sea World ở Shekou, khoảng 30 phút: con tàu Minghua, cầu trượt hình bạch tuộc"
+    },
+    {
+     "t": "12:30",
+     "pid": "",
+     "txt": "Ăn trưa nhìn ra con tàu: pLeace island, Alla Torre hoặc BAIA (McDonald's ở khu C là phương án dự phòng)"
+    },
+    {
+     "t": "14:00",
+     "pid": "bay",
+     "txt": "Tùy ý — Shenzhen Bay Park ngay gần (xe đạp trẻ em ở các trạm «山海驿»). Hoặc về khách sạn luôn"
+    },
+    {
+     "t": "15:30",
+     "pid": "qiuguo",
+     "txt": "Nghỉ ở khách sạn"
+    },
+    {
+     "t": "17:30",
+     "pid": "coco",
+     "txt": "Ăn tối sớm ở COCO Park (tàu điện ngầm 3 ga trên tuyến 3)"
+    },
+    {
+     "t": "18:45",
+     "pid": "lianhua",
+     "txt": "Show ánh sáng ở Civic Center lúc 19:00: xem từ quảng trường theo lịch hẹn, hoặc từ chân đồi Lianhuashan, hoặc từ quảng trường ở Book City (ga Children's Palace, thêm 2 ga trên tuyến 3). Lên đỉnh đồi chỉ khi còn sức. Về nhà lúc 20:00"
+    }
+   ],
+   "food": [
+    "pleaceis",
+    "allatorre",
+    "baia",
+    "tequila",
+    "mcdsea",
+    "shakecoco",
+    "ninety",
+    "gagacoco"
+   ],
+   "tip": "Đài phun nước cạnh con tàu ở Sea World ngày 1.01 chạy mỗi 30 phút từ 19:00 đến 21:30 — nếu ở lại Shekou thì có thể bỏ show ánh sáng. Thay cho Shekou có thể đến Bảo tàng Khoa học ở Quang Minh: ngày 1.01 mở 09:30–17:00, ¥50, vé mua qua mini-program WeChat trước 6 ngày.",
+   "rain": "Shenzhen Bay MixC (có DADO), COCO Park hoặc Bảo tàng Khoa học ở Quang Minh."
+  },
+  {
+   "id": "d02",
+   "d": "02.01",
+   "w": "T7",
+   "iso": "2027-01-02",
+   "city": "sz",
+   "cover": "qiuguo",
+   "t": "Ra sân bay và bay về nhà",
+   "sum": "Nhiều khả năng đi xe từ khách sạn lúc 9:00 thẳng ra sân bay. Phương án dự phòng: phà từ Shekou hoặc tàu. Bay lúc 14:55.",
+   "items": [
+    {
+     "t": "7:30",
+     "pid": "qiuguo",
+     "txt": "Ăn sáng, thu dọn đồ. Mang theo đồ ăn nhẹ cho đường đi"
+    },
+    {
+     "t": "8:45",
+     "pid": "qiuguo",
+     "txt": "Rời khách sạn, mang đồ xuống sảnh lúc 8:50"
+    },
+    {
+     "t": "9:00",
+     "pid": "qiuguo",
+     "txt": "Đã chọn (nhiều khả năng): xe từ khách sạn đến sân bay Hồng Kông, Trip.com, minivan 6 chỗ, khoảng 2,47 triệu ₫ cả xe, hủy miễn phí đến 05:00 ngày 02.01. Tài xế chờ miễn phí 30 phút. Ở Hồng Kông ghế trẻ em là bắt buộc — hỏi nhà xe"
+    },
+    {
+     "t": "10:00",
+     "pid": "",
+     "txt": "Cửa khẩu (thường là Shenzhen Bay): bên phía Trung Quốc hành khách đi bộ qua kiểm soát hộ chiếu, xe chờ sau trạm. Ngày lễ có thể thêm 30–60 phút"
+    },
+    {
+     "t": "11:00",
+     "pid": "hkg",
+     "txt": "Sân bay, Terminal 2, khoảng 11:00–11:30. Làm thủ tục Hong Kong Airlines (quầy thường mở khoảng 3 giờ trước, đóng trước 60 phút). Ăn trưa ở sân bay, có khu vui chơi gần cổng"
+    },
+    {
+     "t": "14:55",
+     "pid": "",
+     "txt": "Chuyến bay HX548, đến Đà Nẵng lúc 15:50"
+    }
+   ],
+   "food": [],
+   "tip": "Phương án dự phòng. Phà: taxi đến cảng Shekou 25–35 phút, phà 11:00 (có mặt ở cảng lúc 9:30), gửi hành lý ngay tại cảng, không qua cửa khẩu Hồng Kông, khoảng 1 triệu ₫ mỗi người (bé 6 tuổi tính như người lớn). Tàu: từ Futian lúc 10:53 (còn chỗ), đến sân bay qua West Kowloon và Airport Express, làm thủ tục trong thành phố ở ga Kowloon. Ở sân bay gần cổng T1 có khu vui chơi Buzz Zones (cổng 31, 41, 62).",
+   "rain": ""
+  }
+ ]
+}

@@ -1,0 +1,3550 @@
+[
+ {
+  "id": "hkg",
+  "n": "Hong Kong Airport (HKG)",
+  "zh": "香港國際機場",
+  "lat": 22.3126,
+  "lon": 113.922,
+  "city": "hk",
+  "note": "Arrival 24.12 at 19:45 at Terminal 1. Departure 02.01 at 14:55: Hong Kong Airlines check-in is at Terminal 2, row Q.",
+  "kind": "move",
+  "short": "Airport",
+  "tips": [
+   "Buzz Zones kids' play areas near gates 31, 41 and 62.",
+   "Wonder Eggshell for ages 6–12 — 6th floor of the East Hall.",
+   "McDonald's open 24 hours — near gate 11."
+  ],
+  "address": "1 Sky Plaza Rd, Chek Lap Kok, New Territories, Hong Kong",
+  "website": "https://hongkongairport.com",
+  "rating": "4.5",
+  "reviews": "31,132",
+  "gmaps": "https://www.google.com/maps/place/Hong+Kong+International+Airport/@22.3139693,113.9290345,15z/data=!3m1!4b1!4m6!3m5!1s0x3403e2f3cc46c69d:0xf9f590821892369e!8m2!3d22.3134736!4d113.9137283!16zL20vMDFreTlj",
+  "photos": [
+   {
+    "t": "img/hkg/0-t.jpg",
+    "f": "img/hkg/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/hkg/1-t.jpg",
+    "f": "img/hkg/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/hkg/2-t.jpg",
+    "f": "img/hkg/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/hkg/3-t.jpg",
+    "f": "img/hkg/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/hkg/4-t.jpg",
+    "f": "img/hkg/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/hkg/5-t.jpg",
+    "f": "img/hkg/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Hong Kong International Airport Terminal 1"
+ },
+ {
+  "id": "dorsett",
+  "n": "Dorsett Tsuen Wan hotel",
+  "zh": "荃灣帝盛酒店",
+  "lat": 22.37003,
+  "lon": 114.12939,
+  "city": "hk",
+  "note": "24–30 December. Tai Wo Hau metro, exit B, about 8 minutes on foot. The free shuttle goes only to Metroplaza (Kwai Fong, exit D): from the hotel at :00 and :30 from 07:30 to 21:30, except 13:00 and 17:00; last one back 21:50. Reserve a seat at reception in advance.",
+  "kind": "hotel",
+  "short": "Dorsett",
+  "address": "28 Kin Chuen St, Kwai Chung, Hong Kong",
+  "website": "https://dorsetthotels.com",
+  "rating": "4.1",
+  "reviews": "4,029",
+  "gmaps": "https://www.google.com/maps/place/Dorsett+Tsuen+Wan+Hong+Kong/@22.3704753,114.1295482,17z/data=!4m9!3m8!1s0x3403f8902dbf6d59:0xa983fdb97de76bcb!5m2!4m1!1i2!8m2!3d22.3704753!4d114.1295482!16s%2Fg%2F1jmcg5zmb",
+  "photos": [
+   {
+    "t": "img/dorsett/0-t.jpg",
+    "f": "img/dorsett/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/dorsett/1-t.jpg",
+    "f": "img/dorsett/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/dorsett/2-t.jpg",
+    "f": "img/dorsett/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/dorsett/3-t.jpg",
+    "f": "img/dorsett/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/dorsett/4-t.jpg",
+    "f": "img/dorsett/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/dorsett/5-t.jpg",
+    "f": "img/dorsett/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Dorsett Tsuen Wan Hong Kong"
+ },
+ {
+  "id": "space",
+  "n": "Hong Kong Space Museum",
+  "zh": "香港太空館",
+  "lat": 22.29417,
+  "lon": 114.17187,
+  "city": "hk",
+  "note": "Planetarium with a dome theatre and interactive halls.",
+  "kind": "sight",
+  "hours": [
+   "Monday1–9 PM",
+   "Tuesday: closed (except public holidays)",
+   "Wednesday1–9 PM",
+   "Thursday1–9 PM",
+   "Friday (Christmas): 10 AM–9 PM (official, holiday)",
+   "Saturday(Boxing Day)10 AM–9 PM",
+   "Sunday10 AM–9 PM"
+  ],
+  "short": "Space Museum",
+  "price": [
+   "Exhibition halls: HK$10, concession HK$5, free under 4.",
+   "Space Theatre (dome): HK$40 / HK$30, concession HK$20 / HK$15. Children under 3 are not admitted.",
+   "Show tickets via URBTIX or the ticket office. They sell out on holidays, so better to buy ahead."
+  ],
+  "tips": [
+   "25.12 is a holiday: open 10:00–21:00. 24.12 until 17:00. Closed on Tuesdays.",
+   "Shows at 10:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00. Shows marked with an asterisk are in English; for the others you get headphones with English audio.",
+   "Currently showing: Explore 3D (28 min), Wild Asia (43 min), Shenzhou 13 (28 min)."
+  ],
+  "website": "https://hk.space.museum/",
+  "social": "https://www.facebook.com/hkspacemuseum",
+  "dur": "1.5–2 h with one show",
+  "kids": "The dome theatre and halls with buttons and rocket models are interesting for a 6-year-old. A show is 30–45 min.",
+  "address": "Hong Kong Space Museum, 10 Salisbury Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "phone": "+852 2721 0226",
+  "rating": "4.2",
+  "reviews": "7,094",
+  "gmaps": "https://www.google.com/maps/place/Hong+Kong+Space+Museum/@22.294288,114.171901,17z/data=!3m1!4b1!4m6!3m5!1s0x340400f3b16783a7:0x4f573dc200800902!8m2!3d22.294288!4d114.171901!16zL20vMDZoZDg5",
+  "photos": [
+   {
+    "t": "img/space/0-t.jpg",
+    "f": "img/space/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/space/1-t.jpg",
+    "f": "img/space/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/space/2-t.jpg",
+    "f": "img/space/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/space/3-t.jpg",
+    "f": "img/space/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/space/4-t.jpg",
+    "f": "img/space/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/space/5-t.jpg",
+    "f": "img/space/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Hong Kong Space Museum"
+ },
+ {
+  "id": "k11",
+  "n": "LEGOLAND Discovery Centre (K11 MUSEA)",
+  "zh": "K11 MUSEA",
+  "lat": 22.29459,
+  "lon": 114.17495,
+  "city": "hk",
+  "note": "Indoor LEGO centre: rides, 4D cinema, Miniland with Hong Kong built from bricks. In K11 MUSEA on the waterfront, floor B1.",
+  "kind": "sight",
+  "short": "LEGOLAND",
+  "price": [
+   "Online from HK$199 (up to 17–18% off when bought in advance), with VR HK$239.",
+   "More expensive at the ticket office. On Klook and Trip.com it is usually no cheaper than the official site."
+  ],
+  "tips": [
+   "10:00–19:00, last entry at 18:00.",
+   "Adults are admitted only with a child aged 2–11.",
+   "Christmas workshops run until 03.01."
+  ],
+  "website": "https://www.legolanddiscoverycentre.com/hong-kong/",
+  "dur": "2–3 h",
+  "kids": "The child's highlight of the day: slides, 4D cinema, building with LEGO. Adults sit nearby with coffee.",
+  "address": "Shop B131-133 B1, K11 MUSEA Victoria Dockside, 18 Salisbury Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "rating": "3.9",
+  "reviews": "635",
+  "hours": [
+   "Monday11 AM–7 PM",
+   "Tuesday11 AM–7 PM",
+   "Wednesday11 AM–7 PM",
+   "Thursday11 AM–7 PM",
+   "Friday(Christmas)11 AM–7 PM Hours might differ",
+   "Saturday(Boxing Day)10 AM–7 PM Hours might differ",
+   "Sunday10 AM–7 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/LEGOLAND+Discovery+Centre+Hong+Kong/@22.2942962,114.1729583,17z/data=!3m1!4b1!4m6!3m5!1s0x340401bc33d79e49:0xddaaffaeb5bb7450!8m2!3d22.2942962!4d114.1729583!16s%2Fg%2F11j5_xymzw",
+  "photos": [
+   {
+    "t": "img/k11/0-t.jpg",
+    "f": "img/k11/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/k11/1-t.jpg",
+    "f": "img/k11/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/k11/2-t.jpg",
+    "f": "img/k11/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/k11/3-t.jpg",
+    "f": "img/k11/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/k11/4-t.jpg",
+    "f": "img/k11/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/k11/5-t.jpg",
+    "f": "img/k11/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "LEGOLAND Discovery Centre Hong Kong K11 MUSEA"
+ },
+ {
+  "id": "avenue",
+  "n": "Tsim Sha Tsui Promenade and Avenue of Stars",
+  "zh": "星光大道",
+  "lat": 22.29415,
+  "lon": 114.17579,
+  "city": "hk",
+  "note": "View of the island's skyscrapers, Bruce Lee statue. Sunset around 17:45.",
+  "kind": "sight",
+  "short": "Avenue of Stars",
+  "price": "Free.",
+  "dur": "30–60 min",
+  "kids": "A walk and photos with a view; for kids, the Bruce Lee statue and the sea breeze.",
+  "gmaps": "https://www.google.com/maps/place/Ave+of+Stars,+Hong+Kong/@22.2959261,114.1768374,17z/data=!3m1!4b1!4m6!3m5!1s0x340400f19d96680b:0x382d1d4c1e0385b7!8m2!3d22.2959261!4d114.1768374!16s%2Fg%2F11b6ygk4b6",
+  "photos": [
+   {
+    "t": "img/avenue/0-t.jpg",
+    "f": "img/avenue/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/avenue/1-t.jpg",
+    "f": "img/avenue/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Avenue of Stars Hong Kong"
+ },
+ {
+  "id": "westk",
+  "n": "WestK Christmas — Christmas village at Art Park",
+  "zh": "西九文化區",
+  "lat": 22.30099,
+  "lon": 114.15913,
+  "city": "hk",
+  "note": "12 m tree, market, over 100 performances. The Elements mall is next door, good for dinner.",
+  "kind": "sight",
+  "short": "WestK Christmas",
+  "price": "Free entry.",
+  "tips": [
+   "Runs 04.12.2026–03.01.2027.",
+   "Weekdays 14:00–23:00, weekends 12:00–23:00, 24–26.12 and 31.12 until 01:00.",
+   "You can have a relaxed dinner and come afterwards — no need to rush."
+  ],
+  "website": "https://www.westk.hk/",
+  "dur": "1.5–2 h",
+  "kids": "The tree, the market, a big lawn to run on.",
+  "address": "West Kowloon Cultural District, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "phone": "+852 2200 0217",
+  "rating": "4.5",
+  "reviews": "788",
+  "gmaps": "https://www.google.com/maps/place/West+Kowloon+Art+Park/@22.2991007,114.1551603,17z/data=!3m1!4b1!4m6!3m5!1s0x3403ff59c546079f:0x6b2f4903bae1d980!8m2!3d22.2991007!4d114.1551603!16s%2Fg%2F11g0q9k3s2",
+  "photos": [
+   {
+    "t": "img/westk/0-t.jpg",
+    "f": "img/westk/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/westk/1-t.jpg",
+    "f": "img/westk/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/westk/2-t.jpg",
+    "f": "img/westk/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/westk/3-t.jpg",
+    "f": "img/westk/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/westk/4-t.jpg",
+    "f": "img/westk/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/westk/5-t.jpg",
+    "f": "img/westk/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Art Park West Kowloon Cultural District"
+ },
+ {
+  "id": "starferry",
+  "n": "Star Ferry: Tsim Sha Tsui → Central",
+  "zh": "天星小輪",
+  "lat": 22.29354,
+  "lon": 114.16799,
+  "city": "hk",
+  "note": "A historic ferry across the harbour, 10 minutes.",
+  "kind": "move",
+  "short": "Star Ferry",
+  "price": [
+   "On weekends an adult is about HK$6.5, a child (3–12) HK$3.9. Fares go up from 25.01.2027.",
+   "Pay with Octopus, a contactless card or coins."
+  ],
+  "tips": [
+   "Take the upper deck.",
+   "On weekends departures from Central every 6–8 minutes."
+  ],
+  "website": "https://www.starferry.com.hk/",
+  "dur": "20–30 min including waiting",
+  "kids": "A short ferry ride — kids like it.",
+  "address": "Hong Kong, 梳士巴利道",
+  "rating": "4.5",
+  "reviews": "5,047",
+  "hours": [
+   "Monday6:30 AM–11:30 PM",
+   "Tuesday6:30 AM–11:30 PM",
+   "Wednesday6:30 AM–11:30 PM",
+   "Thursday6:30 AM–11:30 PM",
+   "Friday(Christmas)6:30 AM–11:30 PM Hours might differ",
+   "Saturday(Boxing Day)6:30 AM–11:30 PM Hours might differ",
+   "Sunday6:30 AM–11:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Tsim+Sha+Tsui+Star+Ferry+Pier/@22.293973,114.1639621,17z/data=!4m10!1m2!2m1!1sTsim+Sha+Tsui+Star+Ferry+Pier!3m6!1s0x340400f3475fa8b7:0x4a2750a511ef9088!8m2!3d22.293973!4d114.1684682!15sCh1Uc2ltIFNoYSBUc3VpIFN0YXIgRmVycnkgUGllclofIh10c2ltIHNoYSB0c3VpIHN0YXIgZmVycnkgcGllcpIBBm1hcmluYZoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VRNWRIWmlaRXRCRUFF4AEA-gEECAAQNw!16s%2Fg%2F1t_kd3gn",
+  "photos": [
+   {
+    "t": "img/starferry/0-t.jpg",
+    "f": "img/starferry/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/starferry/1-t.jpg",
+    "f": "img/starferry/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/starferry/2-t.jpg",
+    "f": "img/starferry/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/starferry/3-t.jpg",
+    "f": "img/starferry/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/starferry/4-t.jpg",
+    "f": "img/starferry/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/starferry/5-t.jpg",
+    "f": "img/starferry/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Tsim Sha Tsui Star Ferry Pier"
+ },
+ {
+  "id": "peaktram",
+  "n": "Peak Tram — lower terminus on Garden Road",
+  "zh": "山頂纜車 花園道總站",
+  "lat": 22.2779,
+  "lon": 114.1597,
+  "city": "hk",
+  "note": "A funicular up to the Peak.",
+  "kind": "move",
+  "short": "Peak Tram",
+  "price": [
+   "Round trip: adult HK$116, child (3–11) HK$75.",
+   "One way: HK$82 / HK$52.",
+   "Combo \"round-trip tram + Sky Terrace 428\": adult HK$182, child HK$118 — HK$664 for the family."
+  ],
+  "tips": [
+   "26.12 is a holiday and a Saturday. An online ticket only skips the ticket-office queue; there is still a boarding queue, so arrive by 9:00–9:15.",
+   "Runs roughly 07:30–23:00.",
+   "Coming back you can take bus 15 or green minibus 1 — no queue."
+  ],
+  "website": "https://www.thepeak.com.hk/",
+  "dur": "7-minute ride; queue without a ticket up to 1–2 h",
+  "kids": "A steep climb, the car goes almost vertically — impressive.",
+  "photos": [
+   {
+    "t": "img/peaktram/0-t.jpg",
+    "f": "img/peaktram/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/peaktram/1-t.jpg",
+    "f": "img/peaktram/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/peaktram/2-t.jpg",
+    "f": "img/peaktram/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/peaktram/3-t.jpg",
+    "f": "img/peaktram/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/peaktram/4-t.jpg",
+    "f": "img/peaktram/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "山頂纜車 花園道總站"
+ },
+ {
+  "id": "peak",
+  "n": "Victoria Peak: Peak Tower and Sky Terrace 428",
+  "zh": "凌霄閣",
+  "lat": 22.27126,
+  "lon": 114.14999,
+  "city": "hk",
+  "note": "The viewing deck on the roof of Peak Tower — the main view of Hong Kong.",
+  "kind": "sight",
+  "short": "The Peak",
+  "price": "Sky Terrace 428 separately: HK$80 adult, HK$50 child. Cheaper in a combo with the Peak Tram.",
+  "tips": [
+   "Sky Terrace is open 08:30–22:00.",
+   "Have lunch up there: Bubba Gump with a view, Shake Shack, Peak Pizza."
+  ],
+  "website": "https://www.thepeak.com.hk/",
+  "dur": "2–3 h with lunch",
+  "kids": "The view from above and a walk around the Peak (flat path). Madame Tussauds inside — expensive and doubtful for a 6-year-old.",
+  "address": "1 Lugard Rd, The Peak, Hong Kong Island, Hong Kong",
+  "rating": "4.5",
+  "reviews": "4,258",
+  "gmaps": "https://www.google.com/maps/place/Sky+Terrace+428/@22.271205,114.1502533,17z/data=!3m1!4b1!4m6!3m5!1s0x3404007389785247:0x503462d5af6c90b2!8m2!3d22.271205!4d114.1502533!16s%2Fg%2F1jkyfk0mf",
+  "photos": [
+   {
+    "t": "img/peak/0-t.jpg",
+    "f": "img/peak/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/peak/1-t.jpg",
+    "f": "img/peak/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/peak/2-t.jpg",
+    "f": "img/peak/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/peak/3-t.jpg",
+    "f": "img/peak/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/peak/4-t.jpg",
+    "f": "img/peak/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/peak/5-t.jpg",
+    "f": "img/peak/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Sky Terrace 428 The Peak Tower"
+ },
+ {
+  "id": "escalator",
+  "n": "Central–Mid-Levels Escalator and SoHo",
+  "zh": "中環至半山自動扶梯",
+  "lat": 22.2791,
+  "lon": 114.15076,
+  "city": "hk",
+  "note": "The longest covered outdoor escalator: up through SoHo past cafés and street art.",
+  "kind": "sight",
+  "short": "Escalator",
+  "price": "Free.",
+  "tips": [
+   "06:00–10:00 it goes down, 10:00–24:00 up.",
+   "Ride up, walk down the stairs alongside. SoHo and PMQ are nearby."
+  ],
+  "dur": "1–1.5 h with SoHo",
+  "kids": "Riding up through the streets is fun for 10–15 minutes, then you walk.",
+  "address": "Jubilee St, Central, Hong Kong Island, Hong Kong",
+  "rating": "4.1",
+  "reviews": "10,812",
+  "hours": [
+   "Monday6 AM–12 AM",
+   "Tuesday6 AM–12 AM",
+   "Wednesday6 AM–12 AM",
+   "Thursday6 AM–12 AM",
+   "Friday(Christmas)6 AM–12 AM Hours might differ",
+   "Saturday(Boxing Day)6 AM–12 AM Hours might differ",
+   "Sunday6 AM–12 AM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Central-Mid-Levels+Escalators/@22.2838464,114.1549689,17z/data=!3m1!4b1!4m6!3m5!1s0x3404007b5f295693:0x26d418786a2b4570!8m2!3d22.2838464!4d114.1549689!16zL20vMDJqN2Ru",
+  "photos": [
+   {
+    "t": "img/escalator/0-t.jpg",
+    "f": "img/escalator/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/escalator/1-t.jpg",
+    "f": "img/escalator/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/escalator/2-t.jpg",
+    "f": "img/escalator/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/escalator/3-t.jpg",
+    "f": "img/escalator/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/escalator/4-t.jpg",
+    "f": "img/escalator/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/escalator/5-t.jpg",
+    "f": "img/escalator/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Central–Mid-Levels escalator"
+ },
+ {
+  "id": "dingding",
+  "n": "Ding Ding tram",
+  "zh": "香港電車",
+  "lat": 22.2818,
+  "lon": 114.1581,
+  "city": "hk",
+  "note": "A double-decker tram along the whole north shore of the island.",
+  "kind": "move",
+  "short": "Ding Ding",
+  "price": "HK$3.3 adult, HK$1.6 child (3–11) — per ride of any length. Octopus or exact change in coins.",
+  "tips": [
+   "Board at the back, pay at the front when you get off.",
+   "Upper deck, front row — the best view.",
+   "Runs roughly 06:00–24:00."
+  ],
+  "website": "https://www.hktramways.com/",
+  "dur": "30–60 min",
+  "kids": "The upper deck of an old tram, front row — kids like it.",
+  "address": "Whitty Street Tram Depot, Connaught Rd W, Hong Kong Island, Hong Kong",
+  "rating": "4.6",
+  "reviews": "34",
+  "gmaps": "https://www.google.com/maps/place/Hongkong+Tramways+Limited/@22.2884311,114.0658543,13z/data=!4m10!1m2!2m1!1sHong+Kong+Tramways!3m6!1s0x3403ff83d5f570a5:0xfd8fa3b7f1439012!8m2!3d22.2884311!4d114.1379521!15sChJIb25nIEtvbmcgVHJhbXdheXNaFCISaG9uZyBrb25nIHRyYW13YXlzkgEQY29ycG9yYXRlX29mZmljZZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyMUdjVkZyWkcxbFYwMTRWVlJyZUZGcE1IaFZWMnMwVVc1R1lWUldSUkFC4AEA-gEECAAQKA!16s%2Fg%2F1ypmn5pwx",
+  "photos": [
+   {
+    "t": "img/dingding/0-t.jpg",
+    "f": "img/dingding/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/dingding/1-t.jpg",
+    "f": "img/dingding/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/dingding/2-t.jpg",
+    "f": "img/dingding/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/dingding/3-t.jpg",
+    "f": "img/dingding/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/dingding/4-t.jpg",
+    "f": "img/dingding/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/dingding/5-t.jpg",
+    "f": "img/dingding/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Hong Kong Tramways"
+ },
+ {
+  "id": "braemar",
+  "n": "Braemar Hill viewpoint (Red Incense Burner Summit)",
+  "zh": "紅香爐峰",
+  "lat": 22.28642,
+  "lon": 114.20644,
+  "city": "hk",
+  "note": "Rocks above the city with a harbour view, without a long climb.",
+  "kind": "sight",
+  "short": "Braemar Hill",
+  "price": "Free, always open.",
+  "tips": [
+   "Green minibus 49M from Tin Hau metro (or 25 from Causeway Bay) to the Braemar Hill terminus.",
+   "Then about 2 minutes uphill along Braemar Hill Rd to St. Joan of Arc school, down the steps into an alley with graffiti, then 10–15 minutes along the trail with ribbons.",
+   "At the end there is a short steep section with smooth rocks: hold the child's hand, wear shoes with good soles."
+  ],
+  "dur": "1.5–2 h including the journey",
+  "kids": "A short trail and big rocks with a view. A 6-year-old can manage, but hold her hand on the last section.",
+  "address": "Hong Kong, Hong Kong Island, North Point, 金督馳馬徑",
+  "rating": "4.6",
+  "reviews": "1,187",
+  "hours": [
+   "MondayOpen 24 hours",
+   "TuesdayOpen 24 hours",
+   "WednesdayOpen 24 hours",
+   "ThursdayOpen 24 hours",
+   "Friday(Christmas)Open 24 hours Hours might differ",
+   "Saturday(Boxing Day)Open 24 hours Hours might differ",
+   "SundayOpen 24 hours"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Red+Incense+Burner+Summit/@22.2821614,114.1923757,17z/data=!4m10!1m2!2m1!1sRed+Incense+Burner+Summit+Braemar+Hill!3m6!1s0x340401aa076d3e09:0x187ce39afc6d68f0!8m2!3d22.2821614!4d114.1968818!15sCiZSZWQgSW5jZW5zZSBCdXJuZXIgU3VtbWl0IEJyYWVtYXIgSGlsbFooIiZyZWQgaW5jZW5zZSBidXJuZXIgc3VtbWl0IGJyYWVtYXIgaGlsbJIBC2hpa2luZ19hcmVhmgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVJZYUMxRVptUm5FQUXgAQD6AQQIFRBC!16s%2Fg%2F11cnsdny_x",
+  "photos": [
+   {
+    "t": "img/braemar/0-t.jpg",
+    "f": "img/braemar/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/braemar/1-t.jpg",
+    "f": "img/braemar/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/braemar/2-t.jpg",
+    "f": "img/braemar/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/braemar/3-t.jpg",
+    "f": "img/braemar/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/braemar/4-t.jpg",
+    "f": "img/braemar/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/braemar/5-t.jpg",
+    "f": "img/braemar/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Red Incense Burner Summit Braemar Hill"
+ },
+ {
+  "id": "goldfish",
+  "n": "Goldfish Market, Mong Kok",
+  "zh": "金魚街",
+  "lat": 22.32288,
+  "lon": 114.16983,
+  "city": "hk",
+  "note": "About 40 stalls with fish in bags and turtles. Nearby are the Flower Market and the Bird Garden on Yuen Po St (07:00–20:00).",
+  "kind": "extra",
+  "short": "Goldfish Market",
+  "price": "Free.",
+  "tips": [
+   "Most stalls are open roughly 10:00–20:00.",
+   "Ladies' Market on Tung Choi St opens around 12:00."
+  ],
+  "dur": "45–60 min",
+  "kids": "Fish, turtles, puppies in shop windows — kids find it interesting.",
+  "address": "43-49 Bute Street, Bute St, Prince Edward, Kowloon, Hong Kong",
+  "website": "https://goldfish-market.hk",
+  "rating": "4.0",
+  "reviews": "6,992",
+  "gmaps": "https://www.google.com/maps/place/Goldfish+Street/@22.3228283,114.1676753,18z/data=!4m10!1m2!2m1!1sGoldfish+Market+Tung+Choi+Street+North+Mong+Kok!3m6!1s0x340400c84e25e623:0x52a225065704865b!8m2!3d22.3228283!4d114.1699284!15sCi9Hb2xkZmlzaCBNYXJrZXQgVHVuZyBDaG9pIFN0cmVldCBOb3J0aCBNb25nIEtva1oxIi9nb2xkZmlzaCBtYXJrZXQgdHVuZyBjaG9pIHN0cmVldCBub3J0aCBtb25nIGtva5IBDWFxdWFyaXVtX3Nob3CaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVTTNhbkpVUTFsM0VBReABAPoBBAgAEEc!16s%2Fg%2F11c5_jj785",
+  "photos": [
+   {
+    "t": "img/goldfish/0-t.jpg",
+    "f": "img/goldfish/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/goldfish/1-t.jpg",
+    "f": "img/goldfish/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/goldfish/2-t.jpg",
+    "f": "img/goldfish/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/goldfish/3-t.jpg",
+    "f": "img/goldfish/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/goldfish/4-t.jpg",
+    "f": "img/goldfish/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/goldfish/5-t.jpg",
+    "f": "img/goldfish/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Goldfish Market Tung Choi Street North Mong Kok"
+ },
+ {
+  "id": "ocean",
+  "n": "Ocean Park",
+  "zh": "香港海洋公園",
+  "lat": 22.23477,
+  "lon": 114.17082,
+  "city": "hk",
+  "note": "Marine park: pandas, penguins, Grand Aquarium, a cable car over the sea.",
+  "kind": "sight",
+  "short": "Ocean Park",
+  "price": [
+   "Adult (12+) HK$538, child (3–11) HK$269, free under 3.",
+   "On Klook and Trip.com usually HK$20–60 cheaper. A surcharge may apply on peak days."
+  ],
+  "tips": [
+   "In December 2025 it was 10:00–19:00. Check the hours for 27.12 the day before in the Daily Schedule on the website.",
+   "At a height of 121 cm: Arctic Blast, Merry-Go-Round, Sea Life Carousel, Balloons Up-Up-And-Away, the whole Whiskers Harbour zone. Bumper Blaster — only from age 8.",
+   "The cable car and the Ocean Express funicular are included in the ticket. There is a queue for the cable car in the morning — go after lunch.",
+   "The 2026 Winter Gala programme is not confirmed."
+  ],
+  "website": "https://www.oceanpark.com.hk/",
+  "social": "https://www.instagram.com/oceanparkhongkong/",
+  "dur": "a full day, 7–8 h",
+  "kids": "Pandas, penguins, a huge aquarium, the cable car, kids' rides — everything for this age.",
+  "address": "Aberdeen, Hong Kong Island, Hong Kong",
+  "phone": "+852 3923 2323",
+  "rating": "4.3",
+  "reviews": "34,196",
+  "hours": [
+   "Monday10 AM–6:30 PM",
+   "Tuesday10 AM–6:30 PM",
+   "Wednesday10 AM–7 PM",
+   "Thursday10 AM–7 PM",
+   "Friday(Christmas)10 AM–7 PM Hours might differ",
+   "Saturday(Boxing Day)10 AM–7 PM Hours might differ",
+   "Sunday10 AM–7 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Ocean+Park/@22.2466607,114.1576995,15z/data=!4m10!1m2!2m1!1sOcean+Park+Hong+Kong!3m6!1s0x34040024320621e1:0xf3d1aa8549fb1946!8m2!3d22.2466607!4d114.1757239!15sChRPY2VhbiBQYXJrIEhvbmcgS29uZ1oWIhRvY2VhbiBwYXJrIGhvbmcga29uZ5IBDmFtdXNlbWVudF9wYXJr4AEA!16zL20vMDRfbjVs",
+  "photos": [
+   {
+    "t": "img/ocean/0-t.jpg",
+    "f": "img/ocean/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/ocean/1-t.jpg",
+    "f": "img/ocean/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/ocean/2-t.jpg",
+    "f": "img/ocean/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/ocean/3-t.jpg",
+    "f": "img/ocean/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/ocean/4-t.jpg",
+    "f": "img/ocean/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/ocean/5-t.jpg",
+    "f": "img/ocean/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Ocean Park Hong Kong"
+ },
+ {
+  "id": "disney",
+  "n": "Hong Kong Disneyland",
+  "zh": "香港迪士尼樂園",
+  "lat": 22.31307,
+  "lon": 114.04098,
+  "city": "hk",
+  "note": "Tickets for everyone and Disney Premier Access for 8 attractions are already bought. She turns 6 — a free Happy Birthday badge at City Hall.",
+  "kind": "sight",
+  "short": "Disneyland",
+  "price": "Already bought.",
+  "tips": [
+   "Hours for 29.12 are in the Hong Kong Disneyland app (10:00–20:30 per an aggregator). Check on 28.12.",
+   "Christmas season until 03.01: every evening a tree lighting with \"snow\" and drones.",
+   "Momentous — the night show at park closing, 20–28 minutes. Best spots: Castle Hub to the right of the castle or the end of Main Street.",
+   "Hong Kong Disneyland Hotel has been closed since 12.10.2026. The character buffet is only at Ink & Plate in the Hollywood Hotel."
+  ],
+  "website": "https://www.hongkongdisneyland.com/",
+  "social": "https://www.instagram.com/hkdisneyland/",
+  "dur": "a full day, 10–12 h",
+  "kids": "The main day of the trip.",
+  "address": "Lantau Island, New Territories, Hong Kong",
+  "rating": "4.5",
+  "reviews": "67,519",
+  "hours": [
+   "Monday10:30 AM–8 PM",
+   "Tuesday10:30 AM–8 PM",
+   "Wednesday10:30 AM–8 PM",
+   "Thursday10:30 AM–8 PM",
+   "Friday(Christmas)10:30 AM–8 PM Hours might differ",
+   "Saturday(Boxing Day)10 AM–8:30 PM Hours might differ",
+   "Sunday10 AM–8:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Hong+Kong+Disneyland/@22.3129666,114.0412819,17z/data=!3m1!4b1!4m6!3m5!1s0x3403fc2f53d3953d:0x35b3af6ce4475405!8m2!3d22.3129666!4d114.0412819!16zL20vMDIyenZy",
+  "photos": [
+   {
+    "t": "img/disney/0-t.jpg",
+    "f": "img/disney/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/disney/1-t.jpg",
+    "f": "img/disney/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/disney/2-t.jpg",
+    "f": "img/disney/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/disney/3-t.jpg",
+    "f": "img/disney/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/disney/4-t.jpg",
+    "f": "img/disney/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/disney/5-t.jpg",
+    "f": "img/disney/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Hong Kong Disneyland"
+ },
+ {
+  "id": "qiuguo",
+  "n": "Qiuguo Hotel (Futian Bonded Area)",
+  "zh": "秋果酒店(深圳福田口岸保税区店)",
+  "lat": 22.5135,
+  "lon": 114.0535,
+  "city": "sz",
+  "note": "30 December – 2 January. Check-in from 14:00, check-out by 14:00. Futian Bonded Area (福保) metro, about 600 m away — the terminus of line 3: 3 stops without changes to COCO Park (Shopping Park) and 4 to Futian station. Only offices and spicy cafés nearby — we will go eat at COCO Park. Confirm with the hotel in advance that they accept foreigners.",
+  "kind": "hotel",
+  "short": "Qiuguo",
+  "address": "桂花路17号, 福田保税区, 深圳",
+  "rating": "4.1",
+  "reviews": "27",
+  "gmaps": "https://www.google.com/maps/place/Qiuguo+Hotel/@22.5233509,114.038871,17z/data=!4m9!3m8!1s0x3403f150e9145f23:0x40152d56be282e6!5m2!4m1!1i2!8m2!3d22.5233509!4d114.038871!16s%2Fg%2F11j9cl93t1",
+  "photos": [
+   {
+    "t": "img/qiuguo/0-t.jpg",
+    "f": "img/qiuguo/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/qiuguo/1-t.jpg",
+    "f": "img/qiuguo/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/qiuguo/2-t.jpg",
+    "f": "img/qiuguo/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/qiuguo/3-t.jpg",
+    "f": "img/qiuguo/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/qiuguo/4-t.jpg",
+    "f": "img/qiuguo/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/qiuguo/5-t.jpg",
+    "f": "img/qiuguo/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "秋果酒店 深圳福田口岸保税区店"
+ },
+ {
+  "id": "coco",
+  "n": "COCO Park mall",
+  "zh": "星河COCO Park",
+  "lat": 22.53639,
+  "lon": 114.04887,
+  "city": "sz",
+  "note": "A big mall in Futian, 3 metro stops (line 3) or 10 minutes by taxi from the hotel: an outdoor playground, an indoor play area, 20+ restaurants.",
+  "kind": "sight",
+  "short": "COCO Park",
+  "tips": [
+   "Roughly 10:00–22:00.",
+   "Shopping Park metro, exit C."
+  ],
+  "dur": "2–3 h",
+  "kids": "An outdoor playground and an indoor play area.",
+  "address": "268 Fuhua Rd 3, 中心城 Futian District, Shenzhen, Guangdong Province, China, 518020",
+  "website": "https://cocopark.cn",
+  "phone": "+86 755 8202 1111",
+  "rating": "4.3",
+  "reviews": "1,004",
+  "gmaps": "https://www.google.com/maps/place/COCO+Park/@22.53323,114.054448,17z/data=!3m1!4b1!4m6!3m5!1s0x3403f40156e16cd7:0x3e9af7c15e4ed8c!8m2!3d22.53323!4d114.054448!16s%2Fg%2F155qphb2",
+  "photos": [
+   {
+    "t": "img/coco/0-t.jpg",
+    "f": "img/coco/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/coco/1-t.jpg",
+    "f": "img/coco/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/coco/2-t.jpg",
+    "f": "img/coco/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/coco/3-t.jpg",
+    "f": "img/coco/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/coco/4-t.jpg",
+    "f": "img/coco/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/coco/5-t.jpg",
+    "f": "img/coco/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "COCO Park Futian Shenzhen"
+ },
+ {
+  "id": "civic",
+  "n": "Civic Center light show",
+  "zh": "市民中心灯光秀",
+  "lat": 22.54637,
+  "lon": 114.05452,
+  "city": "sz",
+  "note": "The skyscrapers of central Futian turn into one big screen.",
+  "kind": "sight",
+  "short": "Light show",
+  "price": "Free.",
+  "tips": [
+   "There is no official New Year schedule: the show was stopped on 30.04.2026 for an upgrade. Probably on Fridays, Saturdays and holidays at 19:00, 20:00 and 21:00, about 15 minutes. Check on 30–31.12.",
+   "The square in front of Civic Center requires a WeChat reservation \"福田中心区夜景灯光预约导引服务\" (spots are released on the day of the show). Without one — watch from the top of Lianhuashan."
+  ],
+  "dur": "15-minute show",
+  "kids": "A light show on skyscrapers — impressive for kids too.",
+  "address": "China, Guangdong Province, Shenzhen, Futian District, 深南大道",
+  "rating": "4.6",
+  "reviews": "27",
+  "gmaps": "https://www.google.com/maps/place/%E6%B7%B1%E5%9C%B3%E5%B8%82%E6%B0%91%E4%B8%AD%E5%BF%83/@22.542955,114.0551819,17z/data=!4m10!1m2!2m1!1z5rex5Zyz5biC5rCR5Lit5b-D!3m6!1s0x3403f40e16c89767:0x51d7e6ad5593c6cf!8m2!3d22.542955!4d114.059688!15sChLmt7HlnLPluILmsJHkuK3lv4OSARFnb3Zlcm5tZW50X29mZmljZeABAA!16s%2Fg%2F1tmbsqmt",
+  "photos": [
+   {
+    "t": "img/civic/0-t.jpg",
+    "f": "img/civic/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/civic/1-t.jpg",
+    "f": "img/civic/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/civic/2-t.jpg",
+    "f": "img/civic/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/civic/3-t.jpg",
+    "f": "img/civic/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/civic/4-t.jpg",
+    "f": "img/civic/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/civic/5-t.jpg",
+    "f": "img/civic/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "深圳市民中心"
+ },
+ {
+  "id": "lizhi",
+  "n": "Lizhi Park",
+  "zh": "荔枝公园",
+  "lat": 22.54772,
+  "lon": 114.09743,
+  "city": "sz",
+  "note": "A lake, boats, greenery in the city centre — for when you need a breather.",
+  "kind": "sight",
+  "short": "Lizhi",
+  "dur": "about 1 h",
+  "kids": "A lake, boats, playgrounds.",
+  "address": "1001 Hongling Middle Rd, Futian District, Shenzhen, Guangdong Province, China, 518028",
+  "phone": "+86 755 8209 5655",
+  "rating": "4.2",
+  "reviews": "1,292",
+  "hours": [
+   "MondayOpen 24 hours",
+   "TuesdayOpen 24 hours",
+   "WednesdayOpen 24 hours",
+   "ThursdayOpen 24 hours",
+   "FridayOpen 24 hours",
+   "SaturdayOpen 24 hours",
+   "SundayOpen 24 hours"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Lizhi+Park/@22.546229,114.102018,17z/data=!3m1!4b1!4m6!3m5!1s0x3403f5b6cf27ff67:0x69c9cd7e50fc9bf7!8m2!3d22.546229!4d114.102018!16s%2Fg%2F1q6flw_ms",
+  "photos": [
+   {
+    "t": "img/lizhi/0-t.jpg",
+    "f": "img/lizhi/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/lizhi/1-t.jpg",
+    "f": "img/lizhi/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/lizhi/2-t.jpg",
+    "f": "img/lizhi/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/lizhi/3-t.jpg",
+    "f": "img/lizhi/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/lizhi/4-t.jpg",
+    "f": "img/lizhi/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Lizhi Park Futian Shenzhen"
+ },
+ {
+  "id": "octloft",
+  "n": "OCT-LOFT art cluster",
+  "zh": "华侨城创意文化园",
+  "lat": 22.54122,
+  "lon": 113.98862,
+  "city": "sz",
+  "note": "Former factories turned into an art quarter: coffee shops, bookshops, small stores, exhibitions.",
+  "kind": "sight",
+  "short": "OCT-LOFT",
+  "price": "Free entry; only some exhibitions are paid.",
+  "tips": [
+   "Cafés and shops roughly 10:00–22:00.",
+   "Metro line 1, Qiaocheng East station.",
+   "On December weekends there is sometimes a T-Street market."
+  ],
+  "dur": "45–60 min",
+  "kids": "A bit boring for kids: coffee shops and small stores. A short visit, then OCT Harbour.",
+  "address": "China, Guangdong Province, Shenzhen, Nanshan, 创意文化园",
+  "website": "https://octloft.cn",
+  "rating": "4.5",
+  "reviews": "36",
+  "gmaps": "https://www.google.com/maps/place/%E5%8D%8E%E4%BE%A8%E5%9F%8E%E5%88%9B%E6%84%8F%E6%96%87%E5%8C%96%E5%9B%AD/@22.5369468,113.9934833,17z/data=!3m1!4b1!4m6!3m5!1s0x3403f17360a99005:0xd31d43513e8c0fcc!8m2!3d22.5369468!4d113.9934833!16s%2Fg%2F11g_qc88bd",
+  "photos": [
+   {
+    "t": "img/octloft/0-t.jpg",
+    "f": "img/octloft/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/octloft/1-t.jpg",
+    "f": "img/octloft/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/octloft/2-t.jpg",
+    "f": "img/octloft/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/octloft/3-t.jpg",
+    "f": "img/octloft/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/octloft/4-t.jpg",
+    "f": "img/octloft/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/octloft/5-t.jpg",
+    "f": "img/octloft/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "华侨城创意文化园 南区"
+ },
+ {
+  "id": "splendid",
+  "n": "Splendid China — Tech Carnival",
+  "zh": "锦绣中华民俗村",
+  "lat": 22.53207,
+  "lon": 113.98474,
+  "city": "sz",
+  "note": "A park of miniatures and folk villages. From 23.12.2026 to 20.02.2027 — Tech Carnival.",
+  "kind": "sight",
+  "short": "Splendid China",
+  "price": [
+   "Usually: full day ¥220, evening ticket (from 17:30) ¥120, promotions ¥69–99.",
+   "Free only for children under 1.2 m. At 121 cm she needs a child ticket (about half price — to be confirmed).",
+   "Buy on Trip.com using passports. The real passport is required at the entrance; copies are not accepted."
+  ],
+  "tips": [
+   "Every evening: a show with 1000+ drones, robots, a snow park, night kayaks, a horse show, a fire show with sprays of molten iron (打铁花). Some shows cost extra.",
+   "Usually 10:00–21:30, last entry at 21:00. On holidays until 22:00.",
+   "Metro line 1, Huaqiaocheng station, exit D. Inside, it is handy to ride the electric cart."
+  ],
+  "dur": "3–4 h in the evening",
+  "kids": "A drone show, robots, a horse show, a fire show — an evening for everyone.",
+  "address": "GXJQ+FFX, Unnamed Road, 华侨城 Nanshan, Shenzhen, Guangdong Province, China",
+  "rating": "4.5",
+  "reviews": "175",
+  "gmaps": "https://www.google.com/maps/place/Splendid+China+Folk+Village/@22.5316525,113.9867302,18z/data=!4m10!1m2!2m1!1sSplendid+China+Folk+Culture+Village+Shenzhen!3m6!1s0x3403f1bc297c54cd:0xbe4d6cdb42f43bb8!8m2!3d22.5312356!4d113.9887197!15sCixTcGxlbmRpZCBDaGluYSBGb2xrIEN1bHR1cmUgVmlsbGFnZSBTaGVuemhlblouIixzcGxlbmRpZCBjaGluYSBmb2xrIGN1bHR1cmUgdmlsbGFnZSBzaGVuemhlbpIBCnRoZW1lX3BhcmuaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnhrWVZJeWFIVlVlbG95WlVaU1dXUkhWbXhVUlRoNFlucGtibG95WXhBQuABAPoBBAgAEEw!16zL20vMDYzbDho",
+  "photos": [
+   {
+    "t": "img/splendid/0-t.jpg",
+    "f": "img/splendid/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/splendid/1-t.jpg",
+    "f": "img/splendid/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/splendid/2-t.jpg",
+    "f": "img/splendid/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/splendid/3-t.jpg",
+    "f": "img/splendid/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/splendid/4-t.jpg",
+    "f": "img/splendid/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/splendid/5-t.jpg",
+    "f": "img/splendid/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Splendid China Folk Culture Village Shenzhen"
+ },
+ {
+  "id": "octharbour",
+  "n": "OCT Harbour (欢乐海岸)",
+  "zh": "欢乐海岸",
+  "lat": 22.52207,
+  "lon": 113.99278,
+  "city": "sz",
+  "note": "A waterfront with restaurants, a water show, the Nickelodeon Playtime indoor playground.",
+  "kind": "sight",
+  "short": "OCT Harbour",
+  "price": "Nickelodeon Playtime: price not found (roughly ¥150–250 per child).",
+  "tips": [
+   "Nickelodeon Playtime: 10:00–21:00, Tuesdays until 20:00.",
+   "Water show \"深蓝秘境\" at 20:00, entry from 19:25 — not verified.",
+   "Book New Year's dinner in advance."
+  ],
+  "dur": "2–3 h",
+  "kids": "Nickelodeon Playtime (Paw Patrol, SpongeBob) — great for a 6-year-old.",
+  "q": "欢乐海岸 深圳 南山"
+ },
+ {
+  "id": "seaworld",
+  "n": "Sea World, Shekou",
+  "zh": "海上世界",
+  "lat": 22.48329,
+  "lon": 113.91613,
+  "city": "sz",
+  "note": "A square by the Minghua ship, an octopus slide, lots of European restaurants.",
+  "kind": "sight",
+  "short": "Sea World",
+  "price": "Free.",
+  "tips": [
+   "Musical fountain on 1.01 (Friday): 19:00, 19:30, 20:00, 20:30, 21:00, 21:30. Does not run on Mondays.",
+   "Metro lines 2/12, Sea World station, exits A/D."
+  ],
+  "dur": "2–3 h with lunch",
+  "kids": "The square by the ship, the octopus slide, the fountain in the evening.",
+  "address": "China, Guangdong Province, Shenzhen, Nanshan, 太子路",
+  "rating": "4.5",
+  "reviews": "600",
+  "gmaps": "https://www.google.com/maps/place/Sea+World/@22.48329,113.916127,17z/data=!3m1!4b1!4m6!3m5!1s0x3403efa2aff14dfd:0xf4d8281edc6c46a1!8m2!3d22.48329!4d113.916127!16s%2Fg%2F155pwztr",
+  "photos": [
+   {
+    "t": "img/seaworld/0-t.jpg",
+    "f": "img/seaworld/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/seaworld/1-t.jpg",
+    "f": "img/seaworld/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/seaworld/2-t.jpg",
+    "f": "img/seaworld/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/seaworld/3-t.jpg",
+    "f": "img/seaworld/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/seaworld/4-t.jpg",
+    "f": "img/seaworld/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/seaworld/5-t.jpg",
+    "f": "img/seaworld/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Sea World Shekou Shenzhen"
+ },
+ {
+  "id": "bay",
+  "n": "Shenzhen Bay Park",
+  "zh": "深圳湾公园",
+  "lat": 22.50654,
+  "lon": 113.95348,
+  "city": "sz",
+  "note": "A long waterfront with a view of Hong Kong: bike paths, playgrounds, mangroves.",
+  "kind": "sight",
+  "short": "Shenzhen Bay",
+  "price": "Free entry. Bikes at \"Happyrest 山海驿\" stations — pay via Alipay or WeChat, price on site.",
+  "tips": [
+   "The stations have kids' bikes and helmets. Pick one up at one station, return it at any.",
+   "The flattest stretch with playgrounds is from 前海石公园 to 欢乐港湾, about 4 km.",
+   "The MixC mall with cafés is nearby."
+  ],
+  "dur": "2–3 h",
+  "kids": "Bikes (kids' ones available), playgrounds, a flat waterfront.",
+  "address": "GX43+J99, Nanshan, Shenzhen, Guangdong Province, China, 518065",
+  "rating": "4.6",
+  "reviews": "211",
+  "gmaps": "https://www.google.com/maps/place/Shenzhen+Bay+Park/@22.506537,113.9444678,16z/data=!4m10!1m2!2m1!1sShenzhen+Bay+Park!3m6!1s0x3403ee29df03458b:0x1362271a118fb657!8m2!3d22.506537!4d113.95348!15sChFTaGVuemhlbiBCYXkgUGFya1oTIhFzaGVuemhlbiBiYXkgcGFya5oBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyMWtOR1ZGZEZOV1ZVNHlaVlJzUlZoNlJubE1WRlpXVmpKd1JWSXdSUkFC4AEA-gEECAAQNQ!16s%2Fg%2F11b7_l3_pc",
+  "photos": [
+   {
+    "t": "img/bay/0-t.jpg",
+    "f": "img/bay/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/bay/1-t.jpg",
+    "f": "img/bay/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/bay/2-t.jpg",
+    "f": "img/bay/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/bay/3-t.jpg",
+    "f": "img/bay/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/bay/4-t.jpg",
+    "f": "img/bay/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/bay/5-t.jpg",
+    "f": "img/bay/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Shenzhen Bay Park"
+ },
+ {
+  "id": "wow",
+  "n": "Window of the World",
+  "zh": "世界之窗",
+  "lat": 22.53751,
+  "lon": 113.96861,
+  "city": "sz",
+  "note": "The city's main New Year venue: on 31.12 two drone shows, fireworks from the Eiffel Tower at midnight, a parade 19:00–19:45. It will be very crowded.",
+  "kind": "extra",
+  "price": "Usually: adult ¥220, child ¥110, evening ¥120. New Year prices are in the \"i深圳世界之窗+\" mini-program.",
+  "dur": "an evening, 3–4 h",
+  "kids": "Miniatures of the world, New Year shows.",
+  "address": "GXPG+46Q, Shennan Blvd, 华侨城 Nanshan, Shenzhen, Guangdong Province, China, 518058",
+  "rating": "4.5",
+  "reviews": "108",
+  "gmaps": "https://www.google.com/maps/place/Window+of+the+World+Ticket+Office/@22.535327,113.975609,17z/data=!3m1!4b1!4m6!3m5!1s0x3403f1f49953a403:0x530bb1d2f6b9ab72!8m2!3d22.535327!4d113.975609!16s%2Fg%2F12vqr4nm0",
+  "photos": [
+   {
+    "t": "img/wow/0-t.jpg",
+    "f": "img/wow/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/wow/1-t.jpg",
+    "f": "img/wow/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/wow/2-t.jpg",
+    "f": "img/wow/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/wow/3-t.jpg",
+    "f": "img/wow/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/wow/4-t.jpg",
+    "f": "img/wow/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Window of the World Shenzhen"
+ },
+ {
+  "id": "happy",
+  "n": "Bao'an: Happy Harbour, Meland, Binhai Cultural Park",
+  "zh": "欢乐港湾",
+  "lat": 22.54473,
+  "lon": 113.8845,
+  "city": "sz",
+  "note": "A Ferris wheel and the big Meland kids' play area, next to Shenzhen airport. Far from the hotel.",
+  "kind": "extra",
+  "dur": "2–3 h",
+  "kids": "The Ferris wheel and the big Meland play area.",
+  "address": "China, Guangdong Province, Shenzhen, Baoan, 15, 西南方向170米 邮政编码: 518052",
+  "rating": "4.5",
+  "reviews": "437",
+  "gmaps": "https://www.google.com/maps/place/Happy+Harbour/@22.5447288,113.8845005,17z/data=!3m1!4b1!4m6!3m5!1s0x3403ee9830aa7e1f:0x83e84a5f742fae9!8m2!3d22.5447288!4d113.8845005!16s%2Fg%2F11rv97l9rv",
+  "photos": [
+   {
+    "t": "img/happy/0-t.jpg",
+    "f": "img/happy/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/happy/1-t.jpg",
+    "f": "img/happy/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/happy/2-t.jpg",
+    "f": "img/happy/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/happy/3-t.jpg",
+    "f": "img/happy/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/happy/4-t.jpg",
+    "f": "img/happy/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Happy Harbour Bao'an Shenzhen"
+ },
+ {
+  "id": "fairy",
+  "n": "Fairy Lake Botanical Garden",
+  "zh": "仙湖植物园",
+  "lat": 22.5776,
+  "lon": 114.18257,
+  "city": "sz",
+  "note": "Luohu, in the east of the city. If you feel like nature.",
+  "kind": "extra",
+  "dur": "2–3 h",
+  "kids": "A botanical garden and a lake.",
+  "address": "China, Guangdong Province, Shenzhen, Luohu District, 仙湖路160号 邮政编码: 518004",
+  "website": "https://szbg.ac.cn",
+  "rating": "4.3",
+  "reviews": "249",
+  "gmaps": "https://www.google.com/maps/place/%E4%BB%99%E6%B9%96%E6%A4%8D%E7%89%A9%E5%9B%AD/@22.5775992,114.1825737,17z/data=!3m1!4b1!4m6!3m5!1s0x34040adcfff8b9ff:0xddeea1cdf95935b!8m2!3d22.5775992!4d114.1825737!16s%2Fg%2F12b02q6ns",
+  "photos": [
+   {
+    "t": "img/fairy/0-t.jpg",
+    "f": "img/fairy/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/fairy/1-t.jpg",
+    "f": "img/fairy/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/fairy/3-t.jpg",
+    "f": "img/fairy/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/fairy/4-t.jpg",
+    "f": "img/fairy/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Fairy Lake Botanical Garden Shenzhen"
+ },
+ {
+  "id": "wk",
+  "short": "West Kowloon",
+  "n": "West Kowloon station (high-speed rail)",
+  "zh": "香港西九龍站",
+  "lat": 22.30368,
+  "lon": 114.16492,
+  "city": "hk",
+  "note": "The high-speed train to Futian leaves from here, 14–19 minutes. Security screening and both border checks happen here, including on the way back.",
+  "kind": "move",
+  "dur": "screening and both borders 30–60 min — be there 75–90 min early",
+  "kids": null,
+  "address": "Austin Rd W, Jordan, Kowloon, Hong Kong",
+  "website": "https://highspeed.mtr.com.hk",
+  "rating": "4.1",
+  "reviews": "5,747",
+  "gmaps": "https://www.google.com/maps/place/Hong+Kong+West+Kowloon+Station/@22.304227,114.1604146,17z/data=!4m10!1m2!2m1!1sHong+Kong+West+Kowloon+Station!3m6!1s0x340400948068b28f:0xfe4a3ad178b4017!8m2!3d22.304227!4d114.1649207!15sCh5Ib25nIEtvbmcgV2VzdCBLb3dsb29uIFN0YXRpb25aICIeaG9uZyBrb25nIHdlc3Qga293bG9vbiBzdGF0aW9ukgENdHJhaW5fc3RhdGlvbpoBJENoZERTVWhOTUc5blMwVkpRMEZuVFVOWk5tOUlXbkpSUlJBQuABAPoBBAgAED8!16s%2Fg%2F11gm7tc3bq",
+  "photos": [
+   {
+    "t": "img/wk/0-t.jpg",
+    "f": "img/wk/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/wk/1-t.jpg",
+    "f": "img/wk/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/wk/2-t.jpg",
+    "f": "img/wk/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/wk/3-t.jpg",
+    "f": "img/wk/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/wk/4-t.jpg",
+    "f": "img/wk/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/wk/5-t.jpg",
+    "f": "img/wk/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Hong Kong West Kowloon Station"
+ },
+ {
+  "id": "futianst",
+  "short": "Futian station",
+  "n": "Futian station (high-speed rail)",
+  "zh": "福田站",
+  "lat": 22.54228,
+  "lon": 114.04964,
+  "city": "sz",
+  "note": "An underground station in central Futian, next to metro lines 2, 3 and 11. No border here — only security screening.",
+  "kind": "move",
+  "dur": "30–40 min for screening",
+  "kids": null,
+  "address": "China, Shenzhen, Futian District, 中心城 邮政编码: 518048",
+  "rating": "4.2",
+  "reviews": "71",
+  "gmaps": "https://www.google.com/maps/place/Futian+station/@22.539795,114.052871,17z/data=!3m1!4b1!4m6!3m5!1s0x3403f4089c00aaaf:0xa8c5c53d24992d78!8m2!3d22.539795!4d114.052871!16s%2Fg%2F11bc5q79rq",
+  "photos": [
+   {
+    "t": "img/futianst/0-t.jpg",
+    "f": "img/futianst/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/futianst/1-t.jpg",
+    "f": "img/futianst/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/futianst/2-t.jpg",
+    "f": "img/futianst/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/futianst/3-t.jpg",
+    "f": "img/futianst/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/futianst/4-t.jpg",
+    "f": "img/futianst/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/futianst/5-t.jpg",
+    "f": "img/futianst/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Futian Railway Station Shenzhen"
+ },
+ {
+  "id": "kowloonst",
+  "short": "Kowloon (Airport Express)",
+  "n": "Kowloon station (Airport Express)",
+  "zh": "九龍站",
+  "lat": 22.30492,
+  "lon": 114.1616,
+  "city": "hk",
+  "note": "Airport Express to the airport, 22 minutes. 10–15 minutes on foot from West Kowloon through Elements.",
+  "kind": "move",
+  "address": "West Kowloon, Kowloon, Hong Kong",
+  "rating": "4.1",
+  "reviews": "513",
+  "gmaps": "https://www.google.com/maps/place/Kowloon/@22.304306,114.161475,17z/data=!3m1!4b1!4m6!3m5!1s0x3404009156a3bde3:0xccb2331a5470c65a!8m2!3d22.304306!4d114.161475!16zL20vMDR5dHpm",
+  "photos": [
+   {
+    "t": "img/kowloonst/0-t.jpg",
+    "f": "img/kowloonst/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/kowloonst/1-t.jpg",
+    "f": "img/kowloonst/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Kowloon Station Airport Express"
+ },
+ {
+  "id": "lianhua",
+  "short": "Lianhuashan",
+  "n": "Lianhuashan Park — viewpoint for the light show",
+  "zh": "莲花山公园",
+  "lat": 22.5535,
+  "lon": 114.0545,
+  "city": "sz",
+  "note": "From the top you can see Civic Center and the whole light show, no reservation needed. A 20–25 minute climb.",
+  "kind": "sight",
+  "price": "Free.",
+  "tips": [
+   "Open 06:00–23:00, entry until 22:30.",
+   "At the top: the Deng Xiaoping statue and a view of Civic Center."
+  ],
+  "dur": "1–1.5 h",
+  "kids": "The show is visible from the square by Civic Center or from the foot of the hill; the 20–25 minute climb to the top only if you have the energy.",
+  "address": "6030 Hong Li Lu, Futian District, Shenzhen, Guangdong Province, China, 518036",
+  "phone": "+86 755 8306 7950",
+  "rating": "4.4",
+  "reviews": "1,164",
+  "gmaps": "https://www.google.com/maps/place/Lianhuashan+Park/@22.554571,114.057378,17z/data=!3m1!4b1!4m6!3m5!1s0x3403f473b276927d:0xb583aba8f8122753!8m2!3d22.554571!4d114.057378!16s%2Fg%2F155r80ld",
+  "photos": [
+   {
+    "t": "img/lianhua/0-t.jpg",
+    "f": "img/lianhua/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/lianhua/1-t.jpg",
+    "f": "img/lianhua/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/lianhua/2-t.jpg",
+    "f": "img/lianhua/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/lianhua/3-t.jpg",
+    "f": "img/lianhua/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/lianhua/4-t.jpg",
+    "f": "img/lianhua/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/lianhua/5-t.jpg",
+    "f": "img/lianhua/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Lianhuashan Park Shenzhen"
+ },
+ {
+  "id": "fuhua",
+  "short": "Parade",
+  "n": "New Year parade on Fuhua Rd",
+  "zh": "福华路 四海一家大巡游",
+  "lat": 22.5375,
+  "lon": 114.056,
+  "city": "sz",
+  "note": "Not confirmed for 2027: in 2026 the parade was on 1 January at 10:00 along Fuhua Rd, 1.6 km from One Avenue (卓悦中心) to Shopping Park station. Check the announcement on 30–31.12.",
+  "kind": "sight",
+  "dur": "about 1 h",
+  "kids": "If it happens: costumes, music.",
+  "q": "One Avenue Shenzhen 卓悦中心"
+ },
+ {
+  "id": "mcdt1",
+  "n": "McDonald's, airport T1, mezzanine L8 (before security)",
+  "lat": 22.31387,
+  "lon": 113.92998,
+  "c": "Fast food, 24 h",
+  "k": "nuggets, fries",
+  "p": "HK$50–80",
+  "h": "24 h",
+  "b": "Take the escalator up from the arrivals hall",
+  "city": "hk",
+  "address_fix": 1,
+  "kind": "food",
+  "address": "Departures Hall, L8 mezzanine, Terminal 1, HKG",
+  "website": "https://mcdonalds.com.hk",
+  "phone": "+852 3996 8817",
+  "rating": "3.7",
+  "reviews": "541",
+  "hours": [
+   "MondayOpen 24 hours",
+   "TuesdayOpen 24 hours",
+   "WednesdayOpen 24 hours",
+   "ThursdayOpen 24 hours",
+   "Friday(Christmas)Open 24 hours Hours might differ",
+   "Saturday(Boxing Day)Open 24 hours Hours might differ",
+   "SundayOpen 24 hours"
+  ],
+  "gmaps": "https://www.google.com/maps/place/McDonald's+(Airport+Central+Concourse+Restricted+Area)/@22.3145926,113.9281951,17z/data=!3m1!5s0x3403e2dd109accbf:0xaf547f25288ab07!4m10!1m2!2m1!1sMcDonald's+Hong+Kong+International+Airport+Terminal+1+Departures!3m6!1s0x3403e37138533b93:0x85ea3a9fd222cec2!8m2!3d22.3145926!4d113.9327012!15sCkBNY0RvbmFsZCdzIEhvbmcgS29uZyBJbnRlcm5hdGlvbmFsIEFpcnBvcnQgVGVybWluYWwgMSBEZXBhcnR1cmVzIgOIAQFaQiJAbWNkb25hbGQncyBob25nIGtvbmcgaW50ZXJuYXRpb25hbCBhaXJwb3J0IHRlcm1pbmFsIDEgZGVwYXJ0dXJlc5IBFGZhc3RfZm9vZF9yZXN0YXVyYW50mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJwQ2FtRkhiM3BhVjA0eFZWaFNNVnBFV2pKWFYzUm1XakJvVGxGc1JSQULgAQD6AQQIABA4!16s%2Fg%2F11sv5k6gz5",
+  "photos": [
+   {
+    "t": "img/mcdt1/0-t.jpg",
+    "f": "img/mcdt1/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/mcdt1/1-t.jpg",
+    "f": "img/mcdt1/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/mcdt1/2-t.jpg",
+    "f": "img/mcdt1/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/mcdt1/3-t.jpg",
+    "f": "img/mcdt1/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "McDonald's Hong Kong International Airport Terminal 1 Departures"
+ },
+ {
+  "id": "mcdtw",
+  "n": "McDonald's Tsuen Fu St (24 h)",
+  "lat": 22.36873,
+  "lon": 114.12226,
+  "c": "Fast food",
+  "k": "nuggets, fries",
+  "p": "HK$50–80",
+  "h": "24 h",
+  "b": "0.8 km from the hotel",
+  "city": "hk",
+  "kind": "food",
+  "gmaps": "https://www.google.com/maps/place/McDonald's+(Market+Rd)/@22.3740168,114.1150176,16z/data=!4m10!1m2!2m1!1sMcDonald's+Tsuen+Fu+Street+Tsuen+Wan!3m6!1s0x3403f8ed999791df:0x23a5569bc372fd68!8m2!3d22.3719118!4d114.1165124!15sCiRNY0RvbmFsZCdzIFRzdWVuIEZ1IFN0cmVldCBUc3VlbiBXYW4iA4gBAVomIiRtY2RvbmFsZCdzIHRzdWVuIGZ1IHN0cmVldCB0c3VlbiB3YW6SARRmYXN0X2Zvb2RfcmVzdGF1cmFudJoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyeFdkV1JGVGpGalNGbDBVVEpLTVU1V09VZFJha3B4Wkc1V1lWb3dSUkFC4AEA-gEECFkQEA!16s%2Fg%2F1td_w5w4",
+  "photos": [
+   {
+    "t": "img/mcdtw/0-t.jpg",
+    "f": "img/mcdtw/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/mcdtw/1-t.jpg",
+    "f": "img/mcdtw/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/mcdtw/2-t.jpg",
+    "f": "img/mcdtw/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/mcdtw/3-t.jpg",
+    "f": "img/mcdtw/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "McDonald's Tsuen Fu Street Tsuen Wan"
+ },
+ {
+  "id": "saizshek",
+  "n": "Saizeriya, Shek Yam (closest to the hotel)",
+  "lat": 22.37119,
+  "lon": 114.13899,
+  "c": "Cheap Italian from the Japanese",
+  "k": "pasta, pizza, corn soup, chicken",
+  "p": "HK$60–110",
+  "h": "until 22:00–22:30",
+  "b": "Rating 3.6, but cheap and the menu suits a child",
+  "city": "hk",
+  "kind": "food",
+  "address": "Hong Kong, New Territories, Kwai Chung, Lei Muk Rd, 120號LG2樓201號舖",
+  "website": "https://saizeriya.com.hk",
+  "rating": "3.6",
+  "reviews": "428",
+  "hours": [
+   "Monday11 AM–10 PM",
+   "Tuesday11 AM–10 PM",
+   "Wednesday11 AM–10 PM",
+   "Thursday11 AM–10 PM",
+   "Friday(Christmas)11 AM–10 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–10 PM Hours might differ",
+   "Sunday11 AM–10 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Saizeriya+(Shek+Yam)/@22.3714846,114.1385709,17z/data=!3m1!4b1!4m6!3m5!1s0x3403f88365ce7f4f:0x6402e376a2c6f1ff!8m2!3d22.3714846!4d114.1385709!16s%2Fg%2F11bc8_rr_z",
+  "photos": [
+   {
+    "t": "img/saizshek/0-t.jpg",
+    "f": "img/saizshek/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/saizshek/1-t.jpg",
+    "f": "img/saizshek/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/saizshek/2-t.jpg",
+    "f": "img/saizshek/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/saizshek/3-t.jpg",
+    "f": "img/saizshek/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Saizeriya Shek Yam Shopping Centre"
+ },
+ {
+  "id": "shakeaos",
+  "n": "Shake Shack, Avenue of Stars",
+  "lat": 22.29533,
+  "lon": 114.17622,
+  "c": "Burgers",
+  "k": "chicken bites, hot dog, fries, shake",
+  "p": "HK$100–160",
+  "h": "10:00–22:30",
+  "b": "No reservations, queues on 25–26.12",
+  "city": "hk",
+  "kind": "food",
+  "address": "24 Salisbury Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "website": "https://shakeshack.com.hk",
+  "phone": "+852 2657 1128",
+  "rating": "4.4",
+  "reviews": "71",
+  "hours": [
+   "Monday11 AM–10:30 PM",
+   "Tuesday11 AM–10:30 PM",
+   "Wednesday11 AM–10:30 PM",
+   "Thursday11 AM–10:30 PM",
+   "Friday(Christmas)11 AM–10:30 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–10:30 PM Hours might differ",
+   "Sunday11 AM–10:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Shake+Shack+(Avenue+of+Stars)/@22.2953088,114.176276,17z/data=!3m1!4b1!4m6!3m5!1s0x340401c27416b179:0x49e3415b0e832b5e!8m2!3d22.2953088!4d114.176276!16s%2Fg%2F11z6q7mcb2",
+  "photos": [
+   {
+    "t": "img/shakeaos/0-t.jpg",
+    "f": "img/shakeaos/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/shakeaos/1-t.jpg",
+    "f": "img/shakeaos/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/shakeaos/2-t.jpg",
+    "f": "img/shakeaos/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/shakeaos/3-t.jpg",
+    "f": "img/shakeaos/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Shake Shack Avenue of Stars"
+ },
+ {
+  "id": "pizzaemp",
+  "n": "PizzaExpress, Empire Centre",
+  "lat": 22.29721,
+  "lon": 114.17396,
+  "c": "Pizza, pasta",
+  "k": "pizza, pasta, dough balls",
+  "p": "HK$180–250",
+  "h": "holidays 09:00–22:00",
+  "b": "On 25.12 reserve: +852 3164 1338",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop G31-33, 49-51 Empire Centre, 68 Mody Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "phone": "+852 3164 1338",
+  "rating": "4.1",
+  "reviews": "506",
+  "hours": [
+   "Monday11:30 AM–10 PM",
+   "Tuesday11:30 AM–10 PM",
+   "Wednesday11:30 AM–10 PM",
+   "Thursday11:30 AM–10 PM",
+   "Friday(Christmas)11:30 AM–10 PM Hours might differ",
+   "Saturday(Boxing Day)9 AM–10 PM Hours might differ",
+   "Sunday9 AM–10 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/PizzaExpress/@22.2984775,114.1782362,17z/data=!3m1!4b1!4m6!3m5!1s0x340400ef99dac79f:0xa69f62aaefe991f7!8m2!3d22.2984775!4d114.1782362!16s%2Fg%2F11dfh2hh4l",
+  "photos": [
+   {
+    "t": "img/pizzaemp/0-t.jpg",
+    "f": "img/pizzaemp/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/pizzaemp/1-t.jpg",
+    "f": "img/pizzaemp/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/pizzaemp/2-t.jpg",
+    "f": "img/pizzaemp/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/pizzaemp/3-t.jpg",
+    "f": "img/pizzaemp/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "PizzaExpress Empire Centre Tsim Sha Tsui"
+ },
+ {
+  "id": "cheese",
+  "n": "The Cheesecake Factory, Harbour City",
+  "lat": 22.29814,
+  "lon": 114.16822,
+  "c": "American, kids' menu",
+  "k": "mac and cheese, pasta, pizza, chicken",
+  "p": "HK$250–350",
+  "h": "10:00/11:00–23:00",
+  "b": "On 25–26.12 reserve or come early",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop G102, G/F, Gateway Arcade, Harbour City, 25 Canton Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "website": "https://thecheesecakefactory.hk",
+  "phone": "+852 2791 6628",
+  "rating": "4.1",
+  "reviews": "3,555",
+  "hours": [
+   "Monday11 AM–10 PM",
+   "Tuesday11 AM–10 PM",
+   "Wednesday11 AM–10 PM",
+   "Thursday11 AM–10 PM",
+   "Friday(Christmas)11 AM–11 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–11 PM Hours might differ",
+   "Sunday10 AM–10 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/The+Cheesecake+Factory/@22.2995109,114.1679292,17z/data=!3m1!4b1!4m6!3m5!1s0x340400ed359d34e3:0xb3beec7351062d89!8m2!3d22.2995109!4d114.1679292!16s%2Fg%2F11g6vm47zs",
+  "photos": [
+   {
+    "t": "img/cheese/0-t.jpg",
+    "f": "img/cheese/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/cheese/1-t.jpg",
+    "f": "img/cheese/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/cheese/2-t.jpg",
+    "f": "img/cheese/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/cheese/3-t.jpg",
+    "f": "img/cheese/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "The Cheesecake Factory Harbour City"
+ },
+ {
+  "id": "shakeel",
+  "n": "Shake Shack, Elements 2/F",
+  "lat": 22.30492,
+  "lon": 114.16221,
+  "c": "Burgers",
+  "k": "chicken, fries",
+  "p": "HK$100–160",
+  "h": "until 22:30",
+  "b": "No reservations",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop 2001B, 2/F, Elements, 1 Austin Rd W, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "phone": "+852 2768 8862",
+  "rating": "4.4",
+  "reviews": "83",
+  "hours": [
+   "Monday8 AM–10:30 PM",
+   "Tuesday8 AM–10:30 PM",
+   "Wednesday8 AM–10:30 PM",
+   "Thursday8 AM–10:30 PM",
+   "Friday(Christmas)8 AM–10:30 PM Hours might differ",
+   "Saturday(Boxing Day)8:30 AM–10:30 PM Hours might differ",
+   "Sunday8:30 AM–10:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Shake+Shack+(Elements)/@22.303527,114.162874,17z/data=!3m1!4b1!4m6!3m5!1s0x340401004bccae0f:0xdf15f14efcbb04f0!8m2!3d22.303527!4d114.162874!16s%2Fg%2F11mldk4bsq",
+  "photos": [
+   {
+    "t": "img/shakeel/0-t.jpg",
+    "f": "img/shakeel/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/shakeel/1-t.jpg",
+    "f": "img/shakeel/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/shakeel/2-t.jpg",
+    "f": "img/shakeel/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/shakeel/3-t.jpg",
+    "f": "img/shakeel/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Shake Shack ELEMENTS"
+ },
+ {
+  "id": "bubba",
+  "n": "Bubba Gump, Peak Tower L3",
+  "lat": 22.27121,
+  "lon": 114.15025,
+  "c": "American, city view",
+  "k": "chicken strips, mac and cheese, burger",
+  "p": "HK$250–350",
+  "h": "from 12:00",
+  "b": "Reserve a window table: +852 2849 2867",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop 304-305, Level 3, The Peak Tower, 128 Peak Rd, The Peak, Hong Kong Island, Hong Kong",
+  "website": "https://bubbagump.hk",
+  "phone": "+852 2849 2867",
+  "rating": "4.6",
+  "reviews": "2,867",
+  "gmaps": "https://www.google.com/maps/place/Bubba+Gump+Shrimp+Co.+Restaurant+%26+Bar/@22.2712975,114.1497899,17z/data=!3m1!4b1!4m6!3m5!1s0x3404007315830acf:0x5a821da22c1efb4c!8m2!3d22.2712975!4d114.1497899!16s%2Fg%2F1tp24wrh",
+  "photos": [
+   {
+    "t": "img/bubba/0-t.jpg",
+    "f": "img/bubba/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/bubba/1-t.jpg",
+    "f": "img/bubba/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/bubba/2-t.jpg",
+    "f": "img/bubba/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/bubba/3-t.jpg",
+    "f": "img/bubba/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Bubba Gump Peak Tower"
+ },
+ {
+  "id": "shakepeak",
+  "n": "Shake Shack, Peak Tower",
+  "lat": 22.27126,
+  "lon": 114.14999,
+  "c": "Burgers",
+  "k": "chicken, fries",
+  "p": "HK$100–160",
+  "h": "09:30–22:00",
+  "b": "No reservations",
+  "city": "hk",
+  "kind": "food",
+  "address": "Hong Kong, Hong Kong Island, The Peak, Peak Rd, 128號山頂凌霄閣地面 G15-16號舖",
+  "website": "https://shakeshack.com.hk",
+  "phone": "+852 2813 6898",
+  "rating": "4.5",
+  "reviews": "26",
+  "hours": [
+   "Monday9:30 AM–10 PM",
+   "Tuesday9:30 AM–10 PM",
+   "Wednesday9:30 AM–10 PM",
+   "Thursday9:30 AM–10 PM",
+   "Friday(Christmas)9:30 AM–10 PM Hours might differ",
+   "Saturday(Boxing Day)9:30 AM–10 PM Hours might differ",
+   "Sunday9:30 AM–10 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Shake+Shack+(The+Peak+Tower)/@22.2712975,114.1497899,17z/data=!3m1!4b1!4m6!3m5!1s0x340401f01feb77b5:0x1e4e05f21f4412b0!8m2!3d22.2712975!4d114.1497899!16s%2Fg%2F11nhglwrmv",
+  "photos": [
+   {
+    "t": "img/shakepeak/0-t.jpg",
+    "f": "img/shakepeak/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/shakepeak/1-t.jpg",
+    "f": "img/shakepeak/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/shakepeak/2-t.jpg",
+    "f": "img/shakepeak/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/shakepeak/3-t.jpg",
+    "f": "img/shakepeak/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Shake Shack The Peak Tower"
+ },
+ {
+  "id": "peakpizza",
+  "n": "Peak Pizza, Peak Galleria",
+  "lat": 22.27036,
+  "lon": 114.14987,
+  "c": "Pizza by the slice",
+  "k": "a slice of pizza",
+  "p": "HK$60–120",
+  "h": "Sat 11:00–21:00",
+  "b": "Fast and cheap",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop G08 G/F, The Peak Galleria, 118 Peak Rd, Central, The Peak, Hong Kong Island, Hong Kong",
+  "website": "https://peak-pizza.com",
+  "phone": "+852 2154 6151",
+  "rating": "4.6",
+  "reviews": "146",
+  "hours": [
+   "Monday12–9 PM",
+   "Tuesday12–9 PM",
+   "Wednesday12–9 PM",
+   "Thursday12–9 PM",
+   "Friday(Christmas)12–9 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–9 PM Hours might differ",
+   "Sunday11 AM–9 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Peak+Pizza/@22.2706086,114.1497187,17z/data=!3m1!4b1!4m6!3m5!1s0x34040100720330d5:0x116aee8d8aa9bcb9!8m2!3d22.2706086!4d114.1497187!16s%2Fg%2F11wxqpqljn",
+  "photos": [
+   {
+    "t": "img/peakpizza/0-t.jpg",
+    "f": "img/peakpizza/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/peakpizza/1-t.jpg",
+    "f": "img/peakpizza/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/peakpizza/2-t.jpg",
+    "f": "img/peakpizza/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/peakpizza/3-t.jpg",
+    "f": "img/peakpizza/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Peak Pizza Peak Galleria"
+ },
+ {
+  "id": "falcone",
+  "n": "FALCONE, Peak Galleria",
+  "lat": 22.27093,
+  "lon": 114.1501,
+  "c": "Neapolitan pizza, pasta",
+  "k": "margherita, pasta",
+  "p": "HK$200–350",
+  "h": "Sat 10:00–21:00",
+  "b": "Call ahead: 2154 6143",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop G02, G/F, Peak Galleria, 118 Peak Rd, The Peak, Hong Kong Island, Hong Kong",
+  "website": "https://pizzeriafalcone.com",
+  "phone": "+852 2154 6143",
+  "rating": "4.7",
+  "reviews": "374",
+  "hours": [
+   "Monday12–9 PM",
+   "Tuesday12–9 PM",
+   "Wednesday12–9 PM",
+   "Thursday12–9 PM",
+   "Friday(Christmas)12–9 PM Hours might differ",
+   "Saturday(Boxing Day)10 AM–9 PM Hours might differ",
+   "Sunday10 AM–9 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/FALCONE+Peak/@22.2710174,114.1500806,17z/data=!3m1!4b1!4m6!3m5!1s0x3404013c0b3bd973:0xfe1fa73a286d2820!8m2!3d22.2710174!4d114.1500806!16s%2Fg%2F11x1n1yv55",
+  "photos": [
+   {
+    "t": "img/falcone/0-t.jpg",
+    "f": "img/falcone/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/falcone/1-t.jpg",
+    "f": "img/falcone/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/falcone/2-t.jpg",
+    "f": "img/falcone/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/falcone/3-t.jpg",
+    "f": "img/falcone/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "FALCONE Peak Galleria"
+ },
+ {
+  "id": "pici",
+  "n": "Pici, SoHo",
+  "lat": 22.28316,
+  "lon": 114.15221,
+  "c": "Fresh pasta",
+  "k": "pasta with tomato or butter",
+  "p": "HK$200–300",
+  "h": "~12:00–22:00",
+  "b": "No reservations, there is a queue — come at opening",
+  "city": "hk",
+  "kind": "food",
+  "address": "地舖, 24 - 26 Aberdeen Street 中環蘇豪, Aberdeen St, Central, Hong Kong Island, Hong Kong",
+  "website": "https://pici.hk",
+  "phone": "+852 2755 5233",
+  "rating": "4.9",
+  "reviews": "14,667",
+  "hours": [
+   "Monday11:30 AM–10 PM",
+   "Tuesday11:30 AM–10 PM",
+   "Wednesday11:30 AM–10 PM",
+   "Thursday11:30 AM–10 PM",
+   "Friday(Christmas)11:30 AM–11 PM Hours might differ",
+   "Saturday(Boxing Day)11:30 AM–11 PM Hours might differ",
+   "Sunday11:30 AM–10 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Pici+(Central)/@22.2830887,114.1522726,17z/data=!3m1!4b1!4m6!3m5!1s0x3404007b9ad3ffff:0xf5c1ef2bf0bce03e!8m2!3d22.2830887!4d114.1522726!16s%2Fg%2F11hb6rw2s9",
+  "photos": [
+   {
+    "t": "img/pici/0-t.jpg",
+    "f": "img/pici/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/pici/1-t.jpg",
+    "f": "img/pici/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/pici/2-t.jpg",
+    "f": "img/pici/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/pici/3-t.jpg",
+    "f": "img/pici/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Pici Aberdeen Street SoHo"
+ },
+ {
+  "id": "shakeifc",
+  "n": "Shake Shack, ifc mall L4",
+  "lat": 22.28528,
+  "lon": 114.15898,
+  "c": "Burgers, harbour view",
+  "k": "chicken, fries",
+  "p": "HK$100–160",
+  "h": "10:30–22:30",
+  "b": "No reservations",
+  "city": "hk",
+  "kind": "food",
+  "address": "Two International Finance Centre, 4018,4F IFC, Finance St, Central, Hong Kong Island, Hong Kong",
+  "website": "https://shakeshack.com.hk",
+  "phone": "+852 2522 5608",
+  "rating": "4.3",
+  "reviews": "3,151",
+  "hours": [
+   "Monday10:30 AM–10:30 PM",
+   "Tuesday10:30 AM–10:30 PM",
+   "Wednesday10:30 AM–10:30 PM",
+   "Thursday10:30 AM–10:30 PM",
+   "Friday(Christmas)10:30 AM–10:30 PM Hours might differ",
+   "Saturday(Boxing Day)10:30 AM–10:30 PM Hours might differ",
+   "Sunday10:30 AM–10:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Shake+Shack+(ifc+mall)/@22.2853732,114.1589297,17z/data=!3m1!4b1!4m6!3m5!1s0x340401d841118e63:0xef8598cba0c47f54!8m2!3d22.2853732!4d114.1589297!16s%2Fg%2F11f61pjg6w",
+  "photos": [
+   {
+    "t": "img/shakeifc/0-t.jpg",
+    "f": "img/shakeifc/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/shakeifc/1-t.jpg",
+    "f": "img/shakeifc/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/shakeifc/2-t.jpg",
+    "f": "img/shakeifc/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/shakeifc/3-t.jpg",
+    "f": "img/shakeifc/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Shake Shack ifc mall"
+ },
+ {
+  "id": "tuxedos",
+  "n": "Tuxedos — lunch next to the penguins",
+  "lat": 22.2355,
+  "lon": 114.17125,
+  "c": "European and Asian, kids' set",
+  "k": "kids' set",
+  "p": "HK$120–220",
+  "h": "11:00–17:00",
+  "b": "Inside the park, no reservations",
+  "city": "hk",
+  "kind": "food",
+  "address": "Ocean Park, Hong Kong Island, Hong Kong",
+  "website": "https://oceanpark.com.hk",
+  "phone": "+852 2813 8392",
+  "rating": "3.7",
+  "reviews": "460",
+  "hours": [
+   "Monday11 AM–5 PM",
+   "Tuesday11 AM–5 PM",
+   "Wednesday11 AM–5 PM",
+   "Thursday11 AM–5 PM",
+   "Friday(Christmas)11 AM–5 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–5 PM Hours might differ",
+   "Sunday11 AM–5 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Tuxedos+Restaurant/@22.2355463,114.1712224,17z/data=!3m1!4b1!4m6!3m5!1s0x3406aa9919fc176b:0xb8e410b4714bb4e6!8m2!3d22.2355463!4d114.1712224!16s%2Fg%2F11r8_m_c4",
+  "photos": [
+   {
+    "t": "img/tuxedos/0-t.jpg",
+    "f": "img/tuxedos/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/tuxedos/1-t.jpg",
+    "f": "img/tuxedos/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/tuxedos/2-t.jpg",
+    "f": "img/tuxedos/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/tuxedos/3-t.jpg",
+    "f": "img/tuxedos/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Tuxedos Restaurant Ocean Park"
+ },
+ {
+  "id": "neptune",
+  "n": "Neptune's — by the giant aquarium window",
+  "lat": 22.24586,
+  "lon": 114.17478,
+  "c": "Chinese (simple dishes)",
+  "k": "rice, noodles, mild chicken",
+  "p": "HK$150–250",
+  "h": "11:00–15:00",
+  "b": "Arrive by 11:30",
+  "city": "hk",
+  "kind": "food",
+  "address": "Grand Aquarium, Aqua City, The Waterfront, Ocean Park Rd, Wong Chuk Hang, Hong Kong Island, Hong Kong",
+  "website": "https://oceanpark.com.hk",
+  "phone": "+852 3923 2161",
+  "rating": "3.7",
+  "reviews": "411",
+  "gmaps": "https://www.google.com/maps/place/Neptune's+Restaurant/@22.2458385,114.1746826,17z/data=!3m1!4b1!4m6!3m5!1s0x34040024183472f5:0x6e4b7aa4e46aa0c3!8m2!3d22.2458385!4d114.1746826!16s%2Fg%2F1tsjb84s",
+  "photos": [
+   {
+    "t": "img/neptune/0-t.jpg",
+    "f": "img/neptune/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/neptune/1-t.jpg",
+    "f": "img/neptune/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/neptune/2-t.jpg",
+    "f": "img/neptune/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/neptune/3-t.jpg",
+    "f": "img/neptune/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Neptune's Restaurant Ocean Park"
+ },
+ {
+  "id": "pizzaois",
+  "n": "PizzaExpress, One Island South",
+  "lat": 22.24858,
+  "lon": 114.16911,
+  "c": "Pizza, pasta",
+  "k": "pizza, pasta",
+  "p": "HK$180–250",
+  "h": "weekends 09:00–22:00",
+  "b": "Dinner after the park, reserve: +852 3164 1314",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop G03, G/F, 2 Heung Yip Rd, Wong Chuk Hang, Hong Kong Island, Hong Kong",
+  "phone": "+852 3164 1314",
+  "rating": "3.9",
+  "reviews": "704",
+  "hours": [
+   "Monday11:30 AM–10 PM",
+   "Tuesday11:30 AM–10 PM",
+   "Wednesday11:30 AM–10 PM",
+   "Thursday11:30 AM–10 PM",
+   "Friday(Christmas)11:30 AM–10 PM Hours might differ",
+   "Saturday(Boxing Day)9 AM–10 PM Hours might differ",
+   "Sunday9 AM–10 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/PizzaExpress+(Wong+Chuk+Hang)/@22.2485555,114.1689398,17z/data=!3m1!4b1!4m6!3m5!1s0x34040022171aeda1:0xdab56275accdcd34!8m2!3d22.2485555!4d114.1689398!16s%2Fg%2F11cns7xpvq",
+  "photos": [
+   {
+    "t": "img/pizzaois/0-t.jpg",
+    "f": "img/pizzaois/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/pizzaois/1-t.jpg",
+    "f": "img/pizzaois/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/pizzaois/2-t.jpg",
+    "f": "img/pizzaois/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/pizzaois/3-t.jpg",
+    "f": "img/pizzaois/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "PizzaExpress One Island South"
+ },
+ {
+  "id": "inkplate",
+  "n": "Ink & Plate — Disney character buffet",
+  "lat": 22.30924,
+  "lon": 114.03693,
+  "c": "International buffet",
+  "k": "pasta, desserts, make-your-own cookies; characters come to the tables",
+  "p": "≈HK$500–700 per adult (estimate)",
+  "h": "lunch 12:00–15:00, dinner 17:30–22:00",
+  "b": "Reserve RIGHT AWAY: +852 3510 5000. A cake can be ordered",
+  "city": "hk",
+  "kind": "food",
+  "address": "G/F, Disney's Hollywood Hotel, Hong Kong Disneyland Resort, Lantau Island, New Territories, Hong Kong",
+  "website": "https://hongkongdisneyland.com",
+  "phone": "+852 3510 5000",
+  "rating": "4.6",
+  "reviews": "93",
+  "hours": [
+   "Monday7:30–11 AM12–3 PM5:30–10 PM",
+   "Tuesday7:30–11 AM12–3 PM5:30–10 PM",
+   "Wednesday7:30–11 AM12–3 PM5:30–10 PM",
+   "Thursday7:30–11 AM12–3 PM5:30–10 PM",
+   "Friday(Christmas)7:30–11 AM12–3 PM5:30–10 PM Hours might differ",
+   "Saturday(Boxing Day)7:30–11 AM12–3 PM5:30–10 PM Hours might differ",
+   "Sunday7:30–11 AM12–3 PM5:30–10 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Ink+%26+Plate/@22.3091662,114.0370912,17z/data=!3m1!4b1!4m6!3m5!1s0x3403fdc1e92afecb:0x828315ec139304ef!8m2!3d22.3091662!4d114.0370912!16s%2Fg%2F11vbwv7m73",
+  "photos": [
+   {
+    "t": "img/inkplate/0-t.jpg",
+    "f": "img/inkplate/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/inkplate/1-t.jpg",
+    "f": "img/inkplate/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/inkplate/2-t.jpg",
+    "f": "img/inkplate/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/inkplate/3-t.jpg",
+    "f": "img/inkplate/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Ink & Plate Disney's Hollywood Hotel"
+ },
+ {
+  "id": "mainst",
+  "n": "Main Street Corner Café",
+  "lat": 22.31295,
+  "lon": 114.04247,
+  "c": "American, table service",
+  "k": "kids' menu with a \"Mickey egg\"",
+  "p": "HK$200–350",
+  "h": "11:00–21:00",
+  "b": "Electronic queue at the reception",
+  "city": "hk",
+  "kind": "food",
+  "address": "Hong Kong, New Territories, Lantau Island, Main Street U.S.A, Hong Kong Disneyland, Hong Kong Disneyland Resort",
+  "website": "https://hongkongdisneyland.com",
+  "phone": "+852 3550 3388",
+  "rating": "3.8",
+  "reviews": "434",
+  "hours": [
+   "Monday11 AM–9 PM",
+   "Tuesday11 AM–9 PM",
+   "Wednesday11 AM–9 PM",
+   "Thursday11 AM–9 PM",
+   "Friday(Christmas)11 AM–9 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–9 PM Hours might differ",
+   "Sunday11 AM–9 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Main+Street+Corner+Cafe+Hosted+by+Coca-Cola%C2%AE/@22.312871,114.042469,17z/data=!3m1!4b1!4m6!3m5!1s0x3403fc2c025042a7:0x9076c6438e41b62b!8m2!3d22.312871!4d114.042469!16s%2Fg%2F1tf2z_5z",
+  "photos": [
+   {
+    "t": "img/mainst/0-t.jpg",
+    "f": "img/mainst/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/mainst/1-t.jpg",
+    "f": "img/mainst/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/mainst/2-t.jpg",
+    "f": "img/mainst/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/mainst/3-t.jpg",
+    "f": "img/mainst/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Main Street Corner Cafe Hong Kong Disneyland"
+ },
+ {
+  "id": "starliner",
+  "n": "Starliner Diner, Tomorrowland",
+  "lat": 22.3134,
+  "lon": 114.04238,
+  "c": "Chicken, burgers",
+  "k": "kids' combo Mini Avengers",
+  "p": "HK$120–180",
+  "h": "11:30–21:00",
+  "b": "Order ahead in the HKDL app",
+  "city": "hk",
+  "kind": "food",
+  "address": "Hong Kong, Hong Kong Disneyland Resort, 大嶼山香港迪士尼樂園明日世界區208",
+  "website": "https://hongkongdisneyland.com",
+  "rating": "3.7",
+  "reviews": "1,289",
+  "hours": [
+   "Monday10:30 AM–7:30 PM",
+   "Tuesday10:30 AM–7:30 PM",
+   "WednesdayClosed",
+   "Thursday10:30 AM–7:30 PM",
+   "Friday(Christmas)10:30 AM–8:30 PM Hours might differ",
+   "Saturday(Boxing Day)10:30 AM–8:30 PM Hours might differ",
+   "Sunday10:30 AM–8:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Starliner+Diner/@22.3132348,114.042069,17z/data=!3m1!4b1!4m6!3m5!1s0x3403fc2eb73b9daf:0x81836d7c65d7e91f!8m2!3d22.3132348!4d114.042069!16s%2Fg%2F1tdn68b7",
+  "photos": [
+   {
+    "t": "img/starliner/0-t.jpg",
+    "f": "img/starliner/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/starliner/1-t.jpg",
+    "f": "img/starliner/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/starliner/2-t.jpg",
+    "f": "img/starliner/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/starliner/3-t.jpg",
+    "f": "img/starliner/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Starliner Diner Hong Kong Disneyland"
+ },
+ {
+  "id": "royal",
+  "n": "Royal Banquet Hall, Fantasyland",
+  "lat": 22.31214,
+  "lon": 114.04095,
+  "c": "Food court: grilled chicken, pizza",
+  "k": "pizza, rice",
+  "p": "HK$120–200",
+  "h": "11:30–21:00",
+  "b": "",
+  "city": "hk",
+  "kind": "food",
+  "address": "Hong Kong Disneyland Resort, New Territories, Hong Kong",
+  "website": "https://hongkongdisneyland.com",
+  "phone": "+852 3550 3388",
+  "rating": "3.7",
+  "reviews": "390",
+  "hours": [
+   "Monday11:30 AM–9:30 PM",
+   "Tuesday11:30 AM–9:30 PM",
+   "Wednesday11:30 AM–9:30 PM",
+   "Thursday11:30 AM–9:30 PM",
+   "Friday(Christmas)11:30 AM–9:30 PM Hours might differ",
+   "Saturday(Boxing Day)11:30 AM–9:30 PM Hours might differ",
+   "Sunday11:30 AM–9:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Royal+Banquet+Hall/@22.3122856,114.040841,17z/data=!3m1!4b1!4m6!3m5!1s0x3403fc2f11311fc7:0xa716b848aa9a0ff0!8m2!3d22.3122856!4d114.040841!16s%2Fg%2F1td2x1tv",
+  "photos": [
+   {
+    "t": "img/royal/0-t.jpg",
+    "f": "img/royal/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/royal/1-t.jpg",
+    "f": "img/royal/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/royal/2-t.jpg",
+    "f": "img/royal/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/royal/3-t.jpg",
+    "f": "img/royal/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Royal Banquet Hall Hong Kong Disneyland"
+ },
+ {
+  "id": "popo",
+  "n": "POPOBABAR, COCO Park L2",
+  "zh": "POPOBABAR(福田星河COCO Park)",
+  "lat": 22.53633,
+  "lon": 114.04898,
+  "c": "Burgers",
+  "k": "burger, fries",
+  "p": "¥41–100",
+  "h": "~10:00–22:00",
+  "b": "",
+  "city": "sz",
+  "kind": "food",
+  "q": "POPOBABAR COCO Park"
+ },
+ {
+  "id": "sushiro",
+  "n": "Sushiro, One Avenue (conveyor-belt sushi)",
+  "zh": "寿司郎(卓悦中心店)",
+  "lat": 22.53838,
+  "lon": 114.06029,
+  "c": "Conveyor-belt sushi, menu with pictures",
+  "k": "tamago, salmon, fries, pudding",
+  "p": "¥80–120",
+  "h": "~11:00–22:00",
+  "b": "Get a queue number in the Sushiro mini-program in WeChat",
+  "city": "sz",
+  "kind": "food",
+  "q": "寿司郎 卓悦中心"
+ },
+ {
+  "id": "pleaceloft",
+  "n": "pLeace Loft, OCT-LOFT",
+  "zh": "pLeace Loft(创意文化园店)",
+  "lat": 22.54302,
+  "lon": 113.98765,
+  "c": "European brunch",
+  "k": "pasta, burger, chicken with rice, desserts",
+  "p": "¥110–130",
+  "h": "10:00–22:00",
+  "b": "",
+  "city": "sz",
+  "kind": "food",
+  "q": "pLeace Loft OCT-LOFT Shenzhen"
+ },
+ {
+  "id": "marriott",
+  "n": "Marriott Executive Apartments restaurant, OCT Harbour",
+  "zh": "深圳欢乐海岸万豪行政公寓",
+  "lat": 22.5283,
+  "lon": 113.98321,
+  "c": "European and international (hotel cuisine)",
+  "k": "the easiest place to find food for a child",
+  "p": "¥200–400",
+  "h": "06:30–22:00",
+  "b": "The restaurant \"The Resident\" was not confirmed — ask what is open in the hotel",
+  "city": "sz",
+  "kind": "food",
+  "address": "No 8 East Baishi Road The OCT Harbour, Shenzhen, China, 518053",
+  "website": "https://marriott.com",
+  "phone": "+86 755 6682 6682",
+  "rating": "4.5",
+  "reviews": "363",
+  "gmaps": "https://www.google.com/maps/place/The+Oct+Harbour,+Shenzhen+-+Marriott+Executive+Apartments/@22.525657,113.988418,17z/data=!4m9!3m8!1s0x3403f18599e87bdb:0xbf5c0befeaf07008!5m2!4m1!1i2!8m2!3d22.525657!4d113.988418!16s%2Fg%2F12qg4r403",
+  "photos": [
+   {
+    "t": "img/marriott/0-t.jpg",
+    "f": "img/marriott/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/marriott/1-t.jpg",
+    "f": "img/marriott/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/marriott/2-t.jpg",
+    "f": "img/marriott/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/marriott/3-t.jpg",
+    "f": "img/marriott/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "The OCT Harbour Shenzhen Marriott Executive Apartments"
+ },
+ {
+  "id": "xunwei",
+  "n": "Xunwei Shunde, OCT Harbour L1",
+  "zh": "巡味顺德菜(欢乐海岸)",
+  "lat": 22.52848,
+  "lon": 113.98438,
+  "c": "Cantonese, not spicy",
+  "k": "rice, chicken, omelette, milk pudding",
+  "p": "¥101–150",
+  "h": "~11:00–21:30",
+  "b": "Reserve for 31.12",
+  "city": "sz",
+  "kind": "food",
+  "q": "寻味顺德 欢乐海岸"
+ },
+ {
+  "id": "greentea",
+  "n": "Green Tea, OCT Harbour LG",
+  "zh": "绿茶餐厅(欢乐海岸店)",
+  "lat": 22.52848,
+  "lon": 113.98438,
+  "c": "Hangzhou-style, mild",
+  "k": "bread with ice cream, fried rice, chicken, corn",
+  "p": "¥41–100",
+  "h": "10:30–21:30",
+  "b": "No reservations — queue on 31.12, come by 17:00",
+  "city": "sz",
+  "kind": "food",
+  "q": "绿茶餐厅 欢乐海岸"
+ },
+ {
+  "id": "allatorre",
+  "n": "Alla Torre, Sea World",
+  "zh": "乐意坊Alla Torre意大利手工披萨(海上世界店)",
+  "lat": 22.48548,
+  "lon": 113.91122,
+  "c": "Handmade pizza, pasta",
+  "k": "margherita, creamy pasta",
+  "p": "¥160–190",
+  "h": "11:00–22:00",
+  "b": "+86 755 2685 1322",
+  "city": "sz",
+  "kind": "food",
+  "q": "Alla Torre 海上世界 Shenzhen"
+ },
+ {
+  "id": "pleaceis",
+  "n": "pLeace island, Sea World",
+  "zh": "pLeace island(海上世界店)",
+  "lat": 22.48533,
+  "lon": 113.911,
+  "c": "Pasta, burgers, fountain view",
+  "k": "pasta, cheeseburger, chicken with rice",
+  "p": "¥118",
+  "h": "10:00–22:00",
+  "b": "",
+  "city": "sz",
+  "kind": "food",
+  "q": "pLeace island 海上世界"
+ },
+ {
+  "id": "baia",
+  "n": "BAIA, Sea World A区 L3",
+  "zh": "BAIA巴亚(海上世界)",
+  "lat": 22.48651,
+  "lon": 113.91135,
+  "c": "Burgers and Italian, terrace with a view of the ship",
+  "k": "burger, fries, pasta",
+  "p": "¥101–150",
+  "h": "on holidays 11:00–23:00",
+  "b": "+86 755 2681 8890",
+  "city": "sz",
+  "kind": "food",
+  "address": "China, 海上世界B301",
+  "rating": "4.3",
+  "reviews": "33",
+  "gmaps": "https://www.google.com/maps/place/Baia+ResTaurAnt+Bar+Grill/@22.4839372,113.6271316,11z/data=!4m10!1m2!2m1!1zQkFJQSDmtbfkuIrkuJbnlYwgU2hlbnpoZW4!3m6!1s0x3403efa28e88c52d:0x1541ef3f51136a69!8m2!3d22.4839372!4d113.9155227!15sChpCQUlBIOa1t-S4iuS4lueVjCBTaGVuemhlblodIhtiYWlhIOa1t-S4iiDkuJbnlYwgc2hlbnpoZW6SARJtZXhpY2FuX3Jlc3RhdXJhbnTgAQA!16s%2Fg%2F11b6vm0j0k",
+  "photos": [
+   {
+    "t": "img/baia/0-t.jpg",
+    "f": "img/baia/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/baia/1-t.jpg",
+    "f": "img/baia/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/baia/2-t.jpg",
+    "f": "img/baia/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/baia/3-t.jpg",
+    "f": "img/baia/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "BAIA 海上世界 Shenzhen"
+ },
+ {
+  "id": "dado",
+  "n": "DADO, Shenzhen Bay MixC",
+  "zh": "DADO意大利餐厅(深圳湾万象城店)",
+  "lat": 22.51903,
+  "lon": 113.93911,
+  "c": "Italian, \"good for families\"",
+  "k": "pizza, pasta bolognese, mashed potatoes, gelato",
+  "p": "¥147",
+  "h": "~11:00–22:00",
+  "b": "Reserve via Dianping",
+  "city": "sz",
+  "kind": "food",
+  "q": "DADO 深圳湾万象城"
+ },
+ {
+  "id": "luigi",
+  "n": "Luigi's Italian American, Elements rooftop",
+  "lat": 22.30422,
+  "lon": 114.16092,
+  "c": "Italian-American: pizza, pasta, meatballs",
+  "k": "pizza, pasta with tomato sauce",
+  "p": "HK$200–300",
+  "h": "12:00–22:00 (confirm when booking)",
+  "b": "In the former Fini's spot in Elements. Book online (book.bistrochat.com/luigis) or +852 2736 4887; in the evening ask for a table indoors, not on the rooftop",
+  "city": "hk",
+  "kind": "food",
+  "address": "Elements, Civic Square, R001, 3/F & Roof, 1 Austin Rd W, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "website": "https://luigis-hk.com",
+  "phone": "+852 2736 4887",
+  "rating": "4.7",
+  "reviews": "634",
+  "gmaps": "https://www.google.com/maps/place/Luigi%E2%80%99s+Italian+American/@22.3042264,114.1609223,17z/data=!3m1!4b1!4m6!3m5!1s0x340401f9a6b03105:0x9e99569b8304f82c!8m2!3d22.3042264!4d114.1609223!16s%2Fg%2F11m5r7__m4",
+  "photos": [
+   {
+    "t": "img/luigi/0-t.jpg",
+    "f": "img/luigi/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/luigi/1-t.jpg",
+    "f": "img/luigi/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/luigi/2-t.jpg",
+    "f": "img/luigi/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/luigi/3-t.jpg",
+    "f": "img/luigi/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Luigi's Italian American Elements"
+ },
+ {
+  "id": "flatiron",
+  "n": "Flat Iron Burger, Harbour City",
+  "lat": 22.29853,
+  "lon": 114.16772,
+  "c": "Burgers",
+  "k": "kids' burger, fries",
+  "p": "HK$120–180",
+  "h": "11:00–21:30 on holidays",
+  "b": "",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop 2602, Harbour City, Canton Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "website": "https://flatironhk.com",
+  "phone": "+852 6707 4020",
+  "rating": "4.7",
+  "reviews": "453",
+  "hours": [
+   "Monday12–9 PM",
+   "Tuesday12–9 PM",
+   "Wednesday12–9 PM",
+   "Thursday12–9 PM",
+   "Friday(Christmas)12–9 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–9:30 PM Hours might differ",
+   "Sunday11 AM–9:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Flat+Iron+Burger/@22.2985341,114.1677284,17z/data=!3m1!4b1!4m6!3m5!1s0x340401006774e6c9:0xcac1b7f56003ac34!8m2!3d22.2985341!4d114.1677284!16s%2Fg%2F11vwkdsb9s",
+  "photos": [
+   {
+    "t": "img/flatiron/0-t.jpg",
+    "f": "img/flatiron/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/flatiron/2-t.jpg",
+    "f": "img/flatiron/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/flatiron/3-t.jpg",
+    "f": "img/flatiron/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Flat Iron Burger Harbour City"
+ },
+ {
+  "id": "picitst",
+  "n": "Pici, Tsim Sha Tsui (Hart Ave)",
+  "lat": 22.2979,
+  "lon": 114.1753,
+  "c": "Fresh pasta",
+  "k": "pasta with tomato or cream sauce",
+  "p": "HK$150–220",
+  "h": "12:00–22:00",
+  "b": "Queues in the evening — come at opening",
+  "city": "hk",
+  "kind": "food",
+  "address": "地舖, Windsor Mansion, 29-31, Chatham Road South Entrance on Hart Avenue, Chatham Rd S, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "website": "https://pici.hk",
+  "phone": "+852 2771 2231",
+  "rating": "4.7",
+  "reviews": "2,175",
+  "hours": [
+   "Monday12–10 PM",
+   "Tuesday12–10 PM",
+   "Wednesday12–10 PM",
+   "Thursday12–10 PM",
+   "Friday(Christmas)12–10 PM Hours might differ",
+   "Saturday(Boxing Day)11:30 AM–10 PM Hours might differ",
+   "Sunday11:30 AM–10 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Pici+Tsim+Sha+Tsui/@22.2979041,114.1753096,17z/data=!3m1!4b1!4m6!3m5!1s0x340401a4f7e511d1:0x4fdb622d6af189c2!8m2!3d22.2979041!4d114.1753096!16s%2Fg%2F11h12rtv84",
+  "photos": [
+   {
+    "t": "img/picitst/0-t.jpg",
+    "f": "img/picitst/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/picitst/1-t.jpg",
+    "f": "img/picitst/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/picitst/2-t.jpg",
+    "f": "img/picitst/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/picitst/3-t.jpg",
+    "f": "img/picitst/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Pici Tsim Sha Tsui"
+ },
+ {
+  "id": "thwwk",
+  "n": "Tim Ho Wan, West Kowloon station",
+  "lat": 22.30394,
+  "lon": 114.16487,
+  "c": "Dim sum (not spicy)",
+  "k": "BBQ pork buns, rice rolls, shrimp dumplings",
+  "p": "HK$80–130",
+  "h": "09:00–21:30",
+  "b": "A Michelin-starred chain, cheap",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop No.B1M, B1M Floor, MTR Hong Kong West Kowloon, Station, TST, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "website": "https://timhowan.com",
+  "phone": "+852 2744 5722",
+  "rating": "4.6",
+  "reviews": "1,514",
+  "hours": [
+   "Monday8 AM–9:30 PM",
+   "Tuesday8 AM–9:30 PM",
+   "Wednesday8 AM–9:30 PM",
+   "Thursday8 AM–9:30 PM",
+   "Friday(Christmas)8 AM–9:30 PM Hours might differ",
+   "Saturday(Boxing Day)8 AM–9:30 PM Hours might differ",
+   "Sunday8 AM–9:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Tim+Ho+Wan+(West+Kowloon+Station)/@22.3039409,114.1648762,17z/data=!3m1!4b1!4m6!3m5!1s0x3404019e9effa087:0xdfc8b47dea090624!8m2!3d22.3039409!4d114.1648762!16s%2Fg%2F11gmxs071p",
+  "photos": [
+   {
+    "t": "img/thwwk/0-t.jpg",
+    "f": "img/thwwk/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/thwwk/1-t.jpg",
+    "f": "img/thwwk/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/thwwk/2-t.jpg",
+    "f": "img/thwwk/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/thwwk/3-t.jpg",
+    "f": "img/thwwk/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Tim Ho Wan West Kowloon Station"
+ },
+ {
+  "id": "tiantian",
+  "n": "Tian Tian Hainanese Chicken Rice, Elements",
+  "lat": 22.30633,
+  "lon": 114.1626,
+  "c": "Singapore-style chicken rice",
+  "k": "chicken rice — nothing spicy",
+  "p": "HK$90–140",
+  "h": "11:00–21:00",
+  "b": "",
+  "city": "hk",
+  "kind": "food",
+  "q": "Tian Tian Hainanese Chicken Rice Elements"
+ },
+ {
+  "id": "pizzaproj",
+  "n": "The Pizza Project, SoHo (Peel St)",
+  "lat": 22.28306,
+  "lon": 114.15313,
+  "c": "Neapolitan pizza",
+  "k": "margherita",
+  "p": "HK$150–220",
+  "h": "12:00–23:00",
+  "b": "No reservations — there is a queue",
+  "city": "hk",
+  "kind": "food",
+  "address": "地舖, G/F, 26 Peel Street, Central 中環蘇豪, 26號 Peel St, Central, Hong Kong Island, Hong Kong",
+  "website": "https://thepizzaproject.hk",
+  "phone": "+852 2311 1815",
+  "rating": "4.8",
+  "reviews": "2,163",
+  "hours": [
+   "Monday12–10 PM",
+   "Tuesday12–10 PM",
+   "Wednesday12–10 PM",
+   "Thursday12–10 PM",
+   "Friday(Christmas)12–11 PM Hours might differ",
+   "Saturday(Boxing Day)12–11 PM Hours might differ",
+   "Sunday12–10 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/The+Pizza+Project/@22.2830602,114.153139,17z/data=!3m1!4b1!4m6!3m5!1s0x340401a722b76337:0x487f025865bbdd1b!8m2!3d22.2830602!4d114.153139!16s%2Fg%2F11j7ktv0wg",
+  "photos": [
+   {
+    "t": "img/pizzaproj/0-t.jpg",
+    "f": "img/pizzaproj/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/pizzaproj/1-t.jpg",
+    "f": "img/pizzaproj/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/pizzaproj/2-t.jpg",
+    "f": "img/pizzaproj/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/pizzaproj/3-t.jpg",
+    "f": "img/pizzaproj/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "The Pizza Project Peel Street"
+ },
+ {
+  "id": "thwcen",
+  "n": "Tim Ho Wan, Hong Kong station (Central)",
+  "lat": 22.2845,
+  "lon": 114.15814,
+  "c": "Dim sum (not spicy)",
+  "k": "BBQ pork buns, rice rolls",
+  "p": "HK$80–130",
+  "h": "10:00–21:00",
+  "b": "",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop 12A & 12B, Level 1, MTR Hong Kong Station, Central, Hong Kong Island, Hong Kong",
+  "website": "https://timhowan.com.hk",
+  "phone": "+852 2332 3078",
+  "rating": "4.6",
+  "reviews": "13,091",
+  "hours": [
+   "Monday9 AM–9 PM",
+   "Tuesday9 AM–9 PM",
+   "Wednesday9 AM–9 PM",
+   "Thursday9 AM–9 PM",
+   "Friday(Christmas)9 AM–9 PM Hours might differ",
+   "Saturday(Boxing Day)9 AM–9 PM Hours might differ",
+   "Sunday9 AM–9 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Tim+Ho+Wan+(Central)/@22.2845094,114.1581426,17z/data=!3m1!4b1!4m6!3m5!1s0x340400630088a215:0x9714474adc40e237!8m2!3d22.2845094!4d114.1581426!16s%2Fg%2F11c0q_65cx",
+  "photos": [
+   {
+    "t": "img/thwcen/0-t.jpg",
+    "f": "img/thwcen/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/thwcen/1-t.jpg",
+    "f": "img/thwcen/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/thwcen/2-t.jpg",
+    "f": "img/thwcen/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/thwcen/3-t.jpg",
+    "f": "img/thwcen/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Tim Ho Wan Hong Kong Station Central"
+ },
+ {
+  "id": "nplus",
+  "n": "N+ Burger, The Southside (Wong Chuk Hang)",
+  "lat": 22.24786,
+  "lon": 114.1677,
+  "c": "Burgers",
+  "k": "burger, fries",
+  "p": "HK$120–170",
+  "h": "11:00–22:00",
+  "b": "One station from Ocean Park",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop LG01, LG/F, THE SOUTHSIDE, 11 Heung Yip Rd, Wong Chuk Hang, Hong Kong Island, Hong Kong",
+  "website": "https://nplusburger.com",
+  "phone": "+852 2832 2028",
+  "rating": "4.6",
+  "reviews": "465",
+  "gmaps": "https://www.google.com/maps/place/N%2B+BURGER+(Wong+Chuk+Hang)/@22.2478619,114.1677017,17z/data=!3m1!4b1!4m6!3m5!1s0x34040100726c01a1:0xfcf11e0470f3ca6c!8m2!3d22.2478619!4d114.1677017!16s%2Fg%2F11w1qklrw8",
+  "photos": [
+   {
+    "t": "img/nplus/0-t.jpg",
+    "f": "img/nplus/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/nplus/1-t.jpg",
+    "f": "img/nplus/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/nplus/2-t.jpg",
+    "f": "img/nplus/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/nplus/3-t.jpg",
+    "f": "img/nplus/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "N+ BURGER Wong Chuk Hang Southside"
+ },
+ {
+  "id": "chefscuts",
+  "n": "Chef's Cuts, The Southside",
+  "lat": 22.24735,
+  "lon": 114.16719,
+  "c": "Steaks, burgers, pasta",
+  "k": "pasta, mashed potatoes",
+  "p": "HK$200–300",
+  "h": "12:00–22:00",
+  "b": "",
+  "city": "hk",
+  "kind": "food",
+  "address": "Hong Kong, Hong Kong Island, Wong Chuk Hang, Heung Yip Rd, 11號2樓229-230號舖THE SOUTHSIDE",
+  "website": "https://openrice.com",
+  "phone": "+852 9325 8607",
+  "rating": "4.7",
+  "reviews": "578",
+  "hours": [
+   "Monday12–10 PM",
+   "Tuesday12–10 PM",
+   "Wednesday12–10 PM",
+   "Thursday12–10 PM",
+   "Friday(Christmas)12–10 PM Hours might differ",
+   "Saturday(Boxing Day)12–10 PM Hours might differ",
+   "Sunday12–10 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Chef%E2%80%99s+Cuts+Restaurant+%26+Bar/@22.247355,114.1671934,17z/data=!3m1!4b1!4m6!3m5!1s0x340401007bd5aabb:0x574f9a05711db66e!8m2!3d22.247355!4d114.1671934!16s%2Fg%2F11w3zj3pm9",
+  "photos": [
+   {
+    "t": "img/chefscuts/0-t.jpg",
+    "f": "img/chefscuts/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/chefscuts/1-t.jpg",
+    "f": "img/chefscuts/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/chefscuts/2-t.jpg",
+    "f": "img/chefscuts/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/chefscuts/3-t.jpg",
+    "f": "img/chefscuts/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Chef's Cuts THE SOUTHSIDE"
+ },
+ {
+  "id": "paradise",
+  "n": "Paradise Dynasty, Lee Theatre Plaza (Causeway Bay)",
+  "lat": 22.2783,
+  "lon": 114.18308,
+  "c": "Shanghainese: xiaolongbao, noodles",
+  "k": "xiaolongbao, fried rice, noodles without pepper",
+  "p": "HK$150–220",
+  "h": "11:30–22:30",
+  "b": "Check the floor at the lift (6/F or 16/F); very popular",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop A, 16/F, Lee Theatre Plaza, 99 Percival St, Causeway Bay, Hong Kong Island, Hong Kong",
+  "website": "https://facebook.com",
+  "phone": "+852 2177 7873",
+  "rating": "4.8",
+  "reviews": "7,134",
+  "hours": [
+   "Monday11:30 AM–10:30 PM",
+   "Tuesday11:30 AM–10:30 PM",
+   "Wednesday11:30 AM–10:30 PM",
+   "Thursday11:30 AM–10:30 PM",
+   "Friday(Christmas)11:30 AM–10:30 PM Hours might differ",
+   "Saturday(Boxing Day)11:30 AM–10:30 PM Hours might differ",
+   "Sunday11:30 AM–10:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Paradise+Dynasty+(Causeway+Bay)/@22.2783025,114.183089,17z/data=!3m1!4b1!4m6!3m5!1s0x3404005125753d29:0xaeb88ecd54e1690c!8m2!3d22.2783025!4d114.183089!16s%2Fg%2F11bws8cpty",
+  "photos": [
+   {
+    "t": "img/paradise/0-t.jpg",
+    "f": "img/paradise/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/paradise/1-t.jpg",
+    "f": "img/paradise/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/paradise/2-t.jpg",
+    "f": "img/paradise/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/paradise/3-t.jpg",
+    "f": "img/paradise/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Paradise Dynasty Causeway Bay Lee Theatre"
+ },
+ {
+  "id": "picicwb",
+  "n": "Pici, Causeway Bay",
+  "lat": 22.27729,
+  "lon": 114.18162,
+  "c": "Fresh pasta",
+  "k": "pasta with tomato",
+  "p": "HK$150–220",
+  "h": "12:00–22:00",
+  "b": "",
+  "city": "hk",
+  "kind": "food",
+  "address": "Zing!G層, G/F, Zing!.38, 38號 Yiu Wa St, Causeway Bay, Hong Kong Island, Hong Kong",
+  "website": "https://pici.hk",
+  "phone": "+852 2699 2606",
+  "rating": "4.8",
+  "reviews": "2,706",
+  "hours": [
+   "Monday11:30 AM–10 PM",
+   "Tuesday11:30 AM–10 PM",
+   "Wednesday11:30 AM–10 PM",
+   "Thursday11:30 AM–10 PM",
+   "Friday(Christmas)11:30 AM–10:30 PM Hours might differ",
+   "Saturday(Boxing Day)11:30 AM–10:30 PM Hours might differ",
+   "Sunday11:30 AM–10 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Pici+Causeway+Bay/@22.2772905,114.181626,17z/data=!3m1!4b1!4m6!3m5!1s0x340401fec7de5ee5:0xdb1e803dfe680576!8m2!3d22.2772905!4d114.181626!16s%2Fg%2F11szjh4jcz",
+  "photos": [
+   {
+    "t": "img/picicwb/0-t.jpg",
+    "f": "img/picicwb/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/picicwb/1-t.jpg",
+    "f": "img/picicwb/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/picicwb/2-t.jpg",
+    "f": "img/picicwb/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/picicwb/3-t.jpg",
+    "f": "img/picicwb/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Pici Causeway Bay"
+ },
+ {
+  "id": "feather",
+  "n": "Feather & Bone, OP Mall (Tsuen Wan)",
+  "lat": 22.36781,
+  "lon": 114.11015,
+  "c": "Steaks, burgers, pasta; there is a gourmet shop",
+  "k": "pasta, burger",
+  "p": "HK$200–280",
+  "h": "11:00–22:00",
+  "b": "10 minutes by taxi from the hotel",
+  "city": "hk",
+  "kind": "food",
+  "address": "G樓G09號 海之戀商場 OP Mall, 100號 Tai Ho Rd, Tsuen Wan, New Territories, Hong Kong",
+  "website": "https://featherandbone.com.hk",
+  "phone": "+852 2618 8160",
+  "rating": "4.5",
+  "reviews": "1,497",
+  "gmaps": "https://www.google.com/maps/place/Feather+%26+Bone/@22.3678155,114.1101524,17z/data=!3m1!4b1!4m6!3m5!1s0x3403f9d0972e1997:0xe7467f72e5dfec5e!8m2!3d22.3678155!4d114.1101524!16s%2Fg%2F11j8z77w3k",
+  "photos": [
+   {
+    "t": "img/feather/0-t.jpg",
+    "f": "img/feather/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/feather/1-t.jpg",
+    "f": "img/feather/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/feather/2-t.jpg",
+    "f": "img/feather/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/feather/3-t.jpg",
+    "f": "img/feather/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Feather & Bone OP Mall Tsuen Wan"
+ },
+ {
+  "id": "ninety",
+  "n": "90 Seconds Pizza, COCO Park L1",
+  "lat": 22.5364,
+  "lon": 114.0489,
+  "c": "Neapolitan pizza",
+  "k": "margherita",
+  "p": "¥120–150",
+  "h": "11:00–22:00",
+  "b": "Reviews say the best pizza on Dianping; confirm on site",
+  "city": "sz",
+  "kind": "food",
+  "q": "90 Seconds Pizza COCO Park"
+ },
+ {
+  "id": "moomincoco",
+  "n": "Moomin Café, COCO Park",
+  "lat": 22.5364,
+  "lon": 114.0489,
+  "c": "Moomin café: food and desserts",
+  "k": "pasta, omurice, cake",
+  "p": "¥70–120",
+  "h": "10:00–22:00",
+  "b": "Not found in Baidu Maps — high risk it is closed. Don't promise it to the child",
+  "city": "sz",
+  "kind": "food",
+  "q": "Moomin Cafe COCO Park Shenzhen"
+ },
+ {
+  "id": "tequila",
+  "n": "Tequila Coyote's, Sea World",
+  "lat": 22.4835,
+  "lon": 113.91571,
+  "c": "Mexican (not spicy on request)",
+  "k": "quesadilla, nachos, burger",
+  "p": "¥150–180",
+  "h": "11:00–23:00",
+  "b": "4.9 from 379 reviews on Google",
+  "city": "sz",
+  "kind": "food",
+  "address": "20-21 Taizi Rd, 20, Nanshan, Shenzhen, Guangdong Province, China, 518060",
+  "phone": "+86 755 2683 6446",
+  "rating": "4.9",
+  "reviews": "379",
+  "gmaps": "https://www.google.com/maps/place/Tequila+Coyote's+Mexican+Restaurant/@22.4835095,113.9157125,17z/data=!3m1!4b1!4m6!3m5!1s0x3403efa2851595a3:0x37500bd37745bb7d!8m2!3d22.4835095!4d113.9157125!16s%2Fg%2F11rv8vy0vb",
+  "photos": [
+   {
+    "t": "img/tequila/0-t.jpg",
+    "f": "img/tequila/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/tequila/1-t.jpg",
+    "f": "img/tequila/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/tequila/2-t.jpg",
+    "f": "img/tequila/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/tequila/3-t.jpg",
+    "f": "img/tequila/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ],
+  "q": "Tequila Coyote's Mexican Restaurant Shekou"
+ },
+ {
+  "id": "shakemp",
+  "n": "Shake Shack, Metroplaza L4 (Kwai Fong)",
+  "lat": 22.3572,
+  "lon": 114.1276,
+  "c": "Burgers, fries, shakes",
+  "k": "burger, fries, shake",
+  "p": "HK$120–150",
+  "h": "11:00–22:00",
+  "b": "On the route of the hotel's free shuttle (to Metroplaza); whether it is open now — from a single source",
+  "city": "hk",
+  "kind": "food",
+  "q": "Shake Shack, Metroplaza L4 (Kwai Fong)"
+ },
+ {
+  "id": "shakecoco",
+  "n": "Shake Shack, COCO Park B1-029",
+  "lat": 22.5364,
+  "lon": 114.0489,
+  "c": "Burgers, fries, shakes",
+  "k": "burger, fries",
+  "p": "¥70–90",
+  "h": "10:00–22:00",
+  "b": "",
+  "city": "sz",
+  "kind": "food",
+  "q": "Shake Shack, COCO Park B1-029"
+ },
+ {
+  "id": "gagacoco",
+  "n": "gaga, COCO Park B1-J01A",
+  "lat": 22.5364,
+  "lon": 114.0489,
+  "c": "European café: pasta, sandwiches, salads",
+  "k": "pasta, sandwich",
+  "p": "¥100–120",
+  "h": "10:00–22:00",
+  "b": "",
+  "city": "sz",
+  "kind": "food",
+  "q": "gaga, COCO Park B1-J01A"
+ },
+ {
+  "id": "pizzahutoct",
+  "n": "Pizza Hut, OCT Harbour (1st floor, entrance E)",
+  "lat": 22.5257,
+  "lon": 113.989,
+  "c": "Pizza, pasta",
+  "k": "pizza, pasta",
+  "p": "¥70–90",
+  "h": "10:00–22:00",
+  "b": "The most predictable option for a child on New Year's evening",
+  "city": "sz",
+  "kind": "food",
+  "q": "Pizza Hut, OCT Harbour (1-й этаж, вход E)"
+ },
+ {
+  "id": "mcdsea",
+  "n": "McDonald's, Sea World (zone C)",
+  "lat": 22.4835,
+  "lon": 113.916,
+  "c": "Fast food",
+  "k": "just like at home",
+  "p": "¥25–35",
+  "h": "24 hours (confirm)",
+  "b": "Backup option",
+  "city": "sz",
+  "kind": "food",
+  "q": "McDonald's, Sea World (зона C)"
+ }
+]

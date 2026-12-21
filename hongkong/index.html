@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Гонконг и Шэньчжэнь на Новый год — план по дням</title>
-<meta name="description" content="Семейный маршрут на 10 дней: Гонконг 24–30 декабря и Шэньчжэнь 30 декабря – 2 января. Карта, план по дням, кафе с детской и европейской едой, часы работы, цены и фото мест.">
+<title>Hong Kong &amp; Shenzhen over New Year — day-by-day plan</title>
+<meta name="description" content="A 10-day family route: Hong Kong 24–30 December and Shenzhen 30 December – 2 January. Map, daily plan, cafés, opening hours, prices and photos.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#e0302a">
-<meta property="og:title" content="Гонконг и Шэньчжэнь — план по дням">
-<meta property="og:description" content="Карта, план по дням, кафе, часы работы и цены.">
+<meta property="og:title" content="Hong Kong &amp; Shenzhen — day-by-day plan">
+<meta property="og:description" content="Map, daily plan, cafés, opening hours and prices. English · Русский · Tiếng Việt">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,67 +16,69 @@
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="preconnect" href="https://tile.openstreetmap.org">
 <link rel="stylesheet" href="style.css">
+<script src="i18n.js"></script>
 </head>
 <body>
-<a class="skip" href="#plan">К плану дня</a>
+<a class="skip" href="#plan" data-i18n="skip">Skip to the day plan</a>
 <header class="hero">
  <div class="wrap">
-  <h1>Гонконг и Шэньчжэнь</h1>
-  <p class="lead">24 декабря – 2 января. Шесть ночей в Гонконге, три в Шэньчжэне. На каждый день — один район и кафе рядом, где ребёнок найдёт пиццу, пасту или бургер.</p>
+  <div class="langs" role="group" aria-label="Language" data-i18n-aria="lang"><button type="button" data-lang="en" lang="en">EN</button><button type="button" data-lang="ru" lang="ru">RU</button><button type="button" data-lang="vi" lang="vi">VI</button></div>
+  <h1 data-i18n="h1">Hong Kong &amp; Shenzhen</h1>
+  <p class="lead" data-i18n="lead">24 December – 2 January. Six nights in Hong Kong, three in Shenzhen. Each day covers one area, with cafés nearby where a child will find pizza, pasta or a burger.</p>
   <dl class="facts">
-   <div><dt>Гонконг</dt><dd><button class="linkish" data-place="dorsett">Dorsett Tsuen Wan</button>, 24–30.12</dd></div>
-   <div><dt>Шэньчжэнь</dt><dd><button class="linkish" data-place="qiuguo">Qiuguo Hotel Futian</button>, 30.12–02.01</dd></div>
-   <div><dt>Туда</dt><dd>HX549, 24.12, 16:50 → 19:45 HKG</dd></div>
-   <div><dt>Обратно</dt><dd>HX548, 02.01, 14:55 HKG</dd></div>
+   <div><dt data-i18n="hk">Hong Kong</dt><dd><button class="linkish" data-place="dorsett">Dorsett Tsuen Wan</button>, 24–30.12</dd></div>
+   <div><dt data-i18n="sz">Shenzhen</dt><dd><button class="linkish" data-place="qiuguo">Qiuguo Hotel Futian</button>, 30.12–02.01</dd></div>
+   <div><dt data-i18n="out">Outbound</dt><dd>HX549, 24.12, 16:50 → 19:45 HKG</dd></div>
+   <div><dt data-i18n="back">Return</dt><dd>HX548, 02.01, 14:55 HKG</dd></div>
   </dl>
  </div>
 </header>
 
-<nav class="daybar" aria-label="Дни поездки"><div class="wrap"><div class="chips" id="chips" role="tablist"></div></div></nav>
+<nav class="daybar" aria-label="Trip days" data-i18n-aria="days_nav"><div class="wrap"><div class="chips" id="chips" role="tablist"></div></div></nav>
 
 <main class="wrap">
  <div id="edited" class="edited" hidden></div>
  <section class="app">
   <div class="mapcol">
    <div class="mapbox">
-    <div class="map" id="map" role="region" aria-label="Карта Гонконга и Шэньчжэня с точками маршрута"></div>
-    <div class="mapctl"><button type="button" id="zfit" aria-label="Показать все точки дня" title="Показать все точки дня">⤢</button></div>
+    <div class="map" id="map" role="region" aria-label="Map of Hong Kong and Shenzhen with the route points" data-i18n-aria="map_aria"></div>
+    <div class="mapctl"><button type="button" id="zfit" aria-label="Show all points of the day" title="Show all points of the day" data-i18n-aria="zfit">⤢</button></div>
    </div>
-   <p class="legend"><span><i class="d hk"></i>Гонконг</span><span><i class="d sz"></i>Шэньчжэнь</span><span><i class="d fd"></i>Кафе</span><span><i class="d hotel"></i>Отель</span><span><i class="d extra"></i>В запасе</span><span>Пунктир — порядок мест, не дорога. Цифры — порядок посещения</span></p>
+   <p class="legend"><span><i class="d hk"></i><span data-i18n="hk">Hong Kong</span></span><span><i class="d sz"></i><span data-i18n="sz">Shenzhen</span></span><span><i class="d fd"></i><span data-i18n="cafe">Café</span></span><span><i class="d hotel"></i><span data-i18n="hotel">Hotel</span></span><span><i class="d extra"></i><span data-i18n="extra">Spare</span></span><span data-i18n="legend_note">Dashed line = order of places, not the road. Numbers = order of visits</span></p>
   </div>
   <div class="daycol" id="plan" tabindex="-1"></div>
  </section>
 
  <section class="band" id="transport">
-  <h2>Граница: скоростной поезд</h2>
+  <h2 data-i18n="transport_h">Crossing the border: train, car, ferry</h2>
   <div id="train"></div>
  </section>
 
  <section class="band" id="todo">
-  <h2>Что купить и забронировать</h2>
-  <p class="sub">Галочки сохраняются в этом браузере.</p>
+  <h2 data-i18n="todo_h">To buy and book</h2>
+  <p class="sub" data-i18n="todo_sub">Ticks are saved in this browser.</p>
   <ul class="todo" id="todolist"></ul>
  </section>
 
  <section class="band" id="apps">
-  <h2>Карты, такси, интернет, деньги</h2>
+  <h2 data-i18n="apps_h">Maps, taxis, internet, money</h2>
   <div class="cols" id="appcols"></div>
  </section>
 
  <section class="band" id="extra">
-  <h2>В запасе</h2>
-  <p class="sub">Места из списка, которые не вошли в план. Если включить «Изменить план», любое из них можно добавить в день.</p>
+  <h2 data-i18n="extra_h">Spare places</h2>
+  <p class="sub" data-i18n="extra_sub">Places that did not make it into the plan.</p>
   <div class="grid" id="extras"></div>
  </section>
 </main>
 
 <footer class="wrap foot">
- <p>Часы работы и цены проверены 21.12.2026 по Google Maps и официальным сайтам. Перед поездкой лучше перепроверить в Google Maps или Dianping. Фото — из Google Maps (снимки посетителей и владельцев мест), источник указан под каждой галереей. Карта © участники OpenStreetMap.</p>
- <p>Экстренные номера: Гонконг — 999, Китай — 110 (полиция), 120 (скорая), 119 (пожарные).</p>
+ <p data-i18n="foot1"></p>
+ <p data-i18n="foot2"></p>
 </footer>
 
 <dialog id="sheet" class="sheet" aria-labelledby="sheet-title"><div class="sheet-in" id="sheet-in"></div></dialog>
-<dialog id="lightbox" class="lightbox" aria-label="Фото"><div class="lb-in" id="lb-in"></div></dialog>
+<dialog id="lightbox" class="lightbox" aria-label="Photo" data-i18n-aria="photo"><div class="lb-in" id="lb-in"></div></dialog>
 <dialog id="picker" class="sheet" aria-labelledby="picker-title"><div class="sheet-in" id="picker-in"></div></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="vendor/leaflet.js"></script>
