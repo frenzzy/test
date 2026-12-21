@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22b",
+ "version": "2026-12-22c",
  "days": [
   {
    "id": "d24",
@@ -29,7 +29,7 @@
     {
      "t": "21:15",
      "pid": "dorsett",
-     "txt": "Taxi về khách sạn, khoảng 30 phút, khoảng HK$300–380 (cộng phụ phí hành lý). Với bốn vali thì đi hai taxi hoặc một taxi lớn"
+     "txt": "Taxi về khách sạn, khoảng 30 phút, giá HK$300–380 (cộng phụ phí hành lý). Nhiều hành lý thì đi taxi lớn hoặc mỗi gia đình một taxi"
     }
    ],
    "food": [
@@ -38,7 +38,7 @@
     "saizshek",
     "shakemp"
    ],
-   "tip": "Quán cà phê trong khách sạn mở đến 16:30. Siêu thị gần khách sạn nhất mở khuya là Wellcome ở Kwai Chung, đến 23:00.",
+   "tip": "Siêu thị gần khách sạn nhất mở khuya là Wellcome ở Kwai Chung, đến 23:00.",
    "rain": ""
   },
   {
@@ -147,7 +147,7 @@
     {
      "t": "17:15",
      "pid": "starferry",
-     "txt": "Star Ferry từ Central sang Tiêm Sa Chủy — giờ vàng trước hoàng hôn (mặt trời lặn khoảng 17:45), tầng trên, qua sông mất 10 phút"
+     "txt": "Star Ferry từ Central sang Tsim Sha Tsui — giờ vàng trước hoàng hôn (mặt trời lặn khoảng 17:45), tầng trên, qua cảng mất 10 phút"
     },
     {
      "t": "17:45",
@@ -198,12 +198,12 @@
     {
      "t": "14:00",
      "pid": "",
-     "txt": "Cáp treo lên The Summit (sau bữa trưa đỡ đông hơn): chim cánh cụt ở Polar Adventure, Arctic Blast (bé cao 121 cm chơi được). Xuống bằng tàu Ocean Express"
+     "txt": "Cáp treo lên The Summit (sau bữa trưa đỡ đông hơn): chim cánh cụt ở Polar Adventure, Arctic Blast (trẻ cao từ 121 cm chơi được). Xuống bằng tàu Ocean Express"
     },
     {
      "t": "17:30",
      "pid": "",
-     "txt": "Ăn tối ở The Southside (một ga): N+ Burger hoặc Chef's Cuts, về nhà khoảng 45 phút"
+     "txt": "Ăn tối ở The Southside (một ga): N+ Burger hoặc Chef's Cuts, về khách sạn khoảng 45 phút"
     }
    ],
    "food": [
@@ -270,8 +270,8 @@
    "iso": "2026-12-29",
    "city": "hk",
    "cover": "disney",
-   "t": "Disneyland, sinh nhật của bé",
-   "sum": "Bé tròn 6 tuổi. Vé và Premier Access cho 8 trò chơi đã mua.",
+   "t": "Disneyland — sinh nhật con gái chúng tôi",
+   "sum": "Con gái chúng tôi tròn 6 tuổi. Vé và Premier Access cho 8 trò chơi của gia đình mình đã mua.",
    "items": [
     {
      "t": "8:30",
@@ -341,7 +341,7 @@
     {
      "t": "12:34",
      "pid": "",
-     "txt": "Tàu T5756 West Kowloon → Futian, 14 phút, toa 4. Vé đã mua, đi bằng đúng hộ chiếu đã dùng để đặt vé"
+     "txt": "Tàu T5756 West Kowloon → Futian, 14 phút, toa 4. Cả hai gia đình đã có vé (cùng một toa). Đi bằng đúng hộ chiếu đã dùng để đặt vé"
     },
     {
      "t": "12:48",
@@ -384,7 +384,7 @@
    "city": "sz",
    "cover": "splendid",
    "t": "OCT Harbour và đón năm mới",
-   "sum": "Ban ngày chơi khu Nickelodeon và dạo bờ sông, chiều nghỉ ở khách sạn, tối ăn sớm rồi xem show drone ở Splendid China.",
+   "sum": "Ban ngày chơi khu Nickelodeon và dạo bờ biển, chiều nghỉ ở khách sạn, tối ăn sớm rồi xem show drone ở Splendid China.",
    "items": [
     {
      "t": "10:30",
@@ -394,7 +394,7 @@
     {
      "t": "11:00",
      "pid": "octharbour",
-     "txt": "Nickelodeon Playtime (10:00–21:00) — 2 giờ, sau đó dạo bờ sông"
+     "txt": "Nickelodeon Playtime (10:00–21:00) — 2 giờ, sau đó dạo bờ biển"
     },
     {
      "t": "13:00",
@@ -498,7 +498,7 @@
    "city": "sz",
    "cover": "qiuguo",
    "t": "Ra sân bay và bay về nhà",
-   "sum": "Nhiều khả năng đi xe từ khách sạn lúc 9:00 thẳng ra sân bay. Phương án dự phòng: phà từ Shekou hoặc tàu. Bay lúc 14:55.",
+   "sum": "Nhiều khả năng đi xe từ khách sạn lúc 9:00 thẳng ra sân bay. Phương án dự phòng: phà từ Shekou hoặc tàu cao tốc. Bay lúc 14:55.",
    "items": [
     {
      "t": "7:30",
@@ -513,7 +513,7 @@
     {
      "t": "9:00",
      "pid": "qiuguo",
-     "txt": "Đã chọn (nhiều khả năng): xe từ khách sạn đến sân bay Hồng Kông, Trip.com, minivan 6 chỗ, khoảng 2,47 triệu ₫ một xe, hủy miễn phí đến 05:00 ngày 02.01. Tài xế chờ miễn phí 30 phút. Ở Hồng Kông bắt buộc ghế trẻ em — yêu cầu nhà xe. Nếu sáng hôm đó Shenzhen Bay kẹt xe thì đi lúc 8:30"
+     "txt": "Dự kiến (chưa đặt): xe từ khách sạn đến sân bay Hồng Kông qua Trip.com, minivan 6 chỗ cho gia đình mình, khoảng 2,47 triệu ₫ một xe, hủy miễn phí đến 05:00 ngày 02.01. Các bạn đặt xe riêng nếu chuyến bay vào khoảng cùng giờ. Tài xế chờ miễn phí 30 phút. Yêu cầu nhà xe ghế trẻ em. Nếu dự đoán Shenzhen Bay kẹt xe thì đặt giờ đón 8:30"
     },
     {
      "t": "10:00",
@@ -532,7 +532,7 @@
     }
    ],
    "food": [],
-   "tip": "Phương án dự phòng. Phà: taxi đến cảng Shekou 25–35 phút, phà 11:00 (có mặt ở cảng lúc 9:30), gửi hành lý ngay tại cảng, không qua cửa khẩu Hồng Kông, khoảng 1 triệu ₫ mỗi người (bé 6 tuổi tính như người lớn). Tàu: từ Futian lúc 10:53 (còn chỗ), đến sân bay qua West Kowloon và Airport Express, làm thủ tục trong thành phố ở ga Kowloon. Ở sân bay gần cổng T1 có khu vui chơi Buzz Zones (cổng 31, 41, 62).",
+   "tip": "Phương án dự phòng. Phà: taxi đến cảng Shekou 25–35 phút, phà 11:00 (có mặt ở cảng lúc 9:30), gửi hành lý ngay tại cảng, không qua cửa khẩu Hồng Kông, khoảng 1 triệu ₫ mỗi người (bé 6 tuổi tính như người lớn). Tàu cao tốc: từ Futian lúc 10:53 (còn chỗ), đến sân bay qua West Kowloon và Airport Express, làm thủ tục trong thành phố ở ga Kowloon. Ở sân bay gần cổng T1 có khu vui chơi Buzz Zones (cổng 31, 41, 62).",
    "rain": ""
   }
  ]

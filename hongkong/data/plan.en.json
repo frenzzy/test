@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22b",
+ "version": "2026-12-22c",
  "days": [
   {
    "id": "d24",
@@ -29,7 +29,7 @@
     {
      "t": "21:15",
      "pid": "dorsett",
-     "txt": "Taxi to the hotel, about 30 minutes, roughly HK$300–380 (plus a luggage surcharge). With four suitcases take two taxis or a large taxi"
+     "txt": "Taxi to the hotel, about 30 minutes, roughly HK$300–380 (plus a luggage surcharge). With a lot of luggage take a large taxi, or one taxi per family"
     }
    ],
    "food": [
@@ -38,7 +38,7 @@
     "saizshek",
     "shakemp"
    ],
-   "tip": "The hotel café is open until 16:30. The nearest supermarket open late is Wellcome in Kwai Chung, until 23:00.",
+   "tip": "The nearest supermarket open late is Wellcome in Kwai Chung, until 23:00.",
    "rain": ""
   },
   {
@@ -271,7 +271,7 @@
    "city": "hk",
    "cover": "disney",
    "t": "Disneyland, our daughter's birthday",
-   "sum": "She turns 6. Tickets and Premier Access for 8 rides are already bought.",
+   "sum": "Our daughter turns 6. Our tickets and Premier Access for 8 rides are already bought.",
    "items": [
     {
      "t": "8:30",
@@ -341,7 +341,7 @@
     {
      "t": "12:34",
      "pid": "",
-     "txt": "Train T5756 West Kowloon → Futian, 14 minutes, car 4. Tickets are bought; pass through with the passports the tickets are issued to"
+     "txt": "Train T5756 West Kowloon → Futian, 14 minutes, car 4. Both families have tickets (ours and our friends', in the same car). Go through with the passports the tickets were issued to"
     },
     {
      "t": "12:48",
@@ -474,7 +474,7 @@
     {
      "t": "18:45",
      "pid": "lianhua",
-     "txt": "Civic Center light show — if it has resumed (probably 19:00, 20:00, 21:00; check on 30–31.12): from the plaza with a booking, or from the foot of Lianhuashan hill / the Book City plaza (Children's Palace station, 2 more stops on line 3). If there is no show — the fountain by the ship at Sea World"
+     "txt": "Civic Center light show — if it has resumed (probably 19:00, 20:00, 21:00; check on 30–31.12): from the plaza with a booking, or from the foot of Lianhuashan hill / the Book City plaza (Children's Palace station, 2 more stops on line 3). If there is no show — the fountain by the liner at Sea World"
     }
    ],
    "food": [
@@ -513,7 +513,7 @@
     {
      "t": "9:00",
      "pid": "qiuguo",
-     "txt": "Chosen (most likely): car from the hotel to Hong Kong airport, Trip.com, 6-seat minivan, about ₫2.47M per car, free cancellation until 05:00 on 02.01. The driver waits 30 minutes for free. A child seat is required in Hong Kong — ask the operator. If there are queues at Shenzhen Bay that morning, leave at 8:30"
+     "txt": "Plan (not booked yet): car from the hotel to Hong Kong airport via Trip.com, a 6-seat minivan for our family, about ₫2.47M per car, free cancellation until 05:00 on 02.01. Friends: book your own car if your flight is around the same time. The driver waits 30 minutes for free. Ask the operator for a child seat. If traffic at Shenzhen Bay is expected, book the pickup for 8:30"
     },
     {
      "t": "10:00",

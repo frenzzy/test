@@ -6,14 +6,14 @@
   "lat": 22.3126,
   "lon": 113.922,
   "city": "hk",
-  "note": "Đến lúc 19:45 ngày 24.12 tại Terminal 1. Bay về 02.01 lúc 14:55: quầy Hong Kong Airlines ở Terminal 2, hàng Q.",
+  "note": "Đến lúc 19:45 ngày 24.12 tại Nhà ga 1. Bay về 02.01 lúc 14:55: quầy Hong Kong Airlines ở Nhà ga 2, dãy Q.",
   "kind": "move",
   "short": "Sân bay",
   "tips": [
    "Làm thủ tục Hong Kong Airlines ở Nhà ga 2, dãy Q; cổng lên máy bay ở T1.",
    "Khu vui chơi trẻ em Buzz Zones gần cổng 31, 41 và 62.",
    "Wonder Eggshell dành cho trẻ 6–12 tuổi — tầng 6 sảnh phía Đông.",
-   "McDonald's mở 24 giờ — gần cổng số 11."
+   "McDonald's 24 giờ gần cổng 11 nằm sau cửa kiểm soát — chỉ dùng được ngày bay về."
   ],
   "address": "1 Sky Plaza Rd, Chek Lap Kok, New Territories, Hong Kong",
   "website": "https://hongkongairport.com",
@@ -827,12 +827,12 @@
   "lat": 22.31307,
   "lon": 114.04098,
   "city": "hk",
-  "note": "Vé cho cả nhà và Disney Premier Access cho 8 trò chơi đã mua sẵn. Bé tròn 6 tuổi — ở City Hall có huy hiệu Happy Birthday miễn phí.",
+  "note": "Vé và Disney Premier Access cho 8 trò chơi của gia đình mình đã mua sẵn. Con gái chúng tôi tròn 6 tuổi — ở City Hall có huy hiệu Happy Birthday miễn phí.",
   "kind": "sight",
   "short": "Disneyland",
-  "price": "Đã mua rồi.",
+  "price": "Gia đình mình đã mua. Các bạn: mua trên trang chính thức hoặc Trip.com/Klook.",
   "tips": [
-   "Giờ ngày 29.12 xem trong ứng dụng Hong Kong Disneyland (theo trang tổng hợp là 10:00–20:30). Kiểm tra lại ngày 28.12.",
+   "Giờ ngày 29.12 xem trong ứng dụng Hong Kong Disneyland: Google ghi 10:30–20:00, trang tổng hợp ghi 10:00–20:30. Kiểm tra lại ngày 28.12.",
    "Mùa Giáng sinh đến 03.01: mỗi tối có lễ thắp sáng cây thông với \"tuyết\" và drone.",
    "Momentous — show đêm khi đóng cửa công viên, 20–28 phút. Chỗ xem đẹp nhất: Castle Hub bên phải lâu đài hoặc cuối Main Street.",
    "Hong Kong Disneyland Hotel đóng cửa từ 12.10.2026. Buffet với nhân vật Disney chỉ có ở Ink & Plate trong Hollywood Hotel."
@@ -846,7 +846,7 @@
   "reviews": "67,519",
   "hours": [
    "Monday10:30 AM–8 PM",
-   "Tuesday10:30 AM–8 PM",
+   "Tuesday10:30 AM–8 PM Hours might differ",
    "Wednesday10:30 AM–8 PM",
    "Thursday10:30 AM–8 PM",
    "Friday(Christmas)10:30 AM–8 PM Hours might differ",
@@ -1003,7 +1003,7 @@
   "price": "Miễn phí.",
   "tips": [
    "Chưa có lịch chính thức cho dịp Năm mới: show đã dừng từ 30.04.2026 để nâng cấp. Có thể sẽ diễn vào thứ Sáu, thứ Bảy và ngày lễ lúc 19:00, 20:00 và 21:00, khoảng 15 phút. Kiểm tra lại ngày 30–31.12.",
-   "Vào quảng trường trước Civic Center cần đặt chỗ trên WeChat \"福田中心区夜景灯光预约导引服务\" (chỗ được phát vào ngày diễn). Không đặt được thì xem từ đỉnh Lianhuashan."
+   "Vào quảng trường trước Civic Center cần đặt chỗ trên WeChat \"福田中心区夜景灯光预约导引服务\" (chỗ được phát vào ngày diễn). Không đặt chỗ thì xem từ chân đồi Lianhuashan, quảng trường Book City hoặc đỉnh đồi (leo 20–25 phút)."
   ],
   "dur": "show 15 phút",
   "kids": "Show ánh sáng trên các tòa nhà chọc trời — trẻ em cũng thấy ấn tượng.",
@@ -1169,7 +1169,7 @@
   "short": "Splendid China",
   "price": [
    "Thông thường: vé cả ngày ¥220, vé buổi tối (từ 17:30) ¥120, khuyến mãi ¥69–99.",
-   "Chỉ trẻ dưới 1,2 m được miễn phí. Với chiều cao 121 cm cần vé trẻ em (khoảng nửa giá — cần xác nhận).",
+   "Chỉ trẻ dưới 1,2 m được miễn phí; cao hơn cần vé trẻ em (khoảng nửa giá — cần xác nhận). Con gái chúng tôi (121 cm) cần vé trẻ em.",
    "Mua trên Trip.com bằng hộ chiếu. Khi vào cổng cần hộ chiếu thật, không nhận bản sao."
   ],
   "tips": [
@@ -2169,7 +2169,7 @@
   "k": "margherita, mì Ý",
   "p": "HK$200–350",
   "h": "Thứ Bảy 10:00–21:00",
-  "b": "Gọi trước: 2154 6143",
+  "b": "Gọi trước: +852 2154 6143",
   "city": "hk",
   "kind": "food",
   "address": "Shop G02, G/F, Peak Galleria, 118 Peak Rd, The Peak, Hong Kong Island, Hong Kong",
@@ -2465,7 +2465,7 @@
   "k": "mì Ý, món tráng miệng, tự làm bánh quy; nhân vật Disney đến tận bàn",
   "p": "≈HK$500–700 người lớn (ước tính)",
   "h": "bữa trưa 12:00–15:00, bữa tối 17:30–22:00",
-  "b": "Đặt NGAY: +852 3510 5000. Có thể đặt bánh kem",
+  "b": "Nếu quyết định đi thì đặt ngay: +852 3510 5000. Có thể đặt bánh kem",
   "city": "hk",
   "kind": "food",
   "address": "G/F, Disney's Hollywood Hotel, Hong Kong Disneyland Resort, Lantau Island, New Territories, Hong Kong",

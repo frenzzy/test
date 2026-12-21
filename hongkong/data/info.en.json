@@ -13,8 +13,8 @@
    "li": [
     "2nd class: adult ¥68 (HK$79), child ¥34 (HK$40).",
     "1st class: adult ¥109, child ¥55.",
-    "The child needs a child ticket for both trips: the child fare applies from age 6 to 14, age is counted on the travel date, and she turns 6 on 29.12.",
-    "Three adults and a child in 2nd class: ¥238 one way."
+    "The child train fare applies from 6 to 14 (age on the travel date); under-6s travel free without a seat, one child per adult. Our daughter turns 6 on 29.12, so she needs a child ticket both ways.",
+    "Our family (3 adults + child) in 2nd class: ¥238 one way."
    ]
   },
   {
@@ -30,17 +30,17 @@
    "ol": [
     "10:30 taxi from the hotel to West Kowloon, about 25 minutes; at the station about 11:00.",
     "Be at the station 75–90 minutes before the train. Boarding gates close 5 minutes before departure, but get through the borders at least 30 minutes ahead.",
-    "Train T5756 at 12:34 to Futian, 14 minutes — tickets bought.",
+    "Train T5756 at 12:34 to Futian, 14 minutes — both families have tickets.",
     "Taxi or DiDi to the hotel, 10–15 minutes, ¥15–25."
    ]
   },
   {
    "h": "02.01: Shenzhen → airport (3 options)",
    "ol": [
-    "Most likely: a car at 9:00 from the hotel straight to the airport (Trip.com, 6-seat minivan, about ₫2.47M, free cancellation until 05:00 on 02.01). The drive is about 1.5–2 h, plus the border. At the airport around 11:00–11:30.",
+    "Plan: a car at 9:00 from the hotel straight to the airport (Trip.com, a 6-seat minivan for our family, about ₫2.47M, free cancellation until 05:00 on 02.01; not booked yet). The drive is about 1.5–2 h, plus the border. At the airport around 11:00–12:00.",
     "Ferry: taxi to Shekou port 25–35 minutes; ferry at 11:00, be at the port 90 minutes before. Hong Kong Airlines takes part, so luggage is checked in at the port and there is no Hong Kong border. About ₫1M per person.",
     "Train: Futian → West Kowloon (the morning 8:30–10:20 trains are almost sold out; seats were available at 8:05, 8:15 and 10:53). Both borders at West Kowloon, walk to Kowloon station, check-in in town, Airport Express 22 minutes.",
-    "Flight HX548 at 14:55 from Terminal 2."
+    "Flight HX548 at 14:55: check-in at Terminal 2 (aisle Q), boarding from T1 gates."
    ]
   },
   {
@@ -58,7 +58,8 @@
    "li": [
     "Hong Kong and China are UTC+8, one hour ahead of Vietnam. Flight times are local.",
     "Hong Kong uses the Hong Kong dollar (HK$) and Octopus; Shenzhen uses yuan (¥) via Alipay. Octopus does not work in Shenzhen. Get a little yuan cash from an ATM at Futian station or COCO Park.",
-    "Late December can be 10–12 °C in the morning and evening, and it is windy on the ferry and the Peak — bring jackets."
+    "Late December: 16–20 °C in the day, it can drop to 10–12 °C in the morning and evening; windy on the ferry and the Peak, so bring jackets. Forecast: hko.gov.hk 2–3 days ahead.",
+    "Visas: check the rules for your own passport — separately for Hong Kong and for mainland China (Shenzhen)."
    ]
   },
   {
@@ -85,7 +86,7 @@
     "Alipay with a linked foreign card is accepted by malls and chain cafés. Small cafés sometimes take only WeChat Pay.",
     "In Chinese cafés ask for \"不要辣\" (bu yao la), meaning \"no chili\".",
     "Ordering in cafés is often by a QR code on the table. Picture menus can be translated with the phone camera.",
-    "The Shenzhen metro accepts contactless Visa/Mastercard right at the turnstile. At 121 cm the child probably needs a child ticket from the ticket office.",
+    "The Shenzhen metro accepts contactless Visa/Mastercard right at the turnstile. Children over 1.2 m (our daughter is 121 cm) probably need a child ticket from the ticket office.",
     "Cash: ¥300–500. In Alipay with a foreign card, payments up to ¥200 have no fee, above that about 3% (per blogs)."
    ]
   },
@@ -94,16 +95,15 @@
    "li": [
     "Selling eSIMs in Alipay was not confirmed, so don't count on it.",
     "A local Chinese SIM blocks Google, WhatsApp and Telegram, and a VPN often breaks Alipay.",
-    "Get a roaming \"China + Hong Kong + Macau\" eSIM for each phone: hotspot sharing didn't work in tests. Trip.com: about £8 for 15 days and 10 GB; Holafly: unlimited. Install at home, turn on after landing."
+    "Get a roaming \"China + Hong Kong + Macau\" eSIM for each phone: hotspot sharing didn't work in tests. Trip.com: about US$10 for 15 days and 10 GB; Holafly: unlimited. Install at home, turn on after landing."
    ]
   },
   {
    "h": "With a child",
    "li": [
-    "Child tickets: Ocean Park, ages 3–11; Peak Tram, ages 3–11; train, from age 6. In Shenzhen parks it is free only up to 1.2 m; at 121 cm a child ticket is needed.",
+    "Child tickets: Ocean Park, ages 3–11; Peak Tram, ages 3–11; train, from age 6. In Shenzhen parks it is free only up to 1.2 m; taller children need a child ticket (our daughter, 121 cm, does).",
     "LEGOLAND admits adults only with a child aged 2–11.",
-    "Kids' play areas: LEGOLAND, Whiskers Harbour in Ocean Park, Nickelodeon Playtime in OCT Harbour, the playground in COCO Park, Wonder Eggshell at the airport.",
-    "Weather in late December is 16–20 °C; it is windy on the Peak and the ferry in the evening, so bring jackets. Forecast: hko.gov.hk 2–3 days ahead."
+    "Kids' play areas: LEGOLAND, Whiskers Harbour in Ocean Park, Nickelodeon Playtime in OCT Harbour, the playground in COCO Park, Wonder Eggshell at the airport."
    ]
   },
   {
@@ -132,7 +132,7 @@
   {
    "id": "arrival",
    "when": "by 30.12",
-   "txt": "Online China arrival card for each person (required since 20.11.2025) — the National Immigration Administration app or website. Fill it in on 28.12 (a quiet day)"
+   "txt": "Online China arrival card for each person (available online since 20.11.2025, saves time at the border) — the National Immigration Administration app or website. Fill it in on 28.12 (a quiet day)"
   },
   {
    "id": "hotelok",

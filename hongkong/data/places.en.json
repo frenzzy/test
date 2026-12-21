@@ -6,14 +6,14 @@
   "lat": 22.3126,
   "lon": 113.922,
   "city": "hk",
-  "note": "Arrival 24.12 at 19:45 at Terminal 1. Departure 02.01 at 14:55: Hong Kong Airlines check-in is at Terminal 2, row Q.",
+  "note": "Arrival 24.12 at 19:45 at Terminal 1. Departure 02.01 at 14:55: Hong Kong Airlines check-in is at Terminal 2, aisle Q.",
   "kind": "move",
   "short": "Airport",
   "tips": [
    "Hong Kong Airlines check-in is in Terminal 2, aisle Q; gates are in T1.",
    "Buzz Zones kids' play areas near gates 31, 41 and 62.",
    "Wonder Eggshell for ages 6–12 — 6th floor of the East Hall.",
-   "McDonald's open 24 hours — near gate 11."
+   "McDonald's 24 h near gate 11 is airside — departure day only."
   ],
   "address": "1 Sky Plaza Rd, Chek Lap Kok, New Territories, Hong Kong",
   "website": "https://hongkongairport.com",
@@ -827,12 +827,12 @@
   "lat": 22.31307,
   "lon": 114.04098,
   "city": "hk",
-  "note": "Tickets for everyone and Disney Premier Access for 8 attractions are already bought. She turns 6 — a free Happy Birthday badge at City Hall.",
+  "note": "Our family's tickets and Disney Premier Access for 8 attractions are already bought. Our daughter turns 6 — a free Happy Birthday badge at City Hall.",
   "kind": "sight",
   "short": "Disneyland",
-  "price": "Already bought.",
+  "price": "Our family: already bought. Others: the official site or Trip.com/Klook.",
   "tips": [
-   "Hours for 29.12 are in the Hong Kong Disneyland app (10:00–20:30 per an aggregator). Check on 28.12.",
+   "Hours for 29.12 are in the Hong Kong Disneyland app: Google shows 10:30–20:00, an aggregator 10:00–20:30. Check on 28.12.",
    "Christmas season until 03.01: every evening a tree lighting with \"snow\" and drones.",
    "Momentous — the night show at park closing, 20–28 minutes. Best spots: Castle Hub to the right of the castle or the end of Main Street.",
    "Hong Kong Disneyland Hotel has been closed since 12.10.2026. The character buffet is only at Ink & Plate in the Hollywood Hotel."
@@ -846,7 +846,7 @@
   "reviews": "67,519",
   "hours": [
    "Monday10:30 AM–8 PM",
-   "Tuesday10:30 AM–8 PM",
+   "Tuesday10:30 AM–8 PM Hours might differ",
    "Wednesday10:30 AM–8 PM",
    "Thursday10:30 AM–8 PM",
    "Friday(Christmas)10:30 AM–8 PM Hours might differ",
@@ -1003,7 +1003,7 @@
   "price": "Free.",
   "tips": [
    "There is no official New Year schedule: the show was stopped on 30.04.2026 for an upgrade. Probably on Fridays, Saturdays and holidays at 19:00, 20:00 and 21:00, about 15 minutes. Check on 30–31.12.",
-   "The square in front of Civic Center requires a WeChat reservation \"福田中心区夜景灯光预约导引服务\" (spots are released on the day of the show). Without one — watch from the top of Lianhuashan."
+   "The square in front of Civic Center requires a WeChat reservation \"福田中心区夜景灯光预约导引服务\" (spots are released on the day of the show). Without one, watch from the foot of Lianhuashan, the Book City plaza or the hilltop (20–25 min climb)."
   ],
   "dur": "15-minute show",
   "kids": "A light show on skyscrapers — impressive for kids too.",
@@ -1169,7 +1169,7 @@
   "short": "Splendid China",
   "price": [
    "Usually: full day ¥220, evening ticket (from 17:30) ¥120, promotions ¥69–99.",
-   "Free only for children under 1.2 m. At 121 cm she needs a child ticket (about half price — to be confirmed).",
+   "Free only for children under 1.2 m; taller children need a child ticket (about half price — to be confirmed). Our daughter (121 cm) needs one.",
    "Buy on Trip.com using passports. The real passport is required at the entrance; copies are not accepted."
   ],
   "tips": [
@@ -2169,7 +2169,7 @@
   "k": "margherita, pasta",
   "p": "HK$200–350",
   "h": "Sat 10:00–21:00",
-  "b": "Call ahead: 2154 6143",
+  "b": "Call ahead: +852 2154 6143",
   "city": "hk",
   "kind": "food",
   "address": "Shop G02, G/F, Peak Galleria, 118 Peak Rd, The Peak, Hong Kong Island, Hong Kong",
@@ -2465,7 +2465,7 @@
   "k": "pasta, desserts, make-your-own cookies; characters come to the tables",
   "p": "≈HK$500–700 per adult (estimate)",
   "h": "lunch 12:00–15:00, dinner 17:30–22:00",
-  "b": "Reserve RIGHT AWAY: +852 3510 5000. A cake can be ordered",
+  "b": "If you decide to go, book straight away: +852 3510 5000. A cake can be ordered",
   "city": "hk",
   "kind": "food",
   "address": "G/F, Disney's Hollywood Hotel, Hong Kong Disneyland Resort, Lantau Island, New Territories, Hong Kong",
