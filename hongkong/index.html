@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Гонконг и Шэньчжэнь на Новый год — план по дням</title>
+<meta name="description" content="Семейный маршрут на 10 дней: Гонконг 24–30 декабря и Шэньчжэнь 30 декабря – 2 января. Карта, план по дням, кафе с детской и европейской едой, часы работы, цены и фото мест.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e0302a">
+<meta property="og:title" content="Гонконг и Шэньчжэнь — план по дням">
+<meta property="og:description" content="Карта, план по дням, кафе, часы работы и цены.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#plan">К плану дня</a>
+<header class="hero">
+ <div class="wrap">
+  <h1>Гонконг и Шэньчжэнь</h1>
+  <p class="lead">24 декабря – 2 января. Шесть ночей в Гонконге, три в Шэньчжэне. На каждый день — один район и кафе рядом, где ребёнок найдёт пиццу, пасту или бургер.</p>
+  <dl class="facts">
+   <div><dt>Гонконг</dt><dd><button class="linkish" data-place="dorsett">Dorsett Tsuen Wan</button>, 24–30.12</dd></div>
+   <div><dt>Шэньчжэнь</dt><dd><button class="linkish" data-place="qiuguo">Qiuguo Hotel Futian</button>, 30.12–02.01</dd></div>
+   <div><dt>Туда</dt><dd>HX549, 24.12, 16:50 → 19:45 HKG</dd></div>
+   <div><dt>Обратно</dt><dd>HX548, 02.01, 14:55 HKG</dd></div>
+  </dl>
+ </div>
+</header>
+
+<nav class="daybar" aria-label="Дни поездки"><div class="wrap"><div class="chips" id="chips" role="tablist"></div></div></nav>
+
+<main class="wrap">
+ <div id="edited" class="edited" hidden></div>
+ <section class="app">
+  <div class="mapcol">
+   <div class="mapbox">
+    <svg class="map" id="map" role="img" aria-label="Карта Гонконга и Шэньчжэня с точками маршрута"><path class="land" id="land"/><g id="cities"></g><g id="routes"></g><g id="marks"></g><g id="labels"></g></svg>
+    <div class="mapctl"><button type="button" id="zin" aria-label="Приблизить">+</button><button type="button" id="zout" aria-label="Отдалить">−</button><button type="button" id="zfit" aria-label="Показать весь день">⤢</button></div>
+   </div>
+   <p class="legend"><span><i class="d hk"></i>Гонконг</span><span><i class="d sz"></i>Шэньчжэнь</span><span><i class="d fd"></i>Кафе</span><span><i class="d hotel"></i>Отель</span><span><i class="d extra"></i>В запасе</span><span>Пунктир — порядок мест, не дорога</span></p>
+  </div>
+  <div class="daycol" id="plan" tabindex="-1"></div>
+ </section>
+
+ <section class="band" id="transport">
+  <h2>Граница: скоростной поезд</h2>
+  <div id="train"></div>
+ </section>
+
+ <section class="band" id="todo">
+  <h2>Что купить и забронировать</h2>
+  <p class="sub">Галочки сохраняются в этом браузере.</p>
+  <ul class="todo" id="todolist"></ul>
+ </section>
+
+ <section class="band" id="apps">
+  <h2>Карты, такси, интернет, деньги</h2>
+  <div class="cols" id="appcols"></div>
+ </section>
+
+ <section class="band" id="extra">
+  <h2>В запасе</h2>
+  <p class="sub">Места из списка, которые не вошли в план. Если включить «Изменить план», любое из них можно добавить в день.</p>
+  <div class="grid" id="extras"></div>
+ </section>
+</main>
+
+<footer class="wrap foot">
+ <p>Часы работы и цены проверены 21.12.2026 по Google Maps и официальным сайтам. Перед поездкой лучше перепроверить в Google Maps или Dianping. Фото — из Google Maps (снимки посетителей и владельцев мест), источник указан под каждой галереей. Береговая линия на карте © участники OpenStreetMap.</p>
+ <p>Экстренные номера: Гонконг — 999, Китай — 110 (полиция), 120 (скорая), 119 (пожарные).</p>
+</footer>
+
+<dialog id="sheet" class="sheet" aria-labelledby="sheet-title"><div class="sheet-in" id="sheet-in"></div></dialog>
+<dialog id="lightbox" class="lightbox" aria-label="Фото"><div class="lb-in" id="lb-in"></div></dialog>
+<dialog id="picker" class="sheet" aria-labelledby="picker-title"><div class="sheet-in" id="picker-in"></div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="data/land.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
