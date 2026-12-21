@@ -103,8 +103,8 @@ function bounds(){
 }
 function zoomTo(){ fitNow(true); }
 const pin = (cls, txt, c, size) => L.divIcon({className: 'pinwrap', html: `<span class="pin ${cls}" style="--c:${c}">${txt}</span>`, iconSize: [size, size], iconAnchor: [size / 2, size / 2], tooltipAnchor: [size / 2, 0]});
-function addMark(p, icon, label, perm){
-  const m = L.marker([p.lat, p.lon], {icon, keyboard: true, title: p.n, riseOnHover: true}).addTo(layer);
+function addMark(p, icon, label, perm, z = 0){
+  const m = L.marker([p.lat, p.lon], {icon, keyboard: true, title: p.n, riseOnHover: true, zIndexOffset: z}).addTo(layer);
   m.on('click', () => openPlace(p.id));
   if (label) m.bindTooltip(esc(label), {permanent: perm, direction: 'right', className: 'lbl', offset: [2, 0]});
   markers[p.id] = m;
@@ -115,7 +115,7 @@ function draw(){
     plan.days.forEach(d => { const ll = dayPts(d).map(i => [P[i].lat, P[i].lon]); if (ll.length > 1) L.polyline(ll, {color: d.city === 'sz' ? '#3d55d6' : '#e0302a', weight: 2, opacity: .6, dashArray: '5 6', interactive: false}).addTo(layer); });
     Object.values(P).filter(p => !p.off && p.kind !== 'food').forEach(p => {
       const c = p.city === 'sz' ? 'var(--sz)' : 'var(--hk)';
-      if (p.kind === 'hotel') addMark(p, pin('hotel', 'H', c, 26), short(p), true);
+      if (p.kind === 'hotel') addMark(p, pin('hotel', 'H', c, 26), short(p), true, 500);
       else addMark(p, pin(p.kind === 'extra' ? 'extra' : 'dot', '', c, 20), short(p), false);
     });
   } else {
@@ -124,21 +124,21 @@ function draw(){
     if (ll.length > 1) L.polyline(ll, {color: d.city === 'sz' ? '#3d55d6' : '#e0302a', weight: 3, opacity: .75, dashArray: '6 7', interactive: false}).addTo(layer);
     d.food.forEach(id => { const p = P[id]; if (p) addMark(p, pin('food', FORK, c, 26), short(p), false); });
     const seen = new Set(); let n = 0;
-    ids.forEach(id => { if (seen.has(id)) return; seen.add(id); const p = P[id], hotel = p.kind === 'hotel'; addMark(p, pin(hotel ? 'hotel' : 'num', hotel ? 'H' : ++n, c, 28), short(p), true); });
+    ids.forEach(id => { if (seen.has(id)) return; seen.add(id); const p = P[id], hotel = p.kind === 'hotel'; addMark(p, pin(hotel ? 'hotel' : 'num', hotel ? 'H' : ++n, c, 28), short(p), true, 500); });
   }
   if (hl && markers[hl]) { markers[hl].setZIndexOffset(1000); markers[hl].getElement()?.classList.add('hl'); markers[hl].openTooltip(); }
 }
 $('#zfit').onclick = () => zoomTo();
 let userMoved = false, rt;
 map.on('dragstart zoomstart', e => { if (!map._fitting) userMoved = true; });
-function fitNow(anim){ map._fitting = true; const o = {padding: [36, 36], maxZoom: 15}; anim ? map.flyToBounds(bounds(), {...o, animate: !reduce.matches, duration: 0.6}) : map.fitBounds(bounds(), o); setTimeout(() => { map._fitting = false; }, 800); userMoved = false; }
+function fitNow(anim){ map._fitting = true; const o = {paddingTopLeft: [36, 60], paddingBottomRight: [100, 36], maxZoom: 15}; anim ? map.flyToBounds(bounds(), {...o, animate: !reduce.matches, duration: 0.6}) : map.fitBounds(bounds(), o); setTimeout(() => { map._fitting = false; }, 800); userMoved = false; }
 new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => { map.invalidateSize(); if (!userMoved) fitNow(false); }, 120); }).observe($('#map'));
 
 // ---------- day list ----------
 function chips(){
-  $('#chips').innerHTML = `<button class="chip" role="tab" data-day="all" aria-selected="${cur === 'all'}">${T.overview}<small>${T.all_days}</small></button>` +
-    plan.days.map(d => `<button class="chip" role="tab" data-day="${d.id}" aria-selected="${cur === d.id}" style="--c:${col(d.city)}">${esc(d.d)}<small>${esc(d.w)}, ${d.city === 'sz' ? T.sz : T.hk}</small></button>`).join('');
-  requestAnimationFrame(() => { const a = $('.chip[aria-selected=true]'), box = $('#chips'); if (a && box) box.scrollTo({left: a.offsetLeft - (box.clientWidth - a.offsetWidth) / 2, behavior: 'auto'}); });
+  $('#chips').innerHTML = `<button class="chip" type="button" data-day="all" aria-current="${cur === 'all'}">${T.overview}<small>${T.all_days}</small></button>` +
+    plan.days.map(d => `<button class="chip" type="button" data-day="${d.id}" aria-current="${cur === d.id}" style="--c:${col(d.city)}">${esc(d.d)}<small>${esc(d.w)}, ${d.city === 'sz' ? T.sz : T.hk}</small></button>`).join('');
+  requestAnimationFrame(() => { const a = $('.chip[aria-current=true]'), box = $('#chips'); if (a && box) box.scrollTo({left: a.offsetLeft - (box.clientWidth - a.offsetWidth) / 2, behavior: 'auto'}); });
 }
 function stepHtml(it, idx, d){
   const p = P[it.pid];
@@ -159,7 +159,7 @@ function stepHtml(it, idx, d){
 }
 function foodHtml(id){
   const f = P[id]; if (!f) return '';
-  return `<div class="fc"><button class="open" type="button" data-place="${id}">${photo(f) ? `<img src="${esc(photo(f))}" alt="" width="240" height="130" loading="lazy">` : ''}<div class="bd"><b>${esc(f.n)}</b>${f.zh ? `<div class="zh">${esc(f.zh)}</div>` : ''}<div class="m">${f.rating ? `<b>★ ${esc(f.rating)}</b>${f.reviews ? ` (${esc(f.reviews)})` : ''} · ` : ''}${esc(f.p)} ${T.per_person}</div><div class="m">${esc(f.c)}</div><div class="k">${T.child}${esc(f.k)}</div>${f.b ? `<div class="m">${esc(f.b)}</div>` : ''}</div></button></div>`;
+  return `<div class="fc"><button class="open" type="button" data-place="${id}">${photo(f) ? `<img src="${esc(photo(f))}" alt="" width="240" height="130" loading="lazy">` : ''}<div class="bd"><b>${esc(f.n)}</b>${f.zh ? `<div class="zh" lang="zh">${esc(f.zh)}</div>` : ''}<div class="m">${f.rating ? `<span class="nw"><b>★ ${esc(f.rating)}</b>${f.reviews ? ` (${esc(f.reviews)})` : ''}</span> · ` : ''}${esc(f.p)} ${T.per_person}</div><div class="m">${esc(f.c)}</div><div class="k">${T.child}${esc(f.k)}</div>${f.b ? `<div class="m">${esc(f.b)}</div>` : ''}</div></button></div>`;
 }
 function render(){
   chips();
@@ -279,14 +279,14 @@ function openLb(id, i){
   t.addEventListener('scroll', () => { $('#lbn').textContent = Math.round(t.scrollLeft / t.clientWidth) + 1; }, {passive: true});
 }
 const lbMove = dir => { const t = $('#lbt'); if (!t) return; const n = t.children.length, i = Math.max(0, Math.min(n - 1, Math.round(t.scrollLeft / t.clientWidth) + dir)); t.scrollTo({left: i * t.clientWidth, behavior: reduce.matches || document.hidden ? 'auto' : 'smooth'}); $('#lbn').textContent = i + 1; };
-$('#lightbox').addEventListener('click', e => { if (e.target.closest('[data-close]')) $('#lightbox').close(); const m = e.target.closest('[data-lbm]'); if (m) lbMove(+m.dataset.lbm); });
+$('#lightbox').addEventListener('click', e => { if (e.target.closest('[data-close]') || e.target === $('#lightbox')) $('#lightbox').close(); const m = e.target.closest('[data-lbm]'); if (m) lbMove(+m.dataset.lbm); });
 $('#lightbox').addEventListener('keydown', e => { if (e.key === 'ArrowRight') lbMove(1); if (e.key === 'ArrowLeft') lbMove(-1); });
 
 // ---------- global clicks ----------
 document.addEventListener('click', e => {
   const c = e.target.closest('[data-copy]'); if (c) { navigator.clipboard?.writeText(c.dataset.copy).then(() => toast(T.copied + c.dataset.copy), () => toast(T.copy_fail)); return; }
   const lb = e.target.closest('[data-lb]'); if (lb) { const [id, i] = lb.dataset.lb.split(':'); openLb(id, +i); return; }
-  const dd = e.target.closest('[data-day]'); if (dd) { setDay(dd.dataset.day, dd.classList.contains('pl')); return; }
+  const dd = e.target.closest('[data-day]'); if (dd) { const kb = dd.classList.contains('chip') && document.activeElement === dd; setDay(dd.dataset.day, dd.classList.contains('pl')); if (kb) $(`.chip[data-day="${dd.dataset.day}"]`)?.focus({preventScroll: true}); return; }
   const pl = e.target.closest('[data-place]'); if (pl && !pl.closest('#map')) openPlace(pl.dataset.place);
 });
 $('#chips').addEventListener('keydown', e => { if (!/Arrow(Left|Right)/.test(e.key)) return; const ids = ['all', ...plan.days.map(d => d.id)], i = ids.indexOf(cur), n = ids[Math.max(0, Math.min(ids.length - 1, i + (e.key === 'ArrowRight' ? 1 : -1)))]; setDay(n); $(`.chip[data-day="${n}"]`).focus(); });

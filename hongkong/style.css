@@ -35,8 +35,8 @@ h3{font-size:18px}
 .chip{flex:none;scroll-snap-align:start;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:6px 11px;min-height:46px;cursor:pointer;text-align:left;line-height:1.15;font-weight:500}
 .chip small{display:block;color:var(--mute);font-size:12px;font-weight:400}
 .chip:hover{border-color:var(--ink)}
-.chip[aria-selected=true]{background:var(--c,var(--ink));border-color:var(--c,var(--ink));color:#fff}
-.chip[aria-selected=true] small{color:#fff;opacity:.85}
+.chip[aria-current=true]{background:var(--c,var(--ink));border-color:var(--c,var(--ink));color:#fff}
+.chip[aria-current=true] small{color:#fff;opacity:.85}
 .edited{margin-top:14px;padding:12px 14px;border-radius:var(--r);background:var(--warn);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
 .app{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;padding:18px 0 8px}
 @media(max-width:920px){.app{grid-template-columns:minmax(0,1fr)}}
@@ -93,7 +93,7 @@ h3{font-size:18px}
 .todo input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--hk)}
 .todo .when{font-weight:700;color:var(--hk-ink)}
 .todo label:has(input:checked) span{text-decoration:line-through;color:var(--mute)}
-@media(max-width:520px){.todo label{grid-template-columns:24px minmax(0,1fr)}.todo .when{grid-column:2}}
+@media(max-width:520px){.todo label{grid-template-columns:24px minmax(0,1fr)}.todo .when,.todo label>span:last-child{grid-column:2}}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .card{all:unset;cursor:pointer;background:var(--card);border-radius:var(--r);overflow:hidden;display:block}
 .card:focus-visible{outline:3px solid var(--focus)}
@@ -144,7 +144,7 @@ dialog::backdrop{background:rgb(0 0 0/.55)}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 [hidden]{display:none!important}
 button,input,select,textarea{color:inherit;font:inherit}
-.chip[aria-selected=true]:not([style]),.chip[aria-selected=true]:not([style]) small{color:var(--bg)}
+.chip[aria-current=true]:not([style]),.chip[aria-current=true]:not([style]) small{color:var(--bg)}
 
 .pinwrap{background:none;border:0}
 .pin{min-width:24px;min-height:24px;display:grid;place-items:center;width:100%;height:100%;box-sizing:border-box;border-radius:50%;background:var(--c);color:#fff;font:700 13px/1 Onest,sans-serif;border:2px solid #fff;box-shadow:0 1px 4px rgb(0 0 0/.35);cursor:pointer;transition:transform .15s}
@@ -173,3 +173,15 @@ button,input,select,textarea{color:inherit;font:inherit}
 button,a,input,select,label,summary{touch-action:manipulation}
 .chips{scroll-padding-inline:16px}
 @media(prefers-color-scheme:dark){.leaflet-container .leaflet-control-attribution{background:rgb(15 20 25/.8);color:#c9d2da}.leaflet-control-attribution a{color:#9ac7ff}}
+
+/* review round 2 */
+.nw{white-space:nowrap}
+.tm{overflow-wrap:anywhere}
+.lb-bar>span:first-child{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-bar>span:last-child{display:flex;gap:6px;flex:none}
+.chips::after{content:'';flex:0 0 10px}
+.d.hotel{background:#121a22;box-shadow:0 0 0 1.5px #fff}
+.d.fd{background:#b25d00}
+@media (prefers-color-scheme: dark){
+ .leaflet-bar a,.leaflet-bar a:hover{background:#1d2733;color:#e9eef2;border-bottom-color:#27323c}
+}
