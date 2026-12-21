@@ -13,6 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="preconnect" href="https://tile.openstreetmap.org">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -37,10 +39,10 @@
  <section class="app">
   <div class="mapcol">
    <div class="mapbox">
-    <svg class="map" id="map" role="img" aria-label="Карта Гонконга и Шэньчжэня с точками маршрута"><path class="land" id="land"/><g id="cities"></g><g id="routes"></g><g id="marks"></g><g id="labels"></g></svg>
-    <div class="mapctl"><button type="button" id="zin" aria-label="Приблизить">+</button><button type="button" id="zout" aria-label="Отдалить">−</button><button type="button" id="zfit" aria-label="Показать весь день">⤢</button></div>
+    <div class="map" id="map" role="region" aria-label="Карта Гонконга и Шэньчжэня с точками маршрута"></div>
+    <div class="mapctl"><button type="button" id="zfit" aria-label="Показать все точки дня" title="Показать все точки дня">⤢</button></div>
    </div>
-   <p class="legend"><span><i class="d hk"></i>Гонконг</span><span><i class="d sz"></i>Шэньчжэнь</span><span><i class="d fd"></i>Кафе</span><span><i class="d hotel"></i>Отель</span><span><i class="d extra"></i>В запасе</span><span>Пунктир — порядок мест, не дорога</span></p>
+   <p class="legend"><span><i class="d hk"></i>Гонконг</span><span><i class="d sz"></i>Шэньчжэнь</span><span><i class="d fd"></i>Кафе</span><span><i class="d hotel"></i>Отель</span><span><i class="d extra"></i>В запасе</span><span>Пунктир — порядок мест, не дорога. Цифры — порядок посещения</span></p>
   </div>
   <div class="daycol" id="plan" tabindex="-1"></div>
  </section>
@@ -69,7 +71,7 @@
 </main>
 
 <footer class="wrap foot">
- <p>Часы работы и цены проверены 21.12.2026 по Google Maps и официальным сайтам. Перед поездкой лучше перепроверить в Google Maps или Dianping. Фото — из Google Maps (снимки посетителей и владельцев мест), источник указан под каждой галереей. Береговая линия на карте © участники OpenStreetMap.</p>
+ <p>Часы работы и цены проверены 21.12.2026 по Google Maps и официальным сайтам. Перед поездкой лучше перепроверить в Google Maps или Dianping. Фото — из Google Maps (снимки посетителей и владельцев мест), источник указан под каждой галереей. Карта © участники OpenStreetMap.</p>
  <p>Экстренные номера: Гонконг — 999, Китай — 110 (полиция), 120 (скорая), 119 (пожарные).</p>
 </footer>
 
@@ -77,7 +79,7 @@
 <dialog id="lightbox" class="lightbox" aria-label="Фото"><div class="lb-in" id="lb-in"></div></dialog>
 <dialog id="picker" class="sheet" aria-labelledby="picker-title"><div class="sheet-in" id="picker-in"></div></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="data/land.js"></script>
+<script src="vendor/leaflet.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

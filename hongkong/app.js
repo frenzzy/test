@@ -69,82 +69,51 @@ function mapLinks(p){
 }
 let tt; function toast(m){ const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2200); }
 
-// ---------- map ----------
-const svg = $('#map');
-const X = lon => (lon - 113.83) * 3698.4, Y = lat => (22.60 - lat) * 4000;
-const FULL = [0, 0, 1775, 1760];
-let vb = FULL.slice(), anim = 0;
-function dayPts(d){ const ids = []; d.items.forEach(i => { const p = P[i.pid]; if (p && !p.off && ids.at(-1) !== i.pid) ids.push(i.pid); }); return ids; }
-function fit(ids){
-  const pts = ids.map(i => P[i]).filter(p => p && !p.off);
-  if (!pts.length) return FULL.slice();
-  const xs = pts.map(p => X(p.lon)), ys = pts.map(p => Y(p.lat));
-  let x0 = Math.min(...xs), x1 = Math.max(...xs) + 150, y0 = Math.min(...ys), y1 = Math.max(...ys);
-  const r = (svg.clientWidth / svg.clientHeight) || 1;
-  let w = Math.max(x1 - x0, 160) * 1.3 + 80, h = Math.max(y1 - y0, 160) * 1.3 + 80;
-  if (w / h < r) w = h * r; else h = w / r;
-  return [(x0 + x1) / 2 - w / 2, (y0 + y1) / 2 - h / 2, w, h];
-}
-function target(){
-  if (cur === 'all') { const r = (svg.clientWidth / svg.clientHeight) || 1; let [x,y,w,h] = FULL; if (w / h < r) { const nw = h * r; x -= (nw - w) / 2; w = nw; } else { const nh = w / r; y -= (nh - h) / 2; h = nh; } return [x,y,w,h]; }
-  const d = day(cur); return fit([...dayPts(d), ...d.food]);
-}
+// ---------- map (Leaflet + OpenStreetMap) ----------
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-function zoomTo(t){
-  const from = vb.slice(), t0 = performance.now(), dur = reduce.matches ? 0 : 500;
-  cancelAnimationFrame(anim);
-  const step = n => { const k = dur ? Math.min(1, (n - t0) / dur) : 1, e = k < .5 ? 2*k*k : 1 - ((-2*k + 2) ** 2) / 2; vb = from.map((v,i) => v + (t[i] - v) * e); draw(); if (k < 1) anim = requestAnimationFrame(step); };
-  anim = requestAnimationFrame(step);
+const darkQ = matchMedia('(prefers-color-scheme: dark)');
+const map = L.map('map', {zoomSnap: 0.5, zoomControl: true, attributionControl: true, tap: true}).setView([22.4, 114.08], 10);
+const ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">участники OpenStreetMap</a>';
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: ATTR, className: 'osm'}).addTo(map);
+
+const layer = L.layerGroup().addTo(map);
+const FORK = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M7 2v7a2 2 0 0 0 1.5 1.94V22h2V10.94A2 2 0 0 0 12 9V2h-1.5v6h-1V2h-1v6h-1V2zm9.5 0C14.6 2 13.5 4.4 13.5 7v5h2v10h2V2z"/></svg>';
+const markers = {};
+function dayPts(d){ const ids = []; d.items.forEach(i => { const p = P[i.pid]; if (p && !p.off && ids.at(-1) !== i.pid) ids.push(i.pid); }); return ids; }
+function bounds(){
+  const ids = cur === 'all' ? Object.values(P).filter(p => p.kind !== 'food' && p.kind !== 'extra').map(p => p.id) : [...dayPts(day(cur)), ...day(cur).food];
+  const ll = ids.map(i => P[i]).filter(p => p && !p.off).map(p => [p.lat, p.lon]);
+  return ll.length ? L.latLngBounds(ll) : L.latLngBounds([[22.2, 113.9], [22.6, 114.25]]);
+}
+function zoomTo(){ map.flyToBounds(bounds(), {padding: [36, 36], maxZoom: 15, animate: !reduce.matches, duration: 0.6}); }
+const pin = (cls, txt, c, size) => L.divIcon({className: 'pinwrap', html: `<span class="pin ${cls}" style="--c:${c}">${txt}</span>`, iconSize: [size, size], iconAnchor: [size / 2, size / 2], tooltipAnchor: [size / 2, 0]});
+function addMark(p, icon, label, perm){
+  const m = L.marker([p.lat, p.lon], {icon, keyboard: true, title: p.n, riseOnHover: true}).addTo(layer);
+  m.on('click', () => openPlace(p.id));
+  if (label) m.bindTooltip(esc(label), {permanent: perm, direction: 'right', className: 'lbl', offset: [2, 0]});
+  markers[p.id] = m;
 }
 function draw(){
-  svg.setAttribute('viewBox', vb.join(' '));
-  const s = vb[2] / (svg.clientWidth || 600);
-  $('#land').style.strokeWidth = s;
-  const C = [['Шэньчжэнь',113.99,22.585],['Гонконг',114.13,22.42],['Лантау',113.95,22.245],['Остров Гонконг',114.19,22.255]];
-  $('#cities').innerHTML = C.map(c => `<text class="city" x="${X(c[1])}" y="${Y(c[2])}" font-size="${15*s}">${c[0]}</text>`).join('');
-  let marks = '', labels = '', routes = '';
-  const placed = [];
-  const L = (x0, y0, t) => { const w = t.length * 7.2 * s, h = 15 * s; const hit = (x,y) => placed.some(b => x < b[0] + b[2] && b[0] < x + w && y - h < b[1] && b[1] - h < y); let x = x0, y = y0; for (const [dx,dy] of [[0,0],[-w-30*s,0],[0,-h],[-w-30*s,-h],[0,h],[-w-30*s,h],[0,2*h],[0,-2*h]]) { if (!hit(x0+dx, y0+dy)) { x = x0+dx; y = y0+dy; break; } } placed.push([x,y,w]); return `<text class="lbl" x="${x}" y="${y}" font-size="${13*s}" stroke-width="${4*s}">${esc(t)}</text>`; };
-  const line = (ids, c, wdt) => ids.length > 1 ? `<polyline class="route" stroke="${c}" stroke-width="${wdt*s}" stroke-dasharray="${6*s} ${6*s}" points="${ids.map(i => X(P[i].lon) + ',' + Y(P[i].lat)).join(' ')}"/>` : '';
+  layer.clearLayers(); for (const k in markers) delete markers[k];
   if (cur === 'all') {
-    plan.days.forEach(d => routes += line(dayPts(d), col(d.city), 2));
+    plan.days.forEach(d => { const ll = dayPts(d).map(i => [P[i].lat, P[i].lon]); if (ll.length > 1) L.polyline(ll, {color: d.city === 'sz' ? '#3d55d6' : '#e0302a', weight: 2, opacity: .6, dashArray: '5 6', interactive: false}).addTo(layer); });
     Object.values(P).filter(p => !p.off && p.kind !== 'food').forEach(p => {
-      const r = (p.kind === 'hotel' ? 9 : 6) * s * (hl === p.id ? 1.6 : 1);
-      const fill = p.kind === 'hotel' ? 'var(--ink)' : p.kind === 'extra' ? 'var(--bg)' : col(p.city);
-      marks += `<g class="mk" data-place="${p.id}"><circle cx="${X(p.lon)}" cy="${Y(p.lat)}" r="${r}" fill="${fill}" stroke="${p.kind === 'extra' ? col(p.city) : 'var(--bg)'}" stroke-width="${(p.kind === 'extra' ? 2.5 : 1.5)*s}"/></g>`;
-      if (p.kind === 'hotel' || hl === p.id) labels += L(X(p.lon) + 12*s, Y(p.lat) + 4*s, short(p));
+      const c = p.city === 'sz' ? 'var(--sz)' : 'var(--hk)';
+      if (p.kind === 'hotel') addMark(p, pin('hotel', 'H', c, 26), short(p), true);
+      else addMark(p, pin(p.kind === 'extra' ? 'extra' : 'dot', '', c, p.kind === 'extra' ? 14 : 14), short(p), false);
     });
   } else {
-    const d = day(cur), ids = dayPts(d), c = col(d.city);
-    routes = line(ids, c, 2.5);
-    d.food.forEach(id => { const p = P[id]; if (!p) return; const w = (hl === id ? 13 : 9) * s; marks += `<g class="mk" data-place="${id}"><rect x="${X(p.lon)-w/2}" y="${Y(p.lat)-w/2}" width="${w}" height="${w}" rx="${2*s}" fill="var(--food)" stroke="var(--bg)" stroke-width="${1.2*s}"/></g>`; if (hl === id) labels += L(X(p.lon) + 10*s, Y(p.lat) - 8*s, short(p)); });
+    const d = day(cur), ids = dayPts(d), c = d.city === 'sz' ? 'var(--sz)' : 'var(--hk)';
+    const ll = ids.map(i => [P[i].lat, P[i].lon]);
+    if (ll.length > 1) L.polyline(ll, {color: d.city === 'sz' ? '#3d55d6' : '#e0302a', weight: 3, opacity: .75, dashArray: '6 7', interactive: false}).addTo(layer);
+    d.food.forEach(id => { const p = P[id]; if (p) addMark(p, pin('food', FORK, c, 22), short(p), false); });
     const seen = new Set(); let n = 0;
-    ids.forEach(id => { if (seen.has(id)) return; seen.add(id); const p = P[id], hotel = p.kind === 'hotel', i = hotel ? 0 : ++n, r = (hl === id ? 15 : 12) * s;
-      marks += `<g class="mk" data-place="${id}"><circle cx="${X(p.lon)}" cy="${Y(p.lat)}" r="${r}" fill="${hotel ? 'var(--ink)' : c}" stroke="var(--bg)" stroke-width="${2*s}"/><text x="${X(p.lon)}" y="${Y(p.lat)}" font-size="${12*s}" ${hotel ? 'style="fill:var(--bg)"' : ''}>${hotel ? 'H' : i}</text></g>`;
-      labels += L(X(p.lon) + 16*s, Y(p.lat) + 5*s, short(p)); });
+    ids.forEach(id => { if (seen.has(id)) return; seen.add(id); const p = P[id], hotel = p.kind === 'hotel'; addMark(p, pin(hotel ? 'hotel' : 'num', hotel ? 'H' : ++n, c, 28), short(p), true); });
   }
-  $('#routes').innerHTML = routes; $('#marks').innerHTML = marks; $('#labels').innerHTML = labels;
+  if (hl && markers[hl]) { markers[hl].setZIndexOffset(1000); markers[hl].getElement()?.classList.add('hl'); markers[hl].openTooltip(); }
 }
-// pan & zoom
-const pts = new Map(); let pan = null, moved = false;
-function toSvg(cx, cy){ const r = svg.getBoundingClientRect(); return [vb[0] + (cx - r.left) / r.width * vb[2], vb[1] + (cy - r.top) / r.height * vb[3]]; }
-function zoomAt(f, cx, cy){ const [px, py] = toSvg(cx, cy); const w = Math.min(Math.max(vb[2] * f, 120), 3000), h = w * vb[3] / vb[2]; vb = [px - (px - vb[0]) * w / vb[2], py - (py - vb[1]) * h / vb[3], w, h]; draw(); }
-svg.addEventListener('pointerdown', e => { svg.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); moved = false; if (pts.size === 1) pan = {x: e.clientX, y: e.clientY, vb: vb.slice()}; });
-svg.addEventListener('pointermove', e => {
-  if (!pts.has(e.pointerId)) return;
-  const prev = pts.get(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]);
-  if (pts.size === 2) { const [a, b] = [...pts.values()]; const pa = prev, other = [...pts.entries()].find(([k]) => k !== e.pointerId)[1]; const d0 = Math.hypot(pa[0]-other[0], pa[1]-other[1]), d1 = Math.hypot(a[0]-b[0], a[1]-b[1]); if (d0 > 0) zoomAt(d0 / d1, (a[0]+b[0])/2, (a[1]+b[1])/2); moved = true; return; }
-  if (!pan) return; const r = svg.getBoundingClientRect(), dx = e.clientX - pan.x, dy = e.clientY - pan.y;
-  if (Math.abs(dx) + Math.abs(dy) > 4) { moved = true; svg.classList.add('drag'); }
-  vb = [pan.vb[0] - dx / r.width * vb[2], pan.vb[1] - dy / r.height * vb[3], vb[2], vb[3]]; draw();
-});
-const up = e => { pts.delete(e.pointerId); if (pts.size < 2) pan = pts.size ? {x: [...pts.values()][0][0], y: [...pts.values()][0][1], vb: vb.slice()} : null; svg.classList.remove('drag'); };
-svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
-svg.addEventListener('wheel', e => { e.preventDefault(); zoomAt(e.deltaY > 0 ? 1.15 : 1 / 1.15, e.clientX, e.clientY); }, {passive: false});
-svg.addEventListener('click', e => { if (moved) return; const g = e.target.closest('[data-place]'); if (g) openPlace(g.dataset.place); });
-$('#zin').onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(1/1.4, r.left + r.width/2, r.top + r.height/2); };
-$('#zout').onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(1.4, r.left + r.width/2, r.top + r.height/2); };
-$('#zfit').onclick = () => zoomTo(target());
+$('#zfit').onclick = () => zoomTo();
+new ResizeObserver(() => map.invalidateSize()).observe($('#map'));
 
 // ---------- day list ----------
 function chips(){
@@ -155,7 +124,7 @@ function chips(){
 function stepHtml(it, idx, d){
   const p = P[it.pid];
   const hrs = p ? hoursFor(p, d) : '';
-  const place = p ? `<button class="pl" type="button" data-place="${p.id}">${photo(p) ? `<img class="thumb" src="${esc(photo(p))}" alt="" width="72" height="54" loading="lazy">` : ''}<span><b>${esc(p.n)}</b>${hrs ? `<span class="hrs">В этот день: ${esc(hrs)}</span>` : ''}</span></button>` : '';
+  const place = p ? `<button class="pl" type="button" data-place="${p.id}">${photo(p) ? `<img class="thumb" src="${esc(photo(p))}" alt="" width="72" height="54" loading="lazy">` : ''}<span><b>${esc(p.n)}</b>${hrs ? `<span class="hrs">Открыто в этот день: ${esc(hrs)}</span>` : ''}${p.dur ? `<span class="hrs">⏱ ${esc(p.dur)}</span>` : ''}</span></button>` : '';
   let edit = '';
   if (editing) {
     const opts = plan.days.map(x => `<option value="${x.id}" ${x.id === d.id ? 'selected' : ''}>${esc(x.d)} ${esc(x.w)}</option>`).join('');
@@ -171,7 +140,7 @@ function stepHtml(it, idx, d){
 }
 function foodHtml(id){
   const f = P[id]; if (!f) return '';
-  return `<div class="fc"><button class="open" type="button" data-place="${id}">${photo(f) ? `<img src="${esc(photo(f))}" alt="" width="240" height="130" loading="lazy">` : ''}<div class="bd"><b>${esc(f.n)}</b>${f.zh ? `<div class="zh">${esc(f.zh)}</div>` : ''}<div class="m">${esc(f.c)} · ${esc(f.p)}${f.rating ? ' · ★ ' + esc(f.rating) : ''}</div><div class="k">Ребёнку: ${esc(f.k)}</div>${f.b ? `<div class="m">${esc(f.b)}</div>` : ''}</div></button></div>`;
+  return `<div class="fc"><button class="open" type="button" data-place="${id}">${photo(f) ? `<img src="${esc(photo(f))}" alt="" width="240" height="130" loading="lazy">` : ''}<div class="bd"><b>${esc(f.n)}</b>${f.zh ? `<div class="zh">${esc(f.zh)}</div>` : ''}<div class="m">${f.rating ? `<b>★ ${esc(f.rating)}</b>${f.reviews ? ` (${esc(f.reviews)})` : ''} · ` : ''}${esc(f.p)} на человека</div><div class="m">${esc(f.c)}</div><div class="k">Ребёнку: ${esc(f.k)}</div>${f.b ? `<div class="m">${esc(f.b)}</div>` : ''}</div></button></div>`;
 }
 function render(){
   chips();
@@ -186,14 +155,15 @@ function render(){
     <div class="toolbar">${route ? `<a class="btn" href="${esc(route)}" target="_blank" rel="noopener">Маршрут дня в Google Maps</a>` : ''}<button class="btn ${editing ? 'primary' : ''}" type="button" data-act="edit" aria-pressed="${editing}">${editing ? 'Готово' : 'Изменить план'}</button>${editing ? `<button class="btn" type="button" data-act="add">+ Место</button><button class="btn" type="button" data-act="note">+ Заметка</button>` : ''}</div>
     <ol class="steps">${d.items.map((it, i) => stepHtml(it, i, d)).join('')}</ol>
     ${d.food.length ? `<h3 style="margin-top:20px">Где поесть рядом</h3><div class="food">${d.food.map(foodHtml).join('')}</div>` : ''}
-    ${d.tip ? `<div class="tip">${esc(d.tip)}</div>` : ''}`;
+    ${d.tip ? `<div class="tip">${esc(d.tip)}</div>` : ''}
+    ${d.rain ? `<div class="tip rain"><b>Если дождь:</b> ${esc(d.rain)}</div>` : ''}`;
   }
   draw();
 }
 function setDay(id, focus){
   cur = id; editing = false; hl = null;
   try { history.replaceState(null, '', id === 'all' ? location.pathname : '#' + id); } catch {}
-  render(); zoomTo(target());
+  render(); zoomTo();
   if (focus) $('#plan').focus({preventScroll: true});
 }
 
@@ -258,14 +228,15 @@ function openPlace(id){
   const d = dayOfPlace(id);
   const gal = (p.photos || []).map((ph, i) => `<button type="button" data-lb="${id}:${i}" aria-label="Фото ${i + 1}"><img src="${esc(ph.t)}" alt="" height="180" loading="${i < 3 ? 'eager' : 'lazy'}"></button>`).join('');
   const hrs = p.hours?.length ? `<div class="sec"><h3>Часы работы (Google Maps)</h3><table>${p.hours.map(h => { const m = h.match(/^(\w+day)(\([^)]*\))?(.*)$/); if (!m) return ''; const wd = W_EN[new Date((d?.iso || '2026-12-25') + 'T12:00:00').getDay()]; return `<tr class="${d && m[1] === wd ? 'today' : ''}"><td>${W_RU[m[1]] || m[1]}${m[2] ? ' ' + esc(m[2].replace('Christmas','Рождество').replace('Boxing Day','Boxing Day').replace("New Year's Day",'Новый год').replace("New Year's Eve",'канун НГ')) : ''}</td><td>${esc(to24(m[3]).replace('Hours might differ','· часы могут отличаться'))}</td></tr>`; }).join('')}</table></div>` : '';
-  const food = p.kind === 'food' ? `<div class="sec"><h3>Что там есть</h3><p>${esc(p.c)}. Ребёнку: ${esc(p.k)}.</p><p>Цена: ${esc(p.p)}. Часы: ${esc(p.h)}.${p.b ? ' ' + esc(p.b) + '.' : ''}</p></div>` : '';
+  const food = p.kind === 'food' ? `<div class="sec"><h3>Что там есть</h3><p>${esc(p.c)}. Ребёнку: ${esc(p.k)}.</p><p>Цена: ${esc(p.p)} на человека. Часы: ${esc(p.h)}.${p.b ? ' ' + esc(p.b) + '.' : ''}</p></div>` : '';
   const sec = (t, v) => v ? `<div class="sec"><h3>${t}</h3>${Array.isArray(v) ? `<ul>${v.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(v)}</p>`}</div>` : '';
   $('#sheet-in').innerHTML = `<div class="sh-top"><h2 id="sheet-title">${esc(p.n)}</h2><button class="x" type="button" data-close aria-label="Закрыть">×</button></div>
   ${gal ? `<div class="gal">${gal}</div>` : ''}
   <div class="sh-body">
    ${p.zh || p.en ? `<div class="zh" translate="no">${esc([p.en, p.zh].filter(Boolean).join(' · '))}</div>` : ''}
-   <div class="meta">${p.rating ? `<span>★ ${esc(p.rating)}${p.reviews ? ` (${esc(p.reviews)} отзывов)` : ''}</span>` : ''}${d ? `<span>В плане: ${esc(d.d)} ${esc(d.w)}</span>` : ''}${p.status ? `<span style="color:var(--hk)">${esc(p.status)}</span>` : ''}</div>
+   <div class="meta">${p.rating ? `<span>★ ${esc(p.rating)}${p.reviews ? ` (${esc(p.reviews)} отзывов)` : ''}</span>` : ''}${d ? `<span>В плане: ${esc(d.d)} ${esc(d.w)}</span>` : ''}${p.dur ? `<span>⏱ ${esc(p.dur)}</span>` : ''}${p.status ? `<span style="color:var(--hk)">${esc(p.status)}</span>` : ''}</div>
    ${p.note ? `<p>${esc(p.note)}</p>` : ''}
+   ${p.kids ? `<div class="sec"><h3>Детям</h3><p>${esc(p.kids)}</p></div>` : ''}
    ${food}
    ${sec('Билеты и цены', p.price)}
    ${sec('Советы', p.tips)}
@@ -296,7 +267,7 @@ document.addEventListener('click', e => {
   const c = e.target.closest('[data-copy]'); if (c) { navigator.clipboard?.writeText(c.dataset.copy).then(() => toast('Скопировано: ' + c.dataset.copy), () => toast('Не удалось скопировать')); return; }
   const lb = e.target.closest('[data-lb]'); if (lb) { const [id, i] = lb.dataset.lb.split(':'); openLb(id, +i); return; }
   const dd = e.target.closest('[data-day]'); if (dd) { setDay(dd.dataset.day, dd.classList.contains('pl')); return; }
-  const pl = e.target.closest('[data-place]'); if (pl && !pl.closest('svg')) openPlace(pl.dataset.place);
+  const pl = e.target.closest('[data-place]'); if (pl && !pl.closest('#map')) openPlace(pl.dataset.place);
 });
 $('#chips').addEventListener('keydown', e => { if (!/Arrow(Left|Right)/.test(e.key)) return; const ids = ['all', ...plan.days.map(d => d.id)], i = ids.indexOf(cur), n = ids[Math.max(0, Math.min(ids.length - 1, i + (e.key === 'ArrowRight' ? 1 : -1)))]; setDay(n); $(`.chip[data-day="${n}"]`).focus(); });
 
@@ -312,7 +283,6 @@ function statics(){
 
 // ---------- boot ----------
 async function boot(){
-  $('#land').setAttribute('d', window.LAND || '');
   const [places, base, info] = await Promise.all(['data/places.json', 'data/plan.json', 'data/info.json'].map(u => fetch(u).then(r => r.json())));
   places.forEach(p => P[p.id] = p); BASE = base; INFO = info;
   plan = structuredClone(BASE);
@@ -325,8 +295,7 @@ async function boot(){
     if (s?.days) plan = unslim(s.days);
     if (plan.days.some(d => d.id === h)) cur = h;
   }
-  banner(); statics(); render(); vb = target(); draw();
-  new ResizeObserver(() => { vb = target(); draw(); }).observe(svg);
+  banner(); statics(); render(); map.fitBounds(bounds(), {padding: [36, 36], maxZoom: 15});
   addEventListener('hashchange', () => { const id = location.hash.slice(1); if (plan.days.some(d => d.id === id) && id !== cur) setDay(id); });
 }
 boot().catch(err => { $('#plan').innerHTML = `<p>Не удалось загрузить данные: ${esc(err.message)}. Обновите страницу.</p>`; });
