@@ -18,21 +18,20 @@
    ]
   },
   {
-   "h": "Cách mua vé",
+   "h": "Nếu ngày 02.01 đi tàu",
    "ol": [
-    "Vé mở bán trước 15 ngày, nên vé ngày 30.12 và 02.01 đã bán rồi.",
-    "App hoặc trang China Railway 12306 bản tiếng Anh: đăng ký bằng hộ chiếu, xác minh danh tính mất thời gian — nên đăng ký ngay bây giờ. Thanh toán bằng thẻ nước ngoài.",
-    "Nếu 12306 không cho vào — dùng Trip.com hoặc Klook, thường đắt hơn ¥10–30 mỗi vé.",
-    "Ở ga West Kowloon có quầy vé và máy bán vé, nhưng dịp lễ có thể hết vé."
+    "Mua vé trên Trip.com (như vé ngày 30.12) hoặc 12306; mở bán trước 15 ngày.",
+    "Các chuyến sáng 8:30–10:20 gần hết vé — quyết là mua ngay.",
+    "Ở ga có quầy vé và máy bán vé, nhưng dịp lễ có thể hết vé."
    ]
   },
   {
    "h": "30.12: Hồng Kông → Thâm Quyến",
    "ol": [
-    "10:00 taxi từ khách sạn đến West Kowloon, khoảng 25 phút.",
-    "Có mặt ở ga trước giờ tàu 75–90 phút. An ninh và cửa khẩu mở trước 90 phút, kiểm tra vé đóng trước giờ chạy 30 phút — đây là hạn cứng.",
-    "Tàu T5756 lúc 12:34 đến Futian, 14 phút — vé đã mua.",
-    "Taxi hoặc DiDi về khách sạn, 15–20 phút, ¥20–30."
+    "10:30 đi taxi từ khách sạn đến West Kowloon, khoảng 25 phút; đến ga khoảng 11:00.",
+    "Có mặt ở ga trước giờ tàu 75–90 phút. Cổng lên tàu đóng trước giờ chạy 5 phút, nhưng nên qua cửa khẩu trước ít nhất 30 phút.",
+    "Tàu T5756 lúc 12:34 đến Futian, 14 phút — đã mua vé.",
+    "Taxi hoặc DiDi về khách sạn, 10–15 phút, ¥15–25."
    ]
   },
   {
@@ -54,6 +53,14 @@
   }
  ],
  "apps": [
+  {
+   "h": "Giờ, tiền, thời tiết",
+   "li": [
+    "Hồng Kông và Trung Quốc là UTC+8, sớm hơn Việt Nam 1 tiếng. Giờ bay ghi theo giờ địa phương.",
+    "Hồng Kông dùng đô la Hồng Kông (HK$) và thẻ Octopus; Thâm Quyến dùng nhân dân tệ (¥) qua Alipay. Octopus không dùng được ở Thâm Quyến. Rút một ít tiền mặt nhân dân tệ ở ATM ga Futian hoặc COCO Park.",
+    "Cuối tháng 12 sáng và tối có thể chỉ 10–12 °C, trên phà và đỉnh Peak có gió — mang áo khoác."
+   ]
+  },
   {
    "h": "Ở Hồng Kông — Google Maps",
    "li": [
@@ -85,9 +92,9 @@
   {
    "h": "Internet",
    "li": [
-    "Việc bán eSIM trong Alipay chưa được xác nhận — đừng trông vào đó.",
+    "Việc bán eSIM trong Alipay chưa được xác nhận — đừng dựa vào đó.",
     "SIM Trung Quốc chặn Google, WhatsApp và Telegram, còn VPN thường làm Alipay lỗi.",
-    "Mua eSIM roaming «Trung Quốc + Hồng Kông + Macao» cho từng điện thoại: chia sẻ internet khi thử không hoạt động. Trip.com — khoảng £8 cho 15 ngày và 10 GB, Holafly — không giới hạn. Cài ở nhà, bật sau khi đến nơi."
+    "Mua eSIM roaming «Trung Quốc + Hồng Kông + Macao» cho từng điện thoại: phát hotspot khi thử nghiệm không hoạt động. Trip.com — khoảng £8 cho 15 ngày và 10 GB, Holafly — không giới hạn. Cài ở nhà, bật sau khi đến nơi."
    ]
   },
   {
@@ -125,7 +132,7 @@
   {
    "id": "arrival",
    "when": "trước 30.12",
-   "txt": "Khai báo nhập cảnh Trung Quốc online cho từng người (bắt buộc từ 20.11.2025) — app hoặc trang của National Immigration Administration. Điền tối 29.12"
+   "txt": "Thẻ nhập cảnh Trung Quốc trực tuyến cho từng người (bắt buộc từ 20.11.2025) — ứng dụng hoặc trang web của National Immigration Administration. Điền vào ngày 28.12 (ngày nhẹ nhàng)"
   },
   {
    "id": "hotelok",

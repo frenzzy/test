@@ -10,6 +10,7 @@
   "kind": "move",
   "short": "Airport",
   "tips": [
+   "Hong Kong Airlines check-in is in Terminal 2, aisle Q; gates are in T1.",
    "Buzz Zones kids' play areas near gates 31, 41 and 62.",
    "Wonder Eggshell for ages 6–12 — 6th floor of the East Hall.",
    "McDonald's open 24 hours — near gate 11."
@@ -113,10 +114,10 @@
   "kind": "sight",
   "hours": [
    "Monday1–9 PM",
-   "Tuesday: closed (except public holidays)",
+   "TuesdayClosed (except public holidays)",
    "Wednesday1–9 PM",
    "Thursday1–9 PM",
-   "Friday (Christmas): 10 AM–9 PM (official, holiday)",
+   "Friday(Christmas)10 AM–9 PM (official, holiday)",
    "Saturday(Boxing Day)10 AM–9 PM",
    "Sunday10 AM–9 PM"
   ],
@@ -331,7 +332,7 @@
  },
  {
   "id": "starferry",
-  "n": "Star Ferry: Tsim Sha Tsui → Central",
+  "n": "Star Ferry: Central ↔ Tsim Sha Tsui",
   "zh": "天星小輪",
   "lat": 22.29354,
   "lon": 114.16799,
@@ -891,8 +892,8 @@
   "id": "qiuguo",
   "n": "Qiuguo Hotel (Futian Bonded Area)",
   "zh": "秋果酒店(深圳福田口岸保税区店)",
-  "lat": 22.5135,
-  "lon": 114.0535,
+  "lat": 22.5163,
+  "lon": 114.0594,
   "city": "sz",
   "note": "30 December – 2 January. Check-in from 14:00, check-out by 14:00. Futian Bonded Area (福保) metro, about 600 m away — the terminus of line 3: 3 stops without changes to COCO Park (Shopping Park) and 4 to Futian station. Only offices and spicy cafés nearby — we will go eat at COCO Park. Confirm with the hotel in advance that they accept foreigners.",
   "kind": "hotel",
@@ -900,7 +901,6 @@
   "address": "桂花路17号, 福田保税区, 深圳",
   "rating": "4.1",
   "reviews": "27",
-  "gmaps": "https://www.google.com/maps/place/Qiuguo+Hotel/@22.5233509,114.038871,17z/data=!4m9!3m8!1s0x3403f150e9145f23:0x40152d56be282e6!5m2!4m1!1i2!8m2!3d22.5233509!4d114.038871!16s%2Fg%2F11j9cl93t1",
   "photos": [
    {
     "t": "img/qiuguo/0-t.jpg",
@@ -1679,7 +1679,7 @@
  },
  {
   "id": "mcdt1",
-  "n": "McDonald's, airport T1, mezzanine L8 (before security)",
+  "n": "McDonald's, airport T1 (check the HKG app for the location)",
   "lat": 22.31387,
   "lon": 113.92998,
   "c": "Fast food, 24 h",
@@ -1690,7 +1690,7 @@
   "city": "hk",
   "address_fix": 1,
   "kind": "food",
-  "address": "Departures Hall, L8 mezzanine, Terminal 1, HKG",
+  "address": "Terminal 1, HKG",
   "website": "https://mcdonalds.com.hk",
   "phone": "+852 3996 8817",
   "rating": "3.7",
@@ -1704,7 +1704,6 @@
    "Saturday(Boxing Day)Open 24 hours Hours might differ",
    "SundayOpen 24 hours"
   ],
-  "gmaps": "https://www.google.com/maps/place/McDonald's+(Airport+Central+Concourse+Restricted+Area)/@22.3145926,113.9281951,17z/data=!3m1!5s0x3403e2dd109accbf:0xaf547f25288ab07!4m10!1m2!2m1!1sMcDonald's+Hong+Kong+International+Airport+Terminal+1+Departures!3m6!1s0x3403e37138533b93:0x85ea3a9fd222cec2!8m2!3d22.3145926!4d113.9327012!15sCkBNY0RvbmFsZCdzIEhvbmcgS29uZyBJbnRlcm5hdGlvbmFsIEFpcnBvcnQgVGVybWluYWwgMSBEZXBhcnR1cmVzIgOIAQFaQiJAbWNkb25hbGQncyBob25nIGtvbmcgaW50ZXJuYXRpb25hbCBhaXJwb3J0IHRlcm1pbmFsIDEgZGVwYXJ0dXJlc5IBFGZhc3RfZm9vZF9yZXN0YXVyYW50mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJwQ2FtRkhiM3BhVjA0eFZWaFNNVnBFV2pKWFYzUm1XakJvVGxGc1JSQULgAQD6AQQIABA4!16s%2Fg%2F11sv5k6gz5",
   "photos": [
    {
     "t": "img/mcdt1/0-t.jpg",
@@ -1727,7 +1726,7 @@
     "src": "Google Maps (visitors’ and owners’ photos)"
    }
   ],
-  "q": "McDonald's Hong Kong International Airport Terminal 1 Departures"
+  "q": "McDonald's Hong Kong International Airport Terminal 1"
  },
  {
   "id": "mcdtw",
@@ -3531,7 +3530,7 @@
   "b": "The most predictable option for a child on New Year's evening",
   "city": "sz",
   "kind": "food",
-  "q": "Pizza Hut, OCT Harbour (1-й этаж, вход E)"
+  "q": "Pizza Hut, OCT Harbour (1st floor, entrance E)"
  },
  {
   "id": "mcdsea",
@@ -3545,6 +3544,6 @@
   "b": "Backup option",
   "city": "sz",
   "kind": "food",
-  "q": "McDonald's, Sea World (зона C)"
+  "q": "McDonald's, Sea World (zone C)"
  }
 ]

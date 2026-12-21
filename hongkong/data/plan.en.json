@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22a",
+ "version": "2026-12-22b",
  "days": [
   {
    "id": "d24",
@@ -22,14 +22,14 @@
      "txt": "Land at T1. Adults use the Octopus for Tourists app (set it up in advance). Buy the child's card on 25.12 at a metro station"
     },
     {
-     "t": "20:30",
+     "t": "20:45",
      "pid": "",
-     "txt": "Snack at the airport: McDonald's on the L8 mezzanine (before security), or near the hotel, where there is a 24-hour McDonald's"
+     "txt": "Snack: at the airport after arrival, or near the hotel — there is a 24-hour McDonald's next to it. Getting out of the airport with bags usually takes 45–60 minutes"
     },
     {
-     "t": "21:00",
+     "t": "21:15",
      "pid": "dorsett",
-     "txt": "Taxi to the hotel, about 30 minutes, roughly HK$250–300. With four suitcases, take two taxis or a large taxi"
+     "txt": "Taxi to the hotel, about 30 minutes, roughly HK$300–380 (plus a luggage surcharge). With four suitcases take two taxis or a large taxi"
     }
    ],
    "food": [
@@ -132,12 +132,12 @@
     {
      "t": "11:30",
      "pid": "",
-     "txt": "Lunch at the top: Shake Shack or Peak Pizza (open from the morning). Bubba Gump opens at 12:00, so go down at 13:30"
+     "txt": "Lunch at the top: Shake Shack (from 9:30) or Peak Pizza (from 11:00). If you want Bubba Gump (opens at 12:00), go down at 13:30 instead"
     },
     {
      "t": "12:45",
      "pid": "",
-     "txt": "Go down by bus 15 or green minibus 1, about 30–40 minutes, with no tram queue"
+     "txt": "Go down (or at 13:30 after Bubba Gump) by bus 15 or green minibus 1 — about 30–40 minutes, no tram queue"
     },
     {
      "t": "14:15",
@@ -145,12 +145,12 @@
      "txt": "Mid-Levels Escalator up to SoHo, afternoon snack, then walk down the stairs"
     },
     {
-     "t": "16:45",
+     "t": "17:15",
      "pid": "starferry",
-     "txt": "Star Ferry from Central to Tsim Sha Tsui, on the water at sunset (17:45), upper deck"
+     "txt": "Star Ferry from Central to Tsim Sha Tsui — golden hour before sunset (sunset about 17:45), upper deck, 10 minutes across"
     },
     {
-     "t": "17:30",
+     "t": "17:45",
      "pid": "",
      "txt": "Dinner in Tsim Sha Tsui, then home by metro from Tsim Sha Tsui to Tai Wo Hau with no changes"
     }
@@ -234,7 +234,7 @@
     {
      "t": "11:00",
      "pid": "braemar",
-     "txt": "Metro to Tin Hau, then green minibus 49M to the terminus, then 10–15 minutes on a path. Slippery rocks at the end, hold the child's hand"
+     "txt": "Leave about 9:45: metro to Tin Hau (change at Admiralty), then green minibus 49M to the last stop and 10–15 minutes on the trail; at the viewpoint about 11:00. Slippery rocks at the end — hold the child's hand"
     },
     {
      "t": "12:45",
@@ -244,7 +244,7 @@
     {
      "t": "14:00",
      "pid": "dingding",
-     "txt": "Ding Ding tram from Causeway Bay to Central, about 25 minutes. Upper deck, front row. HK$3.3 adult, HK$1.6 child"
+     "txt": "Ding Ding tram from Causeway Bay to Central, about 30–40 minutes. Upper deck, front row. HK$3.3 adult, HK$1.6 child"
     },
     {
      "t": "15:00",
@@ -276,12 +276,12 @@
     {
      "t": "8:30",
      "pid": "dorsett",
-     "txt": "Taxi about 25 minutes, roughly HK$200. Or metro with changes, about 50 minutes, with Mickey-window trains on the last section"
+     "txt": "Taxi about 25 minutes, roughly HK$230–280. Or the metro with changes, about 50 minutes; the last leg has Mickey-shaped windows"
     },
     {
      "t": "9:15",
      "pid": "disney",
-     "txt": "At the gate 45 minutes before opening. Get a free Happy Birthday badge at City Hall"
+     "txt": "At the gate 30–45 minutes before opening (10:00 or 10:30 — check the app on 28.12). Get a free Happy Birthday badge at City Hall"
     },
     {
      "t": "10:00",
@@ -306,7 +306,7 @@
     {
      "t": "21:00",
      "pid": "dorsett",
-     "txt": "Taxi to the hotel"
+     "txt": "Taxi to the hotel (the queue after the show can be long) or the metro via Sunny Bay and Lai King, about 50 minutes"
     }
    ],
    "food": [
@@ -336,7 +336,7 @@
     {
      "t": "11:00",
      "pid": "wk",
-     "txt": "West Kowloon station: security and both borders. Entry opens 120 minutes before the train; be there no later than 75–90 minutes before. Families with children go to the staffed counter (Staff Assistance). There is no food past the border, so eat before going in"
+     "txt": "West Kowloon station: security and both borders. Be there 75–90 minutes before the train; boarding gates close 5 minutes before, but get through the borders at least 30 minutes ahead. Families with children — use the Staff Assistance counter. There is very little food past the border — eat before going in: Tim Ho Wan on level B1M of the station"
     },
     {
      "t": "12:34",
@@ -365,6 +365,7 @@
     }
    ],
    "food": [
+    "thwwk",
     "ninety",
     "shakecoco",
     "gagacoco",
@@ -458,7 +459,7 @@
     {
      "t": "14:00",
      "pid": "bay",
-     "txt": "Optional: Shenzhen Bay Park nearby (kids' bikes at the \"山海驿\" stations). Or go straight to the hotel"
+     "txt": "Optional: Shenzhen Bay Park, 15 minutes by DiDi (kids' bikes at the 山海驿 stations). Or straight back to the hotel"
     },
     {
      "t": "15:30",
@@ -473,7 +474,7 @@
     {
      "t": "18:45",
      "pid": "lianhua",
-     "txt": "Light show at Civic Center at 19:00: from the square by reservation, or from the foot of Lianhuashan hill, or from the square by Book City (Children's Palace station, +2 stops on line 3). Go to the top only if you have the energy. Home by 20:00"
+     "txt": "Civic Center light show — if it has resumed (probably 19:00, 20:00, 21:00; check on 30–31.12): from the plaza with a booking, or from the foot of Lianhuashan hill / the Book City plaza (Children's Palace station, 2 more stops on line 3). If there is no show — the fountain by the ship at Sea World"
     }
    ],
    "food": [
@@ -507,12 +508,12 @@
     {
      "t": "8:45",
      "pid": "qiuguo",
-     "txt": "Leave the hotel, bags downstairs by 8:50"
+     "txt": "Check out, bags in the lobby"
     },
     {
      "t": "9:00",
      "pid": "qiuguo",
-     "txt": "Chosen (most likely): car from the hotel to Hong Kong airport, Trip.com, 6-seat minivan, about ₫2.47M per car, free cancellation until 05:00 on 02.01. The driver waits 30 minutes free. A child seat is mandatory in Hong Kong, so ask the provider for one"
+     "txt": "Chosen (most likely): car from the hotel to Hong Kong airport, Trip.com, 6-seat minivan, about ₫2.47M per car, free cancellation until 05:00 on 02.01. The driver waits 30 minutes for free. A child seat is required in Hong Kong — ask the operator. If there are queues at Shenzhen Bay that morning, leave at 8:30"
     },
     {
      "t": "10:00",
@@ -522,7 +523,7 @@
     {
      "t": "11:00",
      "pid": "hkg",
-     "txt": "Airport, Terminal 2, around 11:00–11:30. Hong Kong Airlines check-in (counters usually open about 3 hours before and close 60 minutes before). Lunch at the airport, play areas near the gates"
+     "txt": "Airport about 11:00–11:30. Hong Kong Airlines check-in — Terminal 2, aisle Q (counters usually open about 3 hours before and close 60 minutes before); gates are reached via T1. Lunch at the airport or in a lounge, play areas near the gates"
     },
     {
      "t": "14:55",

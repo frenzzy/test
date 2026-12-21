@@ -7,21 +7,15 @@ const KEY = LANG === 'ru' ? 'hk-plan-v1' : 'hk-plan-v1-' + LANG, TODO_KEY = 'hk-
 const W_EN = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const W_LOC = T.wd;
 // ---------- static text & language switcher ----------
-document.documentElement.lang = LANG;
-document.title = T.title;
-document.querySelector('meta[name=description]')?.setAttribute('content', T.desc);
-document.querySelectorAll('[data-i18n]').forEach(el => { const v = T[el.dataset.i18n]; if (v != null) el.textContent = v; });
-document.querySelectorAll('[data-i18n-aria]').forEach(el => { const v = T[el.dataset.i18nAria]; if (v == null) return; el.setAttribute('aria-label', v); if (el.hasAttribute('title')) el.title = v; });
+window.applyStatic();
 document.querySelectorAll('[data-lang]').forEach(b => {
-  b.setAttribute('aria-pressed', b.dataset.lang === LANG);
-  b.title = window.I18N[b.dataset.lang].name;
   b.addEventListener('click', () => {
     if (b.dataset.lang === LANG) return;
     try { localStorage.setItem('hk-lang', b.dataset.lang); } catch {}
     const u = new URL(location.href); u.searchParams.set('lang', b.dataset.lang); location.href = u.toString();
   });
 });
-let P = {}, BASE = null, INFO = null, plan = null, cur = 'all', editing = false, hl = null;
+let P = Object.create(null), BASE = null, INFO = null, plan = null, cur = 'all', editing = false, hl = null;
 
 // ---------- storage & sharing ----------
 const store = {
@@ -43,18 +37,23 @@ async function unpack(s){
   const txt = await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text();
   return JSON.parse(txt);
 }
-const slim = p => p.days.map(d => [d.id, d.items.map(i => [i.t, i.pid || '', i.txt || ''])]);
+const slimDay = d => d.items.map(i => [i.t, i.pid || '', i.txt || '']);
+// only the days that differ from the published plan, so untouched days always show current data
+const slim = p => p.days.map(d => [d.id, slimDay(d)]).filter(([id, it]) => { const b = BASE.days.find(x => x.id === id); return !b || JSON.stringify(slimDay(b)) !== JSON.stringify(it); });
+const str = v => typeof v === 'string' ? v.slice(0, 2000) : '';
 function unslim(arr){
   const out = structuredClone(BASE);
-  for (const [id, items] of arr){
-    const d = out.days.find(x => x.id === id); if (!d) continue;
-    d.items = items.map(([t,pid,txt]) => ({t, pid: P[pid] ? pid : '', txt}));
+  if (!Array.isArray(arr)) throw new Error('bad plan');
+  for (const row of arr){
+    if (!Array.isArray(row) || !Array.isArray(row[1])) continue;
+    const d = out.days.find(x => x.id === row[0]); if (!d) continue;
+    d.items = row[1].map(r => Array.isArray(r) ? {t: str(r[0]), pid: Object.hasOwn(P, r[1]) ? r[1] : '', txt: str(r[2])} : null).filter(i => i && (i.pid || i.txt));
   }
   return out;
 }
-const same = (a,b) => JSON.stringify(slim(a)) === JSON.stringify(slim(b));
+const same = (a,b) => slim(a).length === 0 && slim(b).length === 0;
 function save(){
-  if (same(plan, BASE)) store.del(KEY); else store.set(KEY, {base: BASE.version, days: slim(plan)});
+  if (!slim(plan).length) store.del(KEY); else store.set(KEY, {base: BASE.version, days: slim(plan)});
   banner();
 }
 
@@ -84,12 +83,12 @@ function mapLinks(p){
   if (p.zh) h += `<button class="btn sm" type="button" data-copy="${esc(p.zh)}">${T.copy_zh}</button>`;
   return h;
 }
-let tt; function toast(m){ const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2200); }
+let tt; function toast(m){ const t = $('#toast'); t.style.pointerEvents = 'none'; t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2200); }
 
 // ---------- map (Leaflet + OpenStreetMap) ----------
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 const darkQ = matchMedia('(prefers-color-scheme: dark)');
-const map = L.map('map', {zoomSnap: 0.5, zoomControl: true, attributionControl: true, tap: true}).setView([22.4, 114.08], 10);
+const map = L.map('map', {zoomSnap: 0.5, zoomControl: true, attributionControl: true}).setView([22.4, 114.08], 10);
 const ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">' + T.osm + '</a>';
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: ATTR, className: 'osm'}).addTo(map);
 
@@ -182,13 +181,13 @@ function render(){
 }
 function setDay(id, focus){
   cur = id; editing = false; hl = null;
-  try { history.replaceState(null, '', id === 'all' ? location.pathname : '#' + id); } catch {}
+  try { history.replaceState(null, '', id === 'all' ? location.pathname + location.search : '#' + id); } catch {}
   render(); zoomTo();
   if (focus) $('#plan').focus({preventScroll: true});
 }
 
 // ---------- edits ----------
-function mutate(fn, msg){ const before = structuredClone(plan.days); fn(); save(); render(); draw();
+function mutate(fn, msg){ const before = structuredClone(plan.days); fn(); save(); render();
   if (msg) { const t = $('#toast'); t.innerHTML = `${esc(msg)} <button class="linkish" type="button" id="undo">${T.undo}</button>`; t.classList.add('on'); t.style.pointerEvents = 'auto'; clearTimeout(tt); tt = setTimeout(() => { t.classList.remove('on'); t.style.pointerEvents = 'none'; }, 5000);
     $('#undo').onclick = () => { plan.days = before; save(); render(); t.classList.remove('on'); }; } }
 $('#plan').addEventListener('click', e => {
@@ -205,7 +204,7 @@ $('#plan').addEventListener('change', e => {
   const f = e.target.dataset.f; if (!f) return;
   const d = day(cur), idx = +e.target.closest('[data-idx]').dataset.idx, it = d.items[idx];
   if (f === 'move') { const to = day(e.target.value); mutate(() => { d.items.splice(idx, 1); to.items.push(it); }, T.moved + to.d); return; }
-  it[f] = e.target.value; save(); if (f === 't') render();
+  it[f] = e.target.value; save(); if (f === 't') { const tm = e.target.closest('[data-idx]').querySelector('.tm'); if (tm) tm.textContent = it.t; }
 });
 function openPicker(){
   const list = Object.values(P).filter(p => p.kind !== 'move').sort((a, b) => (a.kind === 'extra' ? 0 : 1) - (b.kind === 'extra' ? 0 : 1));
@@ -254,7 +253,7 @@ function openPlace(id){
   ${gal ? `<div class="gal">${gal}</div>` : ''}
   <div class="sh-body">
    ${p.zh || p.en ? `<div class="zh" translate="no">${esc([p.en, p.zh].filter(Boolean).join(' · '))}</div>` : ''}
-   <div class="meta">${p.rating ? `<span>★ ${esc(p.rating)}${p.reviews ? ` (${esc(p.reviews)} ${T.reviews})` : ''}</span>` : ''}${d ? `<span>${T.in_plan}${esc(d.d)} ${esc(d.w)}</span>` : ''}${p.dur ? `<span>⏱ ${esc(p.dur)}</span>` : ''}${p.status ? `<span style="color:var(--hk)">${esc(p.status)}</span>` : ''}</div>
+   <div class="meta">${p.rating ? `<span>★ ${esc(p.rating)}${p.reviews ? ` (${esc(p.reviews)} ${T.reviews})` : ''}</span>` : ''}${d ? `<span>${T.in_plan}${esc(d.d)} ${esc(d.w)}</span>` : ''}${p.dur ? `<span>⏱ ${esc(p.dur)}</span>` : ''}${p.status ? `<span style="color:var(--hk-ink)">${esc(p.status)}</span>` : ''}</div>
    ${p.note ? `<p>${esc(p.note)}</p>` : ''}
    ${p.kids ? `<div class="sec"><h3>${T.kids_h}</h3><p>${esc(p.kids)}</p></div>` : ''}
    ${food}
@@ -262,6 +261,7 @@ function openPlace(id){
    ${sec(T.tips_h, p.tips)}
    ${hrs}
    ${sec(T.address_h, p.address)}
+   ${p.city === 'sz' ? `<p class="m" style="margin:0 0 8px">${T.china_note}</p>` : ''}
    <div class="links">${mapLinks(p)}${p.website ? `<a class="btn sm" href="${esc(p.website)}" target="_blank" rel="noopener">${T.site}</a>` : ''}${p.social ? `<a class="btn sm" href="${esc(p.social)}" target="_blank" rel="noopener">${T.social}</a>` : ''}${p.phone ? `<a class="btn sm" href="tel:${esc(p.phone.replace(/\s/g, ''))}">${esc(p.phone)}</a>` : ''}</div>
    ${p.photos?.length ? `<p class="m" style="margin-top:12px">${T.photos_src}${esc([...new Set(p.photos.map(x => x.src))].join(', '))}</p>` : ''}
   </div>`;
@@ -303,16 +303,20 @@ function statics(){
 
 // ---------- boot ----------
 async function boot(){
-  const [places, base, info] = await Promise.all(['places', 'plan', 'info'].map(n => `data/${n}${SFX}.json`).map(u => fetch(u).then(r => r.json())));
+  const [places, base, info] = await Promise.all(['places', 'plan', 'info'].map(n => `data/${n}${SFX}.json?v=${window.HK_V}`).map(u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status + ' ' + u); return r.json(); })));
   places.forEach(p => P[p.id] = p); BASE = base; INFO = info;
   plan = structuredClone(BASE);
   const h = location.hash.slice(1);
   if (h.startsWith('p=')) {
-    try { plan = unslim(await unpack(h.slice(2))); save(); toast(T.opened); } catch { toast(T.link_fail); }
+    try {
+      const incoming = unslim(await unpack(h.slice(2))), old = store.get(KEY);
+      if (!old?.days?.length || JSON.stringify(old.days) === JSON.stringify(slim(incoming)) || confirm(T.link_replace)) { plan = incoming; save(); toast(T.opened); }
+      else { try { plan = unslim(old.days); } catch {} }
+    } catch { toast(T.link_fail); }
     history.replaceState(null, '', location.pathname + location.search);
   } else {
     const s = store.get(KEY);
-    if (s?.days) plan = unslim(s.days);
+    if (s?.days) { try { plan = unslim(s.days); } catch { store.del(KEY); } }
     if (plan.days.some(d => d.id === h)) cur = h;
   }
   banner(); statics(); render(); fitNow(false);

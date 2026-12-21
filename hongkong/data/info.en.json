@@ -18,21 +18,20 @@
    ]
   },
   {
-   "h": "How to buy",
+   "h": "If we take the train on 02.01",
    "ol": [
-    "Sales open 15 days ahead, so tickets for 30.12 and 02.01 are already on sale.",
-    "China Railway 12306 app or site in English: register with a passport; identity verification takes time, so register now. Pay with a foreign card.",
-    "If 12306 doesn't work, use Trip.com or Klook, usually ¥10–30 more per ticket.",
-    "West Kowloon station has ticket offices and machines, but on holidays tickets may run out."
+    "Tickets on Trip.com (as for 30.12) or 12306; sales open 15 days ahead.",
+    "Morning trains 8:30–10:20 are almost sold out — buy as soon as we decide.",
+    "The station has ticket counters and machines, but tickets may run out over the holidays."
    ]
   },
   {
    "h": "30.12: Hong Kong → Shenzhen",
    "ol": [
-    "10:00 taxi from the hotel to West Kowloon, about 25 minutes.",
-    "Be at the station 75–90 minutes before the train. Security and the borders open 90 minutes before; ticket check closes 30 minutes before departure, and that is a hard cutoff.",
-    "Train T5756 at 12:34 to Futian, 14 minutes. Tickets are bought.",
-    "Taxi or DiDi to the hotel, 15–20 minutes, ¥20–30."
+    "10:30 taxi from the hotel to West Kowloon, about 25 minutes; at the station about 11:00.",
+    "Be at the station 75–90 minutes before the train. Boarding gates close 5 minutes before departure, but get through the borders at least 30 minutes ahead.",
+    "Train T5756 at 12:34 to Futian, 14 minutes — tickets bought.",
+    "Taxi or DiDi to the hotel, 10–15 minutes, ¥15–25."
    ]
   },
   {
@@ -54,6 +53,14 @@
   }
  ],
  "apps": [
+  {
+   "h": "Time, money, weather",
+   "li": [
+    "Hong Kong and China are UTC+8, one hour ahead of Vietnam. Flight times are local.",
+    "Hong Kong uses the Hong Kong dollar (HK$) and Octopus; Shenzhen uses yuan (¥) via Alipay. Octopus does not work in Shenzhen. Get a little yuan cash from an ATM at Futian station or COCO Park.",
+    "Late December can be 10–12 °C in the morning and evening, and it is windy on the ferry and the Peak — bring jackets."
+   ]
+  },
   {
    "h": "In Hong Kong: Google Maps",
    "li": [
@@ -125,7 +132,7 @@
   {
    "id": "arrival",
    "when": "by 30.12",
-   "txt": "Online China arrival card for each person (mandatory since 20.11.2025): National Immigration Administration app or site. Fill in on the evening of 29.12"
+   "txt": "Online China arrival card for each person (required since 20.11.2025) — the National Immigration Administration app or website. Fill it in on 28.12 (a quiet day)"
   },
   {
    "id": "hotelok",

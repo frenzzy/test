@@ -6,13 +6,14 @@
   "lat": 22.3126,
   "lon": 113.922,
   "city": "hk",
-  "note": "Đến lúc 19:45 ngày 24.12 tại Nhà ga 1. Bay về 02.01 lúc 14:55: quầy Hong Kong Airlines ở Nhà ga 2, hàng Q.",
+  "note": "Đến lúc 19:45 ngày 24.12 tại Terminal 1. Bay về 02.01 lúc 14:55: quầy Hong Kong Airlines ở Terminal 2, hàng Q.",
   "kind": "move",
   "short": "Sân bay",
   "tips": [
-   "Khu vui chơi trẻ em Buzz Zones gần cửa ra máy bay 31, 41 và 62.",
+   "Làm thủ tục Hong Kong Airlines ở Nhà ga 2, dãy Q; cổng lên máy bay ở T1.",
+   "Khu vui chơi trẻ em Buzz Zones gần cổng 31, 41 và 62.",
    "Wonder Eggshell dành cho trẻ 6–12 tuổi — tầng 6 sảnh phía Đông.",
-   "McDonald's mở 24 giờ — gần cửa số 11."
+   "McDonald's mở 24 giờ — gần cổng số 11."
   ],
   "address": "1 Sky Plaza Rd, Chek Lap Kok, New Territories, Hong Kong",
   "website": "https://hongkongairport.com",
@@ -104,7 +105,7 @@
  },
  {
   "id": "space",
-  "n": "Bảo tàng Không gian",
+  "n": "Bảo tàng Vũ trụ",
   "zh": "香港太空館",
   "lat": 22.29417,
   "lon": 114.17187,
@@ -120,7 +121,7 @@
    "Saturday(Boxing Day)10 AM–9 PM",
    "Sunday10 AM–9 PM"
   ],
-  "short": "Bảo tàng Không gian",
+  "short": "Bảo tàng Vũ trụ",
   "price": [
    "Các phòng trưng bày: HK$10, ưu đãi HK$5, trẻ dưới 4 tuổi miễn phí.",
    "Space Theatre (mái vòm): HK$40 / HK$30, ưu đãi HK$20 / HK$15. Không nhận trẻ dưới 3 tuổi.",
@@ -181,7 +182,7 @@
   "lat": 22.29459,
   "lon": 114.17495,
   "city": "hk",
-  "note": "Trung tâm LEGO trong nhà: trò chơi, phim 4D, Miniland với Hồng Kông bằng LEGO. Ở K11 MUSEA trên bờ vịnh, tầng B1.",
+  "note": "Trung tâm LEGO trong nhà: trò chơi, phim 4D, Miniland với Hồng Kông làm bằng LEGO. Ở K11 MUSEA trên bờ vịnh, tầng B1.",
   "kind": "sight",
   "short": "LEGOLAND",
   "price": [
@@ -331,7 +332,7 @@
  },
  {
   "id": "starferry",
-  "n": "Phà Star Ferry: Tsim Sha Tsui → Central",
+  "n": "Phà Star Ferry: Central ↔ Tiêm Sa Chủy",
   "zh": "天星小輪",
   "lat": 22.29354,
   "lon": 114.16799,
@@ -404,7 +405,7 @@
   "lat": 22.2779,
   "lon": 114.1597,
   "city": "hk",
-  "note": "Tàu leo núi lên Đỉnh Thái Bình.",
+  "note": "Tàu leo núi lên đỉnh Peak.",
   "kind": "move",
   "short": "Peak Tram",
   "price": [
@@ -458,7 +459,7 @@
   "city": "hk",
   "note": "Đài quan sát trên mái Peak Tower — góc nhìn đẹp nhất của Hồng Kông.",
   "kind": "sight",
-  "short": "Đỉnh Thái Bình",
+  "short": "Đỉnh Peak",
   "price": "Sky Terrace 428 mua riêng: người lớn HK$80, trẻ em HK$50. Rẻ hơn khi mua combo với Peak Tram.",
   "tips": [
    "Sky Terrace mở cửa 08:30–22:00.",
@@ -891,8 +892,8 @@
   "id": "qiuguo",
   "n": "Khách sạn Qiuguo (Futian Bonded Area)",
   "zh": "秋果酒店(深圳福田口岸保税区店)",
-  "lat": 22.5135,
-  "lon": 114.0535,
+  "lat": 22.5163,
+  "lon": 114.0594,
   "city": "sz",
   "note": "30 tháng 12 – 2 tháng 1. Nhận phòng từ 14:00, trả phòng trước 14:00. Ga tàu điện Futian Bonded Area (福保) cách khoảng 600 m — là ga cuối tuyến 3: không cần đổi tuyến, 3 trạm đến COCO Park (Shopping Park) và 4 trạm đến ga Futian. Xung quanh chỉ có văn phòng và quán cay — nên đi ăn ở COCO Park. Cần xác nhận trước với khách sạn là họ nhận khách nước ngoài.",
   "kind": "hotel",
@@ -900,7 +901,6 @@
   "address": "桂花路17号, 福田保税区, 深圳",
   "rating": "4.1",
   "reviews": "27",
-  "gmaps": "https://www.google.com/maps/place/Qiuguo+Hotel/@22.5233509,114.038871,17z/data=!4m9!3m8!1s0x3403f150e9145f23:0x40152d56be282e6!5m2!4m1!1i2!8m2!3d22.5233509!4d114.038871!16s%2Fg%2F11j9cl93t1",
   "photos": [
    {
     "t": "img/qiuguo/0-t.jpg",
@@ -942,7 +942,7 @@
   "lat": 22.53639,
   "lon": 114.04887,
   "city": "sz",
-  "note": "Trung tâm thương mại lớn ở Phúc Điền, 3 trạm tàu điện (tuyến 3) hoặc 10 phút taxi từ khách sạn: sân chơi trẻ em ngoài trời, khu vui chơi trong nhà, hơn 20 nhà hàng.",
+  "note": "Trung tâm thương mại lớn ở Futian, 3 trạm tàu điện (tuyến 3) hoặc 10 phút taxi từ khách sạn: sân chơi trẻ em ngoài trời, khu vui chơi trong nhà, hơn 20 nhà hàng.",
   "kind": "sight",
   "short": "COCO Park",
   "tips": [
@@ -998,7 +998,7 @@
   "lat": 22.54637,
   "lon": 114.05452,
   "city": "sz",
-  "note": "Các tòa nhà chọc trời ở trung tâm Phúc Điền biến thành một màn hình lớn.",
+  "note": "Các tòa nhà chọc trời ở trung tâm Futian biến thành một màn hình lớn.",
   "kind": "sight",
   "short": "Show ánh sáng",
   "price": "Miễn phí.",
@@ -1396,7 +1396,7 @@
  },
  {
   "id": "happy",
-  "n": "Bảo An: Happy Harbour, Meland, Binhai Cultural Park",
+  "n": "Bao'an: Happy Harbour, Meland, Binhai Cultural Park",
   "zh": "欢乐港湾",
   "lat": 22.54473,
   "lon": 113.8845,
@@ -1445,7 +1445,7 @@
   "lat": 22.5776,
   "lon": 114.18257,
   "city": "sz",
-  "note": "Ở La Hồ, phía đông thành phố. Nếu muốn về với thiên nhiên.",
+  "note": "Ở Luohu, phía đông thành phố. Nếu muốn về với thiên nhiên.",
   "kind": "extra",
   "dur": "2–3 giờ",
   "kids": "Vườn bách thảo và hồ nước.",
@@ -1537,7 +1537,7 @@
   "lat": 22.54228,
   "lon": 114.04964,
   "city": "sz",
-  "note": "Ga ngầm ở trung tâm Phúc Điền, gần các tuyến tàu điện 2, 3 và 11. Không có cửa khẩu ở đây — chỉ kiểm tra an ninh.",
+  "note": "Ga ngầm ở trung tâm Futian, gần các tuyến tàu điện 2, 3 và 11. Không có cửa khẩu ở đây — chỉ kiểm tra an ninh.",
   "kind": "move",
   "dur": "30–40 phút kiểm tra an ninh",
   "kids": null,
@@ -1679,7 +1679,7 @@
  },
  {
   "id": "mcdt1",
-  "n": "McDonald's, sân bay T1, tầng lửng L8 (trước khu kiểm soát)",
+  "n": "McDonald's, sân bay T1 (xem vị trí trong ứng dụng HKG)",
   "lat": 22.31387,
   "lon": 113.92998,
   "c": "Đồ ăn nhanh, 24 giờ",
@@ -1690,7 +1690,7 @@
   "city": "hk",
   "address_fix": 1,
   "kind": "food",
-  "address": "Departures Hall, L8 mezzanine, Terminal 1, HKG",
+  "address": "Terminal 1, HKG",
   "website": "https://mcdonalds.com.hk",
   "phone": "+852 3996 8817",
   "rating": "3.7",
@@ -1704,7 +1704,6 @@
    "Saturday(Boxing Day)Open 24 hours Hours might differ",
    "SundayOpen 24 hours"
   ],
-  "gmaps": "https://www.google.com/maps/place/McDonald's+(Airport+Central+Concourse+Restricted+Area)/@22.3145926,113.9281951,17z/data=!3m1!5s0x3403e2dd109accbf:0xaf547f25288ab07!4m10!1m2!2m1!1sMcDonald's+Hong+Kong+International+Airport+Terminal+1+Departures!3m6!1s0x3403e37138533b93:0x85ea3a9fd222cec2!8m2!3d22.3145926!4d113.9327012!15sCkBNY0RvbmFsZCdzIEhvbmcgS29uZyBJbnRlcm5hdGlvbmFsIEFpcnBvcnQgVGVybWluYWwgMSBEZXBhcnR1cmVzIgOIAQFaQiJAbWNkb25hbGQncyBob25nIGtvbmcgaW50ZXJuYXRpb25hbCBhaXJwb3J0IHRlcm1pbmFsIDEgZGVwYXJ0dXJlc5IBFGZhc3RfZm9vZF9yZXN0YXVyYW50mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJwQ2FtRkhiM3BhVjA0eFZWaFNNVnBFV2pKWFYzUm1XakJvVGxGc1JSQULgAQD6AQQIABA4!16s%2Fg%2F11sv5k6gz5",
   "photos": [
    {
     "t": "img/mcdt1/0-t.jpg",
@@ -1727,7 +1726,7 @@
     "src": "Google Maps (ảnh của khách và chủ địa điểm)"
    }
   ],
-  "q": "McDonald's Hong Kong International Airport Terminal 1 Departures"
+  "q": "McDonald's Hong Kong International Airport Terminal 1"
  },
  {
   "id": "mcdtw",
@@ -3270,7 +3269,7 @@
   "lat": 22.2783,
   "lon": 114.18308,
   "c": "Món Thượng Hải: tiểu long bao, mì",
-  "k": "tiểu long bao, cơm chiên, mì không tiêu",
+  "k": "tiểu long bao, cơm chiên, mì không cay",
   "p": "HK$150–220",
   "h": "11:30–22:30",
   "b": "Hỏi tầng ở chỗ thang máy (6/F hoặc 16/F); rất đông khách",
@@ -3528,10 +3527,10 @@
   "k": "pizza, mì Ý",
   "p": "¥70–90",
   "h": "10:00–22:00",
-  "b": "Lựa chọn dễ đoán nhất cho bé vào tối giao thừa",
+  "b": "Lựa chọn chắc ăn nhất cho bé vào tối giao thừa",
   "city": "sz",
   "kind": "food",
-  "q": "Pizza Hut, OCT Harbour (1-й этаж, вход E)"
+  "q": "Pizza Hut, OCT Harbour (1st floor, entrance E)"
  },
  {
   "id": "mcdsea",
@@ -3545,6 +3544,6 @@
   "b": "Phương án dự phòng",
   "city": "sz",
   "kind": "food",
-  "q": "McDonald's, Sea World (зона C)"
+  "q": "McDonald's, Sea World (zone C)"
  }
 ]

@@ -2,6 +2,8 @@
 // UI strings. Trip data is translated in data/*.en.json and data/*.vi.json.
 window.I18N = {
  en: {
+  link_replace: 'This link replaces your own edits in this browser. Continue?',
+  china_note: 'In mainland China, Google Maps links need a VPN — use the Amap button or Copy 中文 for a taxi.',
   name: 'English',
   title: 'Hong Kong & Shenzhen over New Year — day-by-day plan',
   desc: 'A 10-day family route: Hong Kong 24–30 December and Shenzhen 30 December – 2 January. Map, daily plan, cafés with kid-friendly and European food, opening hours, prices and photos.',
@@ -13,12 +15,12 @@ window.I18N = {
   days_nav: 'Trip days',
   map_aria: 'Map of Hong Kong and Shenzhen with the route points',
   zfit: 'Show all points of the day',
-  cafe: 'Café', hotel: 'Hotel', extra: 'Spare',
+  cafe: 'Café', hotel: 'Hotel', extra: 'Backup',
   legend_note: 'Dashed line = order of places, not the road. Numbers = order of visits',
   transport_h: 'Crossing the border: train, car, ferry',
   todo_h: 'To buy and book', todo_sub: 'Ticks are saved in this browser.',
   apps_h: 'Maps, taxis, internet, money',
-  extra_h: 'Spare places', extra_sub: 'Places that did not make it into the plan. Turn on “Edit plan” to add any of them to a day.',
+  extra_h: 'Backup places', extra_sub: 'Places that did not make it into the plan. Turn on “Edit plan” to add any of them to a day.',
   foot1: 'Opening hours and prices were checked on 21.12.2026 in Google Maps and on official websites. Re-check in Google Maps or Dianping before you go. Photos are from Google Maps (visitors’ and owners’ pictures); the source is shown under each gallery. Map © OpenStreetMap contributors.',
   foot2: 'Emergency numbers: Hong Kong — 999; mainland China — 110 (police), 120 (ambulance), 119 (fire).',
   osm: 'OpenStreetMap contributors',
@@ -31,7 +33,7 @@ window.I18N = {
   route: 'Day route in Google Maps', done: 'Done', edit: 'Edit plan', add_place: '+ Place', add_note: '+ Note',
   eat: 'Where to eat nearby', rain: 'If it rains:',
   undo: 'Undo', new_note: 'New note', removed: 'Item removed', moved: 'Moved to ',
-  k_cafe: 'Café', k_extra: 'Spare', k_place: 'Place',
+  k_cafe: 'Café', k_extra: 'Backup', k_place: 'Place',
   add_to: 'Add to ', close: 'Close', search_ph: 'Search: museum, pizza, OCT…', search: 'Search for a place', added: 'Added: ',
   link_h: 'Link to the edited plan', link_p: 'Copy it and send it to the chat. The link opens this plan and saves it in the recipient’s browser.', link: 'Link',
   edited: 'The plan was changed in this browser.', share: 'Share the edited plan', reset: 'Restore the original plan',
@@ -45,6 +47,8 @@ window.I18N = {
   load_fail: 'Could not load the data: {e}. Reload the page.'
  },
  ru: {
+  link_replace: 'План из ссылки заменит ваши изменения в этом браузере. Продолжить?',
+  china_note: 'В материковом Китае ссылки Google Maps без VPN не откроются — используйте кнопку Amap или «Копировать 中文» для такси.',
   name: 'Русский',
   title: 'Гонконг и Шэньчжэнь на Новый год — план по дням',
   desc: 'Семейный маршрут на 10 дней: Гонконг 24–30 декабря и Шэньчжэнь 30 декабря – 2 января. Карта, план по дням, кафе с детской и европейской едой, часы работы, цены и фото мест.',
@@ -88,6 +92,8 @@ window.I18N = {
   load_fail: 'Не удалось загрузить данные: {e}. Обновите страницу.'
  },
  vi: {
+  link_replace: 'Liên kết này sẽ thay thế các thay đổi của bạn trong trình duyệt này. Tiếp tục?',
+  china_note: 'Ở Trung Quốc đại lục, link Google Maps cần VPN — hãy dùng nút Amap hoặc Sao chép 中文 để đưa tài xế taxi.',
   name: 'Tiếng Việt',
   title: 'Hồng Kông & Thâm Quyến dịp năm mới — lịch trình từng ngày',
   desc: 'Lịch trình gia đình 10 ngày: Hồng Kông 24–30/12 và Thâm Quyến 30/12 – 2/1. Bản đồ, kế hoạch từng ngày, quán ăn có món cho trẻ em và món Âu, giờ mở cửa, giá và ảnh.',
@@ -102,7 +108,7 @@ window.I18N = {
   cafe: 'Quán ăn', hotel: 'Khách sạn', extra: 'Dự phòng',
   legend_note: 'Nét đứt = thứ tự các điểm, không phải đường đi. Số = thứ tự tham quan',
   transport_h: 'Qua biên giới: tàu, ô tô, phà',
-  todo_h: 'Cần mua và đặt trước', todo_sub: 'Dấu tick được lưu trong trình duyệt này.',
+  todo_h: 'Cần mua và đặt trước', todo_sub: 'Dấu tích được lưu trong trình duyệt này.',
   apps_h: 'Bản đồ, taxi, internet, tiền',
   extra_h: 'Địa điểm dự phòng', extra_sub: 'Những nơi chưa có trong kế hoạch. Bật “Sửa kế hoạch” để thêm bất kỳ nơi nào vào một ngày.',
   foot1: 'Giờ mở cửa và giá được kiểm tra ngày 21.12.2026 trên Google Maps và trang chính thức. Nên kiểm tra lại trên Google Maps hoặc Dianping trước khi đi. Ảnh lấy từ Google Maps (ảnh của khách và chủ địa điểm), nguồn ghi dưới mỗi bộ ảnh. Bản đồ © cộng tác viên OpenStreetMap.',
@@ -133,10 +139,21 @@ window.I18N = {
 };
 // Pick the language before the first render: ?lang= > saved choice > browser languages > English.
 window.pickLang = function(){
-  const ok = l => l && window.I18N[l] ? l : null;
+  const ok = l => l && Object.hasOwn(window.I18N, l) ? l : null;
   let q = null; try { q = new URLSearchParams(location.search).get('lang'); } catch {}
   let s = null; try { s = localStorage.getItem('hk-lang'); } catch {}
   const nav = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en']).map(x => String(x).toLowerCase().split('-')[0]);
   return ok(q) || ok(s) || nav.map(ok).find(Boolean) || 'en';
 };
+window.HK_V = '2026-12-22b';
 document.documentElement.lang = window.pickLang();
+// Static page text; called right after the markup so other languages don't flash English.
+window.applyStatic = function(){
+  const L = window.pickLang(), T = window.I18N[L];
+  document.documentElement.lang = L;
+  document.title = T.title;
+  document.querySelector('meta[name=description]')?.setAttribute('content', T.desc);
+  document.querySelectorAll('[data-i18n]').forEach(el => { const v = T[el.dataset.i18n]; if (v != null) el.textContent = v; });
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => { const v = T[el.dataset.i18nAria]; if (v == null) return; el.setAttribute('aria-label', v); if (el.hasAttribute('title')) el.title = v; });
+  document.querySelectorAll('[data-lang]').forEach(b => { const n = window.I18N[b.dataset.lang].name; b.setAttribute('aria-pressed', b.dataset.lang === L); b.title = n; b.setAttribute('aria-label', n); });
+};
