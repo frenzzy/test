@@ -2,8 +2,8 @@
 --bg:light-dark(#ffffff,#0f1419);--ink:light-dark(#121a22,#e9eef2);--mute:light-dark(#56626e,#9eabb6);
 --line:light-dark(#e2e6ea,#27323c);--card:light-dark(#f4f6f8,#18212b);--card2:light-dark(#ffffff,#1d2733);
 --sea:light-dark(#a9d3ec,#16314a);--land:light-dark(#f4f1ea,#2c3640);--coast:light-dark(#86a6bb,#405a70);
---hk:#e0302a;--sz:#3d55d6;--food:light-dark(#b25d00,#ffb547);--warn:light-dark(#fff2d6,#2c2412);--ok:light-dark(#1f7a3a,#5fd38a);
---r:14px;--focus:#3d55d6}
+--hk:#b81e19;--sz:#3d55d6;--hk-ink:light-dark(#b81e19,#ff8079);--sz-ink:light-dark(#3d55d6,#9aa9ff);--food:light-dark(#b25d00,#ffb547);--warn:light-dark(#fff2d6,#2c2412);--ok:light-dark(#1f7a3a,#5fd38a);
+--r:14px;--focus:light-dark(#3d55d6,#9aa9ff)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Onest,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
@@ -54,10 +54,10 @@ h3{font-size:18px}
 .steps{list-style:none;margin:0;padding:0}
 .step{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line)}
 .step:first-child{border-top:0}
-.tm{font-weight:700;font-variant-numeric:tabular-nums;color:var(--c)}
+.tm{font-weight:700;font-variant-numeric:tabular-nums;color:var(--ci,var(--c))}
 .step .pl{display:flex;gap:10px;align-items:flex-start;background:none;border:0;padding:0;text-align:left;cursor:pointer;width:100%}
 .thumb{flex:none;width:72px;height:54px;border-radius:9px;object-fit:cover;background:var(--card)}
-.pl b{display:block;color:var(--c);line-height:1.25}
+.pl b{display:block;color:var(--ci,var(--c));line-height:1.25}
 .pl .hrs{display:block;font-size:13px;color:var(--mute)}
 .txt{margin-top:4px}
 .edit{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
@@ -82,7 +82,7 @@ h3{font-size:18px}
 .todo{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .todo label{display:grid;grid-template-columns:24px 6.5em minmax(0,1fr);gap:10px;align-items:start;background:var(--card);border-radius:12px;padding:11px 12px;cursor:pointer}
 .todo input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--hk)}
-.todo .when{font-weight:700;color:var(--hk)}
+.todo .when{font-weight:700;color:var(--hk-ink)}
 .todo label:has(input:checked) span{text-decoration:line-through;color:var(--mute)}
 @media(max-width:520px){.todo label{grid-template-columns:24px minmax(0,1fr)}.todo .when{grid-column:2}}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
@@ -138,7 +138,7 @@ button,input,select,textarea{color:inherit;font:inherit}
 .chip[aria-selected=true]:not([style]),.chip[aria-selected=true]:not([style]) small{color:var(--bg)}
 
 .pinwrap{background:none;border:0}
-.pin{display:grid;place-items:center;width:100%;height:100%;box-sizing:border-box;border-radius:50%;background:var(--c);color:#fff;font:700 13px/1 Onest,sans-serif;border:2px solid #fff;box-shadow:0 1px 4px rgb(0 0 0/.35);cursor:pointer;transition:transform .15s}
+.pin{min-width:24px;min-height:24px;display:grid;place-items:center;width:100%;height:100%;box-sizing:border-box;border-radius:50%;background:var(--c);color:#fff;font:700 13px/1 Onest,sans-serif;border:2px solid #fff;box-shadow:0 1px 4px rgb(0 0 0/.35);cursor:pointer;transition:transform .15s}
 .pin.hotel{background:#121a22}
 .pin.dot{border-width:2px}
 .pin.extra{background:#fff;border:3px solid var(--c)}
@@ -150,3 +150,17 @@ button,input,select,textarea{color:inherit;font:inherit}
 .leaflet-control-attribution{font-size:10px}
 @media(prefers-color-scheme:dark){.osm{filter:brightness(.8) saturate(.85)}}
 .tip.rain{background:color-mix(in srgb,var(--sz) 12%,var(--bg))}
+
+/* phones: compact hero so the day and map are on the first screen */
+@media(max-width:600px){
+ .hero{padding:16px 0 14px}
+ h1{font-size:26px}
+ .lead{display:none}
+ .facts{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;margin-top:10px;font-size:13px}
+ .facts div{flex-direction:column;gap:0}
+ .map{aspect-ratio:auto;height:46svh;min-height:300px}
+ .step{grid-template-columns:52px minmax(0,1fr)}
+}
+button,a,input,select,label,summary{touch-action:manipulation}
+.chips{scroll-padding-inline:16px}
+@media(prefers-color-scheme:dark){.leaflet-container .leaflet-control-attribution{background:rgb(15 20 25/.8);color:#c9d2da}.leaflet-control-attribution a{color:#9ac7ff}}

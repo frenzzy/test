@@ -44,6 +44,7 @@ function save(){
 
 // ---------- helpers ----------
 const col = c => c === 'sz' ? 'var(--sz)' : 'var(--hk)';
+const ink = c => c === 'sz' ? 'var(--sz-ink)' : 'var(--hk-ink)';
 const day = id => plan.days.find(d => d.id === id);
 const short = p => p.short || p.n;
 function photo(p, i = 0, big = false){ const ph = p.photos?.[i]; return ph ? (big ? ph.f : ph.t) : ''; }
@@ -85,7 +86,7 @@ function bounds(){
   const ll = ids.map(i => P[i]).filter(p => p && !p.off).map(p => [p.lat, p.lon]);
   return ll.length ? L.latLngBounds(ll) : L.latLngBounds([[22.2, 113.9], [22.6, 114.25]]);
 }
-function zoomTo(){ map.flyToBounds(bounds(), {padding: [36, 36], maxZoom: 15, animate: !reduce.matches, duration: 0.6}); }
+function zoomTo(){ fitNow(true); }
 const pin = (cls, txt, c, size) => L.divIcon({className: 'pinwrap', html: `<span class="pin ${cls}" style="--c:${c}">${txt}</span>`, iconSize: [size, size], iconAnchor: [size / 2, size / 2], tooltipAnchor: [size / 2, 0]});
 function addMark(p, icon, label, perm){
   const m = L.marker([p.lat, p.lon], {icon, keyboard: true, title: p.n, riseOnHover: true}).addTo(layer);
@@ -100,26 +101,29 @@ function draw(){
     Object.values(P).filter(p => !p.off && p.kind !== 'food').forEach(p => {
       const c = p.city === 'sz' ? 'var(--sz)' : 'var(--hk)';
       if (p.kind === 'hotel') addMark(p, pin('hotel', 'H', c, 26), short(p), true);
-      else addMark(p, pin(p.kind === 'extra' ? 'extra' : 'dot', '', c, p.kind === 'extra' ? 14 : 14), short(p), false);
+      else addMark(p, pin(p.kind === 'extra' ? 'extra' : 'dot', '', c, 20), short(p), false);
     });
   } else {
     const d = day(cur), ids = dayPts(d), c = d.city === 'sz' ? 'var(--sz)' : 'var(--hk)';
     const ll = ids.map(i => [P[i].lat, P[i].lon]);
     if (ll.length > 1) L.polyline(ll, {color: d.city === 'sz' ? '#3d55d6' : '#e0302a', weight: 3, opacity: .75, dashArray: '6 7', interactive: false}).addTo(layer);
-    d.food.forEach(id => { const p = P[id]; if (p) addMark(p, pin('food', FORK, c, 22), short(p), false); });
+    d.food.forEach(id => { const p = P[id]; if (p) addMark(p, pin('food', FORK, c, 26), short(p), false); });
     const seen = new Set(); let n = 0;
     ids.forEach(id => { if (seen.has(id)) return; seen.add(id); const p = P[id], hotel = p.kind === 'hotel'; addMark(p, pin(hotel ? 'hotel' : 'num', hotel ? 'H' : ++n, c, 28), short(p), true); });
   }
   if (hl && markers[hl]) { markers[hl].setZIndexOffset(1000); markers[hl].getElement()?.classList.add('hl'); markers[hl].openTooltip(); }
 }
 $('#zfit').onclick = () => zoomTo();
-new ResizeObserver(() => map.invalidateSize()).observe($('#map'));
+let userMoved = false, rt;
+map.on('dragstart zoomstart', e => { if (!map._fitting) userMoved = true; });
+function fitNow(anim){ map._fitting = true; const o = {padding: [36, 36], maxZoom: 15}; anim ? map.flyToBounds(bounds(), {...o, animate: !reduce.matches, duration: 0.6}) : map.fitBounds(bounds(), o); setTimeout(() => { map._fitting = false; }, 800); userMoved = false; }
+new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => { map.invalidateSize(); if (!userMoved) fitNow(false); }, 120); }).observe($('#map'));
 
 // ---------- day list ----------
 function chips(){
   $('#chips').innerHTML = `<button class="chip" role="tab" data-day="all" aria-selected="${cur === 'all'}">Обзор<small>все дни</small></button>` +
     plan.days.map(d => `<button class="chip" role="tab" data-day="${d.id}" aria-selected="${cur === d.id}" style="--c:${col(d.city)}">${esc(d.d)}<small>${esc(d.w)}, ${d.city === 'sz' ? 'Шэньчжэнь' : 'Гонконг'}</small></button>`).join('');
-  $(`.chip[aria-selected=true]`)?.scrollIntoView({block: 'nearest', inline: 'nearest'});
+  requestAnimationFrame(() => { const a = $('.chip[aria-selected=true]'), box = $('#chips'); if (a && box) box.scrollTo({left: a.offsetLeft - (box.clientWidth - a.offsetWidth) / 2, behavior: 'auto'}); });
 }
 function stepHtml(it, idx, d){
   const p = P[it.pid];
@@ -136,7 +140,7 @@ function stepHtml(it, idx, d){
       <button class="btn sm" type="button" data-act="del">Удалить</button>
       <textarea data-f="txt" aria-label="Описание">${esc(it.txt)}</textarea></div>`;
   }
-  return `<li class="step" style="--c:${col(d.city)}"><div class="tm">${esc(it.t)}</div><div>${place}${it.txt ? `<div class="txt">${esc(it.txt)}</div>` : ''}${edit}</div></li>`;
+  return `<li class="step" style="--c:${col(d.city)};--ci:${ink(d.city)}"><div class="tm">${esc(it.t)}</div><div>${place}${it.txt ? `<div class="txt">${esc(it.txt)}</div>` : ''}${edit}</div></li>`;
 }
 function foodHtml(id){
   const f = P[id]; if (!f) return '';
@@ -147,11 +151,11 @@ function render(){
   const el = $('#plan');
   if (cur === 'all') {
     el.innerHTML = `<div class="dayhead"><h2>Весь маршрут</h2><p class="sum">Гонконг 24–30 декабря, Шэньчжэнь 30 декабря – 2 января. Нажмите на день, чтобы увидеть план, кафе и точки на карте.</p></div>
-    <ol class="steps">${plan.days.map(d => `<li class="step" style="--c:${col(d.city)}"><div class="tm">${esc(d.d)}<br><small>${esc(d.w)}</small></div><div><button class="pl" type="button" data-day="${d.id}">${photo(P[d.cover] || {}) ? `<img class="thumb" src="${esc(photo(P[d.cover]))}" alt="" width="72" height="54" loading="lazy">` : ''}<span><b>${esc(d.t)}</b><span class="hrs">${esc(d.sum)}</span></span></button></div></li>`).join('')}</ol>`;
+    <ol class="steps">${plan.days.map(d => `<li class="step" style="--c:${col(d.city)};--ci:${ink(d.city)}"><div class="tm">${esc(d.d)}<br><small>${esc(d.w)}</small></div><div><button class="pl" type="button" data-day="${d.id}">${photo(P[d.cover] || {}) ? `<img class="thumb" src="${esc(photo(P[d.cover]))}" alt="" width="72" height="54" loading="lazy">` : ''}<span><b>${esc(d.t)}</b><span class="hrs">${esc(d.sum)}</span></span></button></div></li>`).join('')}</ol>`;
   } else {
     const d = day(cur), ids = dayPts(d);
     const route = ids.length > 1 ? `https://www.google.com/maps/dir/?api=1&origin=${P[ids[0]].lat},${P[ids[0]].lon}&destination=${P[ids.at(-1)].lat},${P[ids.at(-1)].lon}${ids.length > 2 ? '&waypoints=' + ids.slice(1, -1).map(i => P[i].lat + ',' + P[i].lon).join('|') : ''}` : '';
-    el.innerHTML = `<div class="dayhead"><h2 style="color:${col(d.city)}">${esc(d.d)}, ${esc(d.w)} — ${esc(d.t)}</h2><p class="sum">${esc(d.sum)}</p></div>
+    el.innerHTML = `<div class="dayhead"><h2 style="color:${ink(d.city)}">${esc(d.d)}, ${esc(d.w)} — ${esc(d.t)}</h2><p class="sum">${esc(d.sum)}</p></div>
     <div class="toolbar">${route ? `<a class="btn" href="${esc(route)}" target="_blank" rel="noopener">Маршрут дня в Google Maps</a>` : ''}<button class="btn ${editing ? 'primary' : ''}" type="button" data-act="edit" aria-pressed="${editing}">${editing ? 'Готово' : 'Изменить план'}</button>${editing ? `<button class="btn" type="button" data-act="add">+ Место</button><button class="btn" type="button" data-act="note">+ Заметка</button>` : ''}</div>
     <ol class="steps">${d.items.map((it, i) => stepHtml(it, i, d)).join('')}</ol>
     ${d.food.length ? `<h3 style="margin-top:20px">Где поесть рядом</h3><div class="food">${d.food.map(foodHtml).join('')}</div>` : ''}
@@ -295,7 +299,7 @@ async function boot(){
     if (s?.days) plan = unslim(s.days);
     if (plan.days.some(d => d.id === h)) cur = h;
   }
-  banner(); statics(); render(); map.fitBounds(bounds(), {padding: [36, 36], maxZoom: 15});
+  banner(); statics(); render(); fitNow(false);
   addEventListener('hashchange', () => { const id = location.hash.slice(1); if (plan.days.some(d => d.id === id) && id !== cur) setDay(id); });
 }
 boot().catch(err => { $('#plan').innerHTML = `<p>Не удалось загрузить данные: ${esc(err.message)}. Обновите страницу.</p>`; });
