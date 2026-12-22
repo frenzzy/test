@@ -185,3 +185,11 @@ button,a,input,select,label,summary{touch-action:manipulation}
 @media (prefers-color-scheme: dark){
  .leaflet-bar a,.leaflet-bar a:hover{background:#1d2733;color:#e9eef2;border-bottom-color:#27323c}
 }
+
+/* geolocation */
+.locbar{margin:8px 0 0;display:flex;gap:8px;flex-wrap:wrap}
+.locbar .btn[aria-pressed="true"]{background:#1a73e8;border-color:#1a73e8;color:#fff}
+.me{width:18px;height:18px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.25),0 1px 4px rgba(0,0,0,.4);box-sizing:border-box}
+@media (prefers-reduced-motion:no-preference){.me{animation:mepulse 2s ease-out infinite}}
+@keyframes mepulse{0%{box-shadow:0 0 0 1px rgba(0,0,0,.25),0 0 0 0 rgba(26,115,232,.5)}100%{box-shadow:0 0 0 1px rgba(0,0,0,.25),0 0 0 14px rgba(26,115,232,0)}}
+.btn[hidden]{display:none}

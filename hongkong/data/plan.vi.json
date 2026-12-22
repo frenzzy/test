@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22c",
+ "version": "2026-12-22e",
  "days": [
   {
    "id": "d24",
@@ -498,7 +498,7 @@
    "city": "sz",
    "cover": "qiuguo",
    "t": "Ra sân bay và bay về nhà",
-   "sum": "Nhiều khả năng đi xe từ khách sạn lúc 9:00 thẳng ra sân bay. Phương án dự phòng: phà từ Shekou hoặc tàu cao tốc. Bay lúc 14:55.",
+   "sum": "Tàu cao tốc T5773 lúc 09:43 từ Futian đến West Kowloon — gia đình mình đã có vé. Sau đó đi Airport Express ra sân bay. Bay lúc 14:55.",
    "items": [
     {
      "t": "7:30",
@@ -506,24 +506,34 @@
      "txt": "Ăn sáng, thu dọn đồ. Mang theo đồ ăn nhẹ cho đường đi"
     },
     {
+     "t": "8:30",
+     "pid": "qiuguo",
+     "txt": "Trả phòng. Taxi hoặc DiDi đến ga Futian — 10–15 phút, ¥15–25"
+    },
+    {
      "t": "8:45",
-     "pid": "qiuguo",
-     "txt": "Trả phòng, mang hành lý xuống sảnh"
+     "pid": "futianst",
+     "txt": "Ga Futian: soi chiếu an ninh và qua cổng vé bằng hộ chiếu. Trip.com khuyên có mặt trước 60 phút, ngày lễ thì sớm hơn. Cổng lên tàu đóng trước giờ chạy 5 phút. Cả hai cửa khẩu đều ở Hồng Kông, tại West Kowloon"
     },
     {
-     "t": "9:00",
-     "pid": "qiuguo",
-     "txt": "Dự kiến (chưa đặt): xe từ khách sạn đến sân bay Hồng Kông qua Trip.com, minivan 6 chỗ cho gia đình mình, khoảng 2,47 triệu ₫ một xe, hủy miễn phí đến 05:00 ngày 02.01. Các bạn đặt xe riêng nếu chuyến bay vào khoảng cùng giờ. Tài xế chờ miễn phí 30 phút. Yêu cầu nhà xe ghế trẻ em. Nếu dự đoán Shenzhen Bay kẹt xe thì đặt giờ đón 8:30"
-    },
-    {
-     "t": "10:00",
+     "t": "9:43",
      "pid": "",
-     "txt": "Cửa khẩu (thường là Shenzhen Bay): bên phía Trung Quốc hành khách đi bộ qua kiểm soát hộ chiếu, xe chờ sau trạm. Ngày lễ có thể thêm 30–60 phút"
+     "txt": "Tàu T5773 đến Hong Kong West Kowloon, 15 phút. Gia đình mình ở toa 11. Xem cổng lên tàu trên bảng điện tử"
     },
     {
-     "t": "11:00",
+     "t": "9:58",
+     "pid": "wk",
+     "txt": "West Kowloon: xuất cảnh Trung Quốc và nhập cảnh Hồng Kông trong cùng một tòa nhà, ngày lễ mất 20–40 phút. Sau đó theo biển Airport Express / Kowloon Station — đi bộ 10–15 phút"
+    },
+    {
+     "t": "10:40",
+     "pid": "kowloonst",
+     "txt": "Ga Kowloon: theo MTR, ở đây có quầy làm thủ tục và gửi hành lý của Hong Kong Airlines (6:00–15:00, trước giờ bay ít nhất 2 tiếng) — kiểm tra tại chỗ. Airport Express ra sân bay — 22 phút, 10 phút một chuyến, trả bằng Octopus hoặc thẻ"
+    },
+    {
+     "t": "11:15",
      "pid": "hkg",
-     "txt": "Đến sân bay khoảng 11:00–11:30. Làm thủ tục Hong Kong Airlines — Nhà ga 2, dãy Q (quầy thường mở trước khoảng 3 giờ và đóng trước 60 phút); cổng lên máy bay đi qua T1. Ăn trưa ở sân bay hoặc phòng chờ, khu vui chơi gần các cổng"
+     "txt": "Sân bay. Nếu chưa gửi hành lý trong thành phố — làm thủ tục Hong Kong Airlines ở Nhà ga 2, dãy Q; cổng lên máy bay đi qua T1. Ăn trưa ở sân bay hoặc phòng chờ, khu vui chơi gần các cổng"
     },
     {
      "t": "14:55",
@@ -532,7 +542,7 @@
     }
    ],
    "food": [],
-   "tip": "Phương án dự phòng. Phà: taxi đến cảng Shekou 25–35 phút, phà 11:00 (có mặt ở cảng lúc 9:30), gửi hành lý ngay tại cảng, không qua cửa khẩu Hồng Kông, khoảng 1 triệu ₫ mỗi người (bé 6 tuổi tính như người lớn). Tàu cao tốc: từ Futian lúc 10:53 (còn chỗ), đến sân bay qua West Kowloon và Airport Express, làm thủ tục trong thành phố ở ga Kowloon. Ở sân bay gần cổng T1 có khu vui chơi Buzz Zones (cổng 31, 41, 62).",
+   "tip": "Nếu tàu trễ hoặc cửa khẩu đông, taxi từ West Kowloon ra sân bay mất 30–40 phút, khoảng HK$250–300. Ở sân bay gần cổng T1 có khu vui chơi Buzz Zones (cổng 31, 41, 62).",
    "rain": ""
   }
  ]

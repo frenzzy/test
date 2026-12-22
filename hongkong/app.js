@@ -83,7 +83,7 @@ function mapLinks(p){
   if (p.zh) h += `<button class="btn sm" type="button" data-copy="${esc(p.zh)}">${T.copy_zh}</button>`;
   return h;
 }
-let tt; function toast(m){ const t = $('#toast'); t.style.pointerEvents = 'none'; t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2200); }
+let tt; function toast(m, ms = 2200){ const t = $('#toast'); t.style.pointerEvents = 'none'; t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), ms); }
 
 // ---------- map (Leaflet + OpenStreetMap) ----------
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
@@ -129,6 +129,40 @@ function draw(){
   if (hl && markers[hl]) { markers[hl].setZIndexOffset(1000); markers[hl].getElement()?.classList.add('hl'); markers[hl].openTooltip(); }
 }
 $('#zfit').onclick = () => zoomTo();
+// ---------- my location ----------
+let watchId = null, meDot = null, meAcc = null, meFirst = true;
+const locBtn = $('#locme');
+function locStop(){
+  if (watchId !== null) navigator.geolocation.clearWatch(watchId);
+  watchId = null; meDot?.remove(); meAcc?.remove(); meDot = meAcc = null;
+  locBtn.setAttribute('aria-pressed', 'false'); locBtn.querySelector('span').textContent = T.loc_show; centerBtn.hidden = true;
+}
+function locFix(pos){
+  const ll = [pos.coords.latitude, pos.coords.longitude], acc = Math.min(pos.coords.accuracy || 0, 2000);
+  if (!meDot) {
+    meAcc = L.circle(ll, {radius: acc, color: '#1a73e8', weight: 1, opacity: .5, fillColor: '#1a73e8', fillOpacity: .12, interactive: false}).addTo(map);
+    meDot = L.marker(ll, {icon: L.divIcon({className: 'pinwrap', html: '<span class="me"></span>', iconSize: [18, 18], iconAnchor: [9, 9]}), zIndexOffset: 2000, keyboard: false, interactive: false}).addTo(map);
+  } else { meDot.setLatLng(ll); meAcc.setLatLng(ll).setRadius(acc); }
+  if (meFirst) {
+    meFirst = false; userMoved = true; map._fitting = true;
+    map.flyTo(ll, Math.max(map.getZoom(), 16), {animate: !reduce.matches, duration: 0.6});
+    setTimeout(() => { map._fitting = false; }, 800);
+  }
+}
+function locErr(e){
+  if (meDot && e && e.code !== 1) return; // keep the last fix on a brief GPS timeout
+  locStop();
+  toast(e && e.code === 1 ? T.loc_denied : T.loc_err, 6000);
+}
+const centerBtn = $('#loccenter');
+centerBtn.onclick = () => { if (meDot) { userMoved = true; map.flyTo(meDot.getLatLng(), Math.max(map.getZoom(), 16), {animate: !reduce.matches, duration: 0.6}); } };
+locBtn.onclick = () => {
+  if (watchId !== null) { locStop(); return; }
+  if (!('geolocation' in navigator)) { toast(T.loc_err, 6000); return; }
+  meFirst = true;
+  locBtn.setAttribute('aria-pressed', 'true'); locBtn.querySelector('span').textContent = T.loc_hide; centerBtn.hidden = false;
+  watchId = navigator.geolocation.watchPosition(locFix, locErr, {enableHighAccuracy: true, maximumAge: 10000, timeout: 20000});
+};
 let userMoved = false, rt;
 map.on('dragstart zoomstart', e => { if (!map._fitting) userMoved = true; });
 function fitNow(anim){ map._fitting = true; const o = {paddingTopLeft: [36, 60], paddingBottomRight: [100, 36], maxZoom: 15}; anim ? map.flyToBounds(bounds(), {...o, animate: !reduce.matches, duration: 0.6}) : map.fitBounds(bounds(), o); setTimeout(() => { map._fitting = false; }, 800); userMoved = false; }

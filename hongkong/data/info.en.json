@@ -1,7 +1,7 @@
 {
  "train": [
   {
-   "h": "Why the train on 30.12",
+   "h": "Why the train",
    "li": [
     "1–3 January are days off in China: queues at the Lo Wu, Lok Ma Chau and Shenzhen Bay foot crossings can last several hours.",
     "Only people with bought tickets are let onto the train, so it is less crowded. Both borders are cleared at West Kowloon station.",
@@ -18,14 +18,6 @@
    ]
   },
   {
-   "h": "If we take the train on 02.01",
-   "ol": [
-    "Tickets on Trip.com (as for 30.12) or 12306; sales open 15 days ahead.",
-    "Morning trains 8:30–10:20 are almost sold out — buy as soon as we decide.",
-    "The station has ticket counters and machines, but tickets may run out over the holidays."
-   ]
-  },
-  {
    "h": "30.12: Hong Kong → Shenzhen",
    "ol": [
     "10:30 taxi from the hotel to West Kowloon, about 25 minutes; at the station about 11:00.",
@@ -35,11 +27,12 @@
    ]
   },
   {
-   "h": "02.01: Shenzhen → airport (3 options)",
+   "h": "02.01: Shenzhen → airport",
    "ol": [
-    "Plan: a car at 9:00 from the hotel straight to the airport (Trip.com, a 6-seat minivan for our family, about ₫2.47M, free cancellation until 05:00 on 02.01; not booked yet). The drive is about 1.5–2 h, plus the border. At the airport around 11:00–12:00.",
-    "Ferry: taxi to Shekou port 25–35 minutes; ferry at 11:00, be at the port 90 minutes before. Hong Kong Airlines takes part, so luggage is checked in at the port and there is no Hong Kong border. About ₫1M per person.",
-    "Train: Futian → West Kowloon (the morning 8:30–10:20 trains are almost sold out; seats were available at 8:05, 8:15 and 10:53). Both borders at West Kowloon, walk to Kowloon station, check-in in town, Airport Express 22 minutes.",
+    "8:30 taxi or DiDi from the hotel to Futian station, 10–15 minutes; at the station about 8:45.",
+    "Train T5773 at 09:43 to West Kowloon, 15 minutes — our family has tickets (car 11).",
+    "Both borders at West Kowloon, then 10–15 minutes on foot to Kowloon station (Airport Express).",
+    "Kowloon station: Hong Kong Airlines in-town check-in (according to MTR, 6:00–15:00) — check on the spot. Airport Express — 22 minutes.",
     "Flight HX548 at 14:55: check-in at Terminal 2 (aisle Q), boarding from T1 gates."
    ]
   },
@@ -125,11 +118,6 @@
  ],
  "todo": [
   {
-   "id": "car02",
-   "when": "now",
-   "txt": "02.01 to the airport: book a car for 9:00 from the Qiuguo hotel (Trip.com, Airport drop-off, 6-seat minivan, free cancellation until 05:00 on 02.01) and ask for a child seat. The 30.12 train is already bought"
-  },
-  {
    "id": "arrival",
    "when": "by 30.12",
    "txt": "Online China arrival card for each person (available online since 20.11.2025, saves time at the border) — the National Immigration Administration app or website. Fill it in on 28.12 (a quiet day)"
@@ -197,7 +185,7 @@
   {
    "id": "hxtown",
    "when": "01.01",
-   "txt": "If we take the train on 02.01, check Hong Kong Airlines check-in at Kowloon station (in-town check-in)"
+   "txt": "02.01: at Kowloon station, check Hong Kong Airlines in-town check-in — if it works, drop the bags there and ride to the airport light"
   },
   {
    "id": "ink",

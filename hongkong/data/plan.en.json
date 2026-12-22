@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22c",
+ "version": "2026-12-22e",
  "days": [
   {
    "id": "d24",
@@ -498,7 +498,7 @@
    "city": "sz",
    "cover": "qiuguo",
    "t": "Trip to the airport and flight home",
-   "sum": "Most likely a car from the hotel at 9:00 straight to the airport. Backups: the ferry from Shekou or the train. Flight at 14:55.",
+   "sum": "Train T5773 at 09:43 from Futian to West Kowloon — our family has tickets. Then the Airport Express to the airport. Flight at 14:55.",
    "items": [
     {
      "t": "7:30",
@@ -506,24 +506,34 @@
      "txt": "Breakfast, pack. Take a snack for the road"
     },
     {
+     "t": "8:30",
+     "pid": "qiuguo",
+     "txt": "Check out. Taxi or DiDi to Futian station — 10–15 minutes, ¥15–25"
+    },
+    {
      "t": "8:45",
-     "pid": "qiuguo",
-     "txt": "Check out, bags in the lobby"
+     "pid": "futianst",
+     "txt": "Futian station: security and ticket gates with your passport. Trip.com advises arriving 60 minutes ahead, earlier on holidays. Boarding closes 5 minutes before departure. Both borders are in Hong Kong, at West Kowloon"
     },
     {
-     "t": "9:00",
-     "pid": "qiuguo",
-     "txt": "Plan (not booked yet): car from the hotel to Hong Kong airport via Trip.com, a 6-seat minivan for our family, about ₫2.47M per car, free cancellation until 05:00 on 02.01. Friends: book your own car if your flight is around the same time. The driver waits 30 minutes for free. Ask the operator for a child seat. If traffic at Shenzhen Bay is expected, book the pickup for 8:30"
-    },
-    {
-     "t": "10:00",
+     "t": "9:43",
      "pid": "",
-     "txt": "Border (usually Shenzhen Bay): on the Chinese side passengers walk through passport control while the car waits beyond the checkpoint. On a holiday it can add 30–60 minutes"
+     "txt": "Train T5773 to Hong Kong West Kowloon, 15 minutes. Our family is in car 11. Check the boarding gate on the screens"
     },
     {
-     "t": "11:00",
+     "t": "9:58",
+     "pid": "wk",
+     "txt": "West Kowloon: Chinese exit and Hong Kong entry in the same building, 20–40 minutes on a holiday. Then follow the Airport Express / Kowloon Station signs — 10–15 minutes on foot"
+    },
+    {
+     "t": "10:40",
+     "pid": "kowloonst",
+     "txt": "Kowloon station: according to MTR, Hong Kong Airlines in-town check-in and bag drop is available here (6:00–15:00, at least 2 hours before the flight) — check on the spot. Airport Express to the airport — 22 minutes, every 10 minutes, pay with Octopus or a card"
+    },
+    {
+     "t": "11:15",
      "pid": "hkg",
-     "txt": "Airport about 11:00–11:30. Hong Kong Airlines check-in — Terminal 2, aisle Q (counters usually open about 3 hours before and close 60 minutes before); gates are reached via T1. Lunch at the airport or in a lounge, play areas near the gates"
+     "txt": "Airport. If bags were not checked in town — Hong Kong Airlines check-in at Terminal 2, aisle Q; gates are reached via T1. Lunch at the airport or in a lounge, play areas near the gates"
     },
     {
      "t": "14:55",
@@ -532,7 +542,7 @@
     }
    ],
    "food": [],
-   "tip": "Backups. Ferry: taxi to Shekou port 25–35 minutes, ferry at 11:00 (be at the port by 9:30), luggage is checked in right at the port, no Hong Kong border, about ₫1M per person (a 6-year-old pays the adult fare). Train: from Futian at 10:53 (seats were available), to the airport via West Kowloon and the Airport Express, check-in in town at Kowloon station. At the T1 gates there are Buzz Zones play areas (gates 31, 41, 62).",
+   "tip": "If the train is late or the border queue is long, a taxi from West Kowloon to the airport takes 30–40 minutes, about HK$250–300. At the T1 gates there are Buzz Zones play areas (gates 31, 41, 62).",
    "rain": ""
   }
  ]

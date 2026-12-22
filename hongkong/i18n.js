@@ -16,6 +16,7 @@ window.I18N = {
   map_aria: 'Map of Hong Kong and Shenzhen with the route points',
   zfit: 'Show all points of the day',
   cafe: 'Café', hotel: 'Hotel', extra: 'Backup',
+  loc_show: 'Show me on the map', loc_hide: 'Hide my location', loc_center: 'Center on me', loc_denied: 'Location access is off. Allow it for this site in the browser settings (iPhone: Settings → Privacy → Location Services → Safari).', loc_err: 'Could not get your location. Try again outdoors or check that location is on.',
   legend_note: 'Dashed line = order of places, not the road. Numbers = order of visits',
   transport_h: 'Crossing the border: train, car, ferry',
   todo_h: 'To buy and book', todo_sub: 'Ticks are saved in this browser.',
@@ -61,6 +62,7 @@ window.I18N = {
   map_aria: 'Карта Гонконга и Шэньчжэня с точками маршрута',
   zfit: 'Показать все точки дня',
   cafe: 'Кафе', hotel: 'Отель', extra: 'В запасе',
+  loc_show: 'Показать меня на карте', loc_hide: 'Скрыть меня', loc_center: 'Ко мне', loc_denied: 'Доступ к геопозиции выключен. Разрешите его для этого сайта в настройках браузера (iPhone: Настройки → Конфиденциальность → Службы геолокации → Safari).', loc_err: 'Не удалось определить местоположение. Попробуйте ещё раз на улице или проверьте, что геолокация включена.',
   legend_note: 'Пунктир — порядок мест, не дорога. Цифры — порядок посещения',
   transport_h: 'Граница: поезд, машина, паром',
   todo_h: 'Что купить и забронировать', todo_sub: 'Галочки сохраняются в этом браузере.',
@@ -106,6 +108,7 @@ window.I18N = {
   map_aria: 'Bản đồ Hồng Kông và Thâm Quyến với các điểm trong lịch trình',
   zfit: 'Hiện tất cả điểm trong ngày',
   cafe: 'Quán ăn', hotel: 'Khách sạn', extra: 'Dự phòng',
+  loc_show: 'Hiện vị trí của tôi', loc_hide: 'Ẩn vị trí của tôi', loc_center: 'Về vị trí của tôi', loc_denied: 'Quyền truy cập vị trí đang tắt. Hãy cho phép trang này trong cài đặt trình duyệt (iPhone: Cài đặt → Quyền riêng tư → Dịch vụ định vị → Safari).', loc_err: 'Không xác định được vị trí. Hãy thử lại ở ngoài trời hoặc kiểm tra định vị đã bật chưa.',
   legend_note: 'Nét đứt = thứ tự các điểm, không phải đường đi. Số = thứ tự tham quan',
   transport_h: 'Qua biên giới: tàu, ô tô, phà',
   todo_h: 'Cần mua và đặt trước', todo_sub: 'Dấu tích được lưu trong trình duyệt này.',
@@ -145,7 +148,7 @@ window.pickLang = function(){
   const nav = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en']).map(x => String(x).toLowerCase().split('-')[0]);
   return ok(q) || ok(s) || nav.map(ok).find(Boolean) || 'en';
 };
-window.HK_V = '2026-12-22d';
+window.HK_V = '2026-12-22e';
 document.documentElement.lang = window.pickLang();
 // Static page text; called right after the markup so other languages don't flash English.
 window.applyStatic = function(){

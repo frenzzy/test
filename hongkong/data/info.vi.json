@@ -1,7 +1,7 @@
 {
  "train": [
   {
-   "h": "Vì sao đi tàu ngày 30.12",
+   "h": "Vì sao đi tàu cao tốc",
    "li": [
     "Ngày 1–3 tháng 1 là ngày nghỉ ở Trung Quốc: ở các cửa khẩu đi bộ Lo Wu, Lok Ma Chau và Shenzhen Bay có thể xếp hàng hàng giờ.",
     "Tàu chỉ cho lên khi có vé đã mua, nên đỡ đông hơn. Cả hai cửa khẩu đều làm thủ tục ở ga West Kowloon.",
@@ -18,14 +18,6 @@
    ]
   },
   {
-   "h": "Nếu ngày 02.01 đi tàu cao tốc",
-   "ol": [
-    "Mua vé trên Trip.com (như vé ngày 30.12) hoặc 12306; mở bán trước 15 ngày.",
-    "Các chuyến sáng 8:30–10:20 gần hết vé — quyết là mua ngay.",
-    "Ở ga có quầy vé và máy bán vé, nhưng dịp lễ có thể hết vé."
-   ]
-  },
-  {
    "h": "30.12: Hồng Kông → Thâm Quyến",
    "ol": [
     "10:30 đi taxi từ khách sạn đến West Kowloon, khoảng 25 phút; đến ga khoảng 11:00.",
@@ -35,11 +27,12 @@
    ]
   },
   {
-   "h": "02.01: Thâm Quyến → sân bay (3 phương án)",
+   "h": "02.01: Thâm Quyến → sân bay",
    "ol": [
-    "Dự kiến: xe lúc 9:00 từ khách sạn thẳng ra sân bay (Trip.com, minivan 6 chỗ cho gia đình mình, khoảng 2,47 triệu ₫, hủy miễn phí đến 05:00 ngày 02.01; chưa đặt). Đi mất khoảng 1,5–2 giờ, cộng thêm cửa khẩu. Đến sân bay khoảng 11:00–12:00.",
-    "Phà: taxi đến cảng Shekou 25–35 phút; phà 11:00, có mặt ở cảng trước 90 phút. Có Hong Kong Airlines tham gia — gửi hành lý ngay tại cảng, không qua cửa khẩu Hồng Kông. Khoảng 1 triệu ₫ mỗi người.",
-    "Tàu cao tốc: Futian → West Kowloon (các chuyến sáng 8:30–10:20 gần hết vé, còn chỗ chuyến 8:05, 8:15, 10:53). Cả hai cửa khẩu làm ở West Kowloon, đi bộ đến ga Kowloon, làm thủ tục trong thành phố, Airport Express 22 phút.",
+    "8:30 taxi hoặc DiDi từ khách sạn đến ga Futian, 10–15 phút; đến ga khoảng 8:45.",
+    "Tàu T5773 lúc 09:43 đến West Kowloon, 15 phút — gia đình mình đã có vé (toa 11).",
+    "Cả hai cửa khẩu ở West Kowloon, sau đó đi bộ 10–15 phút đến ga Kowloon (Airport Express).",
+    "Ga Kowloon: làm thủ tục Hong Kong Airlines trong thành phố (theo MTR, 6:00–15:00) — kiểm tra tại chỗ. Airport Express — 22 phút.",
     "Chuyến HX548 lúc 14:55: làm thủ tục ở Nhà ga 2 (dãy Q), lên máy bay ở các cổng của T1."
    ]
   },
@@ -125,11 +118,6 @@
  ],
  "todo": [
   {
-   "id": "car02",
-   "when": "ngay bây giờ",
-   "txt": "02.01 ra sân bay: đặt xe lúc 9:00 từ khách sạn Qiuguo (Trip.com, Airport drop-off, minivan 6 chỗ, hủy miễn phí đến 05:00 ngày 02.01) và xin ghế trẻ em. Vé tàu ngày 30.12 đã mua"
-  },
-  {
    "id": "arrival",
    "when": "trước 30.12",
    "txt": "Thẻ nhập cảnh Trung Quốc trực tuyến cho từng người (điền online được từ 20.11.2025, đỡ mất thời gian ở cửa khẩu) — ứng dụng hoặc trang web của National Immigration Administration. Điền vào ngày 28.12 (ngày nhẹ nhàng)"
@@ -197,7 +185,7 @@
   {
    "id": "hxtown",
    "when": "01.01",
-   "txt": "Nếu 02.01 đi tàu — kiểm tra việc làm thủ tục Hong Kong Airlines ở ga Kowloon (in-town check-in)"
+   "txt": "02.01: ở ga Kowloon kiểm tra quầy làm thủ tục Hong Kong Airlines trong thành phố — nếu có thì gửi hành lý ở đó và ra sân bay nhẹ nhàng"
   },
   {
    "id": "ink",
