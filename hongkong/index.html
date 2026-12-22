@@ -10,11 +10,10 @@
 <meta property="og:title" content="Hong Kong &amp; Shenzhen — day-by-day plan">
 <meta property="og:description" content="Map, daily plan, cafés, opening hours and prices. English · Русский · Tiếng Việt">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="fonts/fonts.css?v=20261222e">
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="preconnect" href="https://tile.openstreetmap.org">
-<link rel="stylesheet" href="style.css?v=20261222e">
-<script src="i18n.js?v=20261222e"></script>
+<link rel="stylesheet" href="style.css?v=20261222f">
+<script src="i18n.js?v=20261222f"></script>
 </head>
 <body>
 <a class="skip" href="#plan" data-i18n="skip">Skip to the day plan</a>
@@ -24,10 +23,10 @@
   <h1 data-i18n="h1">Hong Kong &amp; Shenzhen</h1>
   <p class="lead" data-i18n="lead">24 December – 2 January. Six nights in Hong Kong, three in Shenzhen. Each day covers one area, with cafés nearby where a child will find pizza, pasta or a burger.</p>
   <dl class="facts">
-   <div><dt data-i18n="hk">Hong Kong</dt><dd><button class="linkish" data-place="dorsett">Dorsett Tsuen Wan</button>, 24–30.12</dd></div>
-   <div><dt data-i18n="sz">Shenzhen</dt><dd><button class="linkish" data-place="qiuguo">Qiuguo Hotel Futian</button>, 30.12–02.01</dd></div>
-   <div><dt data-i18n="out">Outbound</dt><dd>HX549, 24.12, 16:50 → 19:45 HKG</dd></div>
-   <div><dt data-i18n="back">Return</dt><dd>HX548, 02.01, 14:55 HKG</dd></div>
+   <div><dt data-i18n="hk">Hong Kong</dt><dd><button class="linkish" data-place="dorsett">Dorsett Tsuen Wan</button>, <span class="nw">24–30.12</span></dd></div>
+   <div><dt data-i18n="sz">Shenzhen</dt><dd><button class="linkish" data-place="qiuguo">Qiuguo Hotel Futian</button>, <span class="nw">30.12–02.01</span></dd></div>
+   <div><dt data-i18n="out">Outbound</dt><dd>HX549, 24.12, 16:50 → <span class="nw">19:45 HKG</span></dd></div>
+   <div><dt data-i18n="back">Return</dt><dd>HX548, 02.01, <span class="nw">14:55 HKG</span></dd></div>
   </dl>
  </div>
 </header>
@@ -35,7 +34,6 @@
 <nav class="daybar" aria-label="Trip days" data-i18n-aria="days_nav"><div class="wrap"><div class="chips" id="chips"></div></div></nav>
 
 <main class="wrap">
- <div id="edited" class="edited" hidden></div>
  <section class="app">
   <div class="mapcol">
    <div class="mapbox">
@@ -43,13 +41,13 @@
     <div class="mapctl"><button type="button" id="zfit" aria-label="Show all points of the day" title="Show all points of the day" data-i18n-aria="zfit">⤢</button></div>
    </div>
    <div class="locbar"><button class="btn sm" type="button" id="locme" aria-pressed="false"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-i18n="loc_show">Show me on the map</span></button><button class="btn sm" type="button" id="loccenter" hidden data-i18n="loc_center">Center on me</button></div>
-   <p class="legend"><span><i class="d hk"></i><span data-i18n="hk">Hong Kong</span></span><span><i class="d sz"></i><span data-i18n="sz">Shenzhen</span></span><span><i class="d fd"></i><span data-i18n="cafe">Café</span></span><span><i class="d hotel"></i><span data-i18n="hotel">Hotel</span></span><span><i class="d extra"></i><span data-i18n="extra">Spare</span></span><span data-i18n="legend_note">Dashed line = order of places, not the road. Numbers = order of visits</span></p>
+   <p class="legend"><span><i class="d hk"></i><span data-i18n="hk">Hong Kong</span></span><span><i class="d sz"></i><span data-i18n="sz">Shenzhen</span></span><span><i class="d fd"></i><span data-i18n="cafe">Café</span></span><span><i class="d hotel"></i><span data-i18n="hotel">Hotel</span></span><span><i class="d extra"></i><span data-i18n="extra">Backup</span></span><span data-i18n="legend_note">Dashed line = order of places, not the road. Numbers = order of visits</span></p>
   </div>
-  <div class="daycol" id="plan" tabindex="-1"></div>
+  <div class="daycol"><div id="edited" class="edited" hidden></div><div id="plan" tabindex="-1"><div class="skel" aria-hidden="true"><i class="sk-h"></i><i></i><i class="sk-s"></i><i class="sk-r"></i><i class="sk-r"></i><i class="sk-r"></i><i class="sk-r"></i><i class="sk-r"></i><i class="sk-r"></i></div></div></div>
  </section>
 
  <section class="band" id="transport">
-  <h2 data-i18n="transport_h">Crossing the border: train, car, ferry</h2>
+  <h2 data-i18n="transport_h">Trains and the border</h2>
   <div id="train"></div>
  </section>
 
@@ -60,12 +58,12 @@
  </section>
 
  <section class="band" id="apps">
-  <h2 data-i18n="apps_h">Maps, taxis, internet, money</h2>
+  <h2 data-i18n="apps_h">Weather, maps, taxis, internet, money</h2>
   <div class="cols" id="appcols"></div>
  </section>
 
  <section class="band" id="extra">
-  <h2 data-i18n="extra_h">Spare places</h2>
+  <h2 data-i18n="extra_h">Backup places</h2>
   <p class="sub" data-i18n="extra_sub">Places that did not make it into the plan.</p>
   <div class="grid" id="extras"></div>
  </section>
@@ -82,6 +80,6 @@
 <dialog id="picker" class="sheet" aria-labelledby="picker-title"><div class="sheet-in" id="picker-in"></div></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="vendor/leaflet.js"></script>
-<script src="app.js?v=20261222e"></script>
+<script src="app.js?v=20261222f"></script>
 </body>
 </html>

@@ -47,11 +47,20 @@
  ],
  "apps": [
   {
-   "h": "Time, money, weather",
+   "h": "Weather and what to pack",
+   "li": [
+    "Forecast as of 22.12: warm on 24.12, a cold front arrives on 25.12, the coldest days are 26 and 27.12 (10–16 °C), warmer again by 29.12.",
+    "Shenzhen on 30.12–02.01: 20–22 °C in the day, 11–15 °C at night. A forecast this far ahead can still change.",
+    "On 26.12 the Peak is 3–4 °C colder than the city, with strong wind: warm jacket, hat and gloves, especially for the kids. The evening ferry is windy too.",
+    "Dress in layers: T-shirt, sweater or fleece, windproof jacket. Long trousers, comfortable closed shoes, a small umbrella.",
+    "The temperature shown for each day updates by itself: Hong Kong from the Hong Kong Observatory, Shenzhen from Open-Meteo."
+   ]
+  },
+  {
+   "h": "Time and money",
    "li": [
     "Hong Kong and China are UTC+8, one hour ahead of Vietnam. Flight times are local.",
     "Hong Kong uses the Hong Kong dollar (HK$) and Octopus; Shenzhen uses yuan (¥) via Alipay. Octopus does not work in Shenzhen. Get a little yuan cash from an ATM at Futian station or COCO Park.",
-    "Late December: 16–20 °C in the day, it can drop to 10–12 °C in the morning and evening; windy on the ferry and the Peak, so bring jackets. Forecast: hko.gov.hk 2–3 days ahead.",
     "Visas: check the rules for your own passport — separately for Hong Kong and for mainland China (Shenzhen)."
    ]
   },
@@ -151,6 +160,11 @@
    "id": "alipay",
    "when": "by 24.12",
    "txt": "Alipay: link a card, check DiDi inside Alipay. Download Apple Maps offline maps, Organic Maps"
+  },
+  {
+   "id": "pack",
+   "when": "by 24.12",
+   "txt": "Pack warm clothes: a jacket, sweater, hat and gloves for everyone (26–27.12 will be 10–16 °C and windy)"
   },
   {
    "id": "dinner25",

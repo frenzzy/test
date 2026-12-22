@@ -88,7 +88,7 @@ let tt; function toast(m, ms = 2200){ const t = $('#toast'); t.style.pointerEven
 // ---------- map (Leaflet + OpenStreetMap) ----------
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 const darkQ = matchMedia('(prefers-color-scheme: dark)');
-const map = L.map('map', {zoomSnap: 0.5, zoomControl: true, attributionControl: true}).setView([22.4, 114.08], 10);
+const map = L.map('map', {zoomSnap: 0.5, zoomControl: true, attributionControl: true});
 const ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">' + T.osm + '</a>';
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: ATTR, className: 'osm'}).addTo(map);
 
@@ -142,10 +142,11 @@ function locFix(pos){
   if (!meDot) {
     meAcc = L.circle(ll, {radius: acc, color: '#1a73e8', weight: 1, opacity: .5, fillColor: '#1a73e8', fillOpacity: .12, interactive: false}).addTo(map);
     meDot = L.marker(ll, {icon: L.divIcon({className: 'pinwrap', html: '<span class="me"></span>', iconSize: [18, 18], iconAnchor: [9, 9]}), zIndexOffset: 2000, keyboard: false, interactive: false}).addTo(map);
+    centerBtn.hidden = false;
   } else { meDot.setLatLng(ll); meAcc.setLatLng(ll).setRadius(acc); }
   if (meFirst) {
     meFirst = false; userMoved = true; map._fitting = true;
-    map.flyTo(ll, Math.max(map.getZoom(), 16), {animate: !reduce.matches, duration: 0.6});
+    map.flyTo(ll, Math.max(map.getZoom() || 0, 16), {animate: !reduce.matches, duration: 0.6});
     setTimeout(() => { map._fitting = false; }, 800);
   }
 }
@@ -155,18 +156,18 @@ function locErr(e){
   toast(e && e.code === 1 ? T.loc_denied : T.loc_err, 6000);
 }
 const centerBtn = $('#loccenter');
-centerBtn.onclick = () => { if (meDot) { userMoved = true; map.flyTo(meDot.getLatLng(), Math.max(map.getZoom(), 16), {animate: !reduce.matches, duration: 0.6}); } };
+centerBtn.onclick = () => { if (meDot) { userMoved = true; map.flyTo(meDot.getLatLng(), Math.max(map.getZoom() || 0, 16), {animate: !reduce.matches, duration: 0.6}); } };
 locBtn.onclick = () => {
   if (watchId !== null) { locStop(); return; }
   if (!('geolocation' in navigator)) { toast(T.loc_err, 6000); return; }
   meFirst = true;
-  locBtn.setAttribute('aria-pressed', 'true'); locBtn.querySelector('span').textContent = T.loc_hide; centerBtn.hidden = false;
+  locBtn.setAttribute('aria-pressed', 'true'); locBtn.querySelector('span').textContent = T.loc_hide;
   watchId = navigator.geolocation.watchPosition(locFix, locErr, {enableHighAccuracy: true, maximumAge: 10000, timeout: 20000});
 };
 let userMoved = false, rt;
 map.on('dragstart zoomstart', e => { if (!map._fitting) userMoved = true; });
 function fitNow(anim){ map._fitting = true; const o = {paddingTopLeft: [36, 60], paddingBottomRight: [100, 36], maxZoom: 15}; anim ? map.flyToBounds(bounds(), {...o, animate: !reduce.matches, duration: 0.6}) : map.fitBounds(bounds(), o); setTimeout(() => { map._fitting = false; }, 800); userMoved = false; }
-new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => { map.invalidateSize(); if (!userMoved) fitNow(false); }, 120); }).observe($('#map'));
+new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => { map.invalidateSize(); if (plan && !userMoved) fitNow(false); }, 120); }).observe($('#map'));
 
 // ---------- day list ----------
 function chips(){
@@ -195,28 +196,47 @@ function foodHtml(id){
   const f = P[id]; if (!f) return '';
   return `<div class="fc"><button class="open" type="button" data-place="${id}">${photo(f) ? `<img src="${esc(photo(f))}" alt="" width="240" height="130" loading="lazy">` : ''}<div class="bd"><b>${esc(f.n)}</b>${f.zh ? `<div class="zh" lang="zh">${esc(f.zh)}</div>` : ''}<div class="m">${f.rating ? `<span class="nw"><b>★ ${esc(f.rating)}</b>${f.reviews ? ` (${esc(f.reviews)})` : ''}</span> · ` : ''}${esc(f.p)} ${T.per_person}</div><div class="m">${esc(f.c)}</div><div class="k">${T.child}${esc(f.k)}</div>${f.b ? `<div class="m">${esc(f.b)}</div>` : ''}</div></button></div>`;
 }
+// ---------- weather: a snapshot ships with the page, then live numbers replace it ----------
+let WX = {};
+const wxTemp = w => `${w.lo}–${w.hi}`;
+const wxLine = w => `${T.wx}: ${wxTemp(w)} °C · ${T[['wx_low', 'wx_mid', 'wx_high'][w.r]]} · ${w.lo <= 12 || w.hi <= 17 ? T.wx_cold : T.wx_mild}`;
+function wxPaint(){
+  document.querySelectorAll('[data-wx]').forEach(el => { const w = WX[el.dataset.wx]; if (w) el.textContent = el.classList.contains('wxs') ? wxTemp(w) + '°' : wxLine(w); });
+}
+async function wxLive(){
+  const get = u => fetch(u, {signal: AbortSignal.timeout(8000)}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const put = (iso, city, lo, hi, r) => { const d = plan.days.find(x => x.iso === iso && x.city === city); if (d && Number.isFinite(lo) && Number.isFinite(hi)) WX[iso] = {lo: Math.round(lo), hi: Math.round(hi), r}; };
+  await Promise.allSettled([
+    get('https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=en').then(j => j.weatherForecast.forEach(f => put(f.forecastDate.replace(/(\d{4})(\d\d)(\d\d)/, '$1-$2-$3'), 'hk', f.forecastMintemp.value, f.forecastMaxtemp.value, {Low: 0, 'Medium Low': 0, Medium: 1}[f.PSR] ?? 2))),
+    get('https://api.open-meteo.com/v1/forecast?latitude=22.54&longitude=114.05&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=16').then(({daily: y}) => y.time.forEach((iso, i) => put(iso, 'sz', y.temperature_2m_min[i], y.temperature_2m_max[i], y.precipitation_probability_max[i] >= 60 ? 2 : y.precipitation_probability_max[i] >= 30 ? 1 : 0)))
+  ]);
+  wxPaint();
+}
 function render(){
-  chips();
+  chips(); banner();
   const el = $('#plan');
   if (cur === 'all') {
     el.innerHTML = `<div class="dayhead"><h2>${T.all_title}</h2><p class="sum">${T.all_sum}</p></div>
-    <ol class="steps">${plan.days.map(d => `<li class="step" style="--c:${col(d.city)};--ci:${ink(d.city)}"><div class="tm">${esc(d.d)}<br><small>${esc(d.w)}</small></div><div><button class="pl" type="button" data-day="${d.id}">${photo(P[d.cover] || {}) ? `<img class="thumb" src="${esc(photo(P[d.cover]))}" alt="" width="72" height="54" loading="lazy">` : ''}<span><b>${esc(d.t)}</b><span class="hrs">${esc(d.sum)}</span></span></button></div></li>`).join('')}</ol>`;
+    <ol class="steps">${plan.days.map(d => `<li class="step" style="--c:${col(d.city)};--ci:${ink(d.city)}"><div class="tm">${esc(d.d)}<br><small>${esc(d.w)}</small>${WX[d.iso] ? `<span class="wxs" data-wx="${d.iso}"></span>` : ''}</div><div><button class="pl" type="button" data-day="${d.id}">${photo(P[d.cover] || {}) ? `<img class="thumb" src="${esc(photo(P[d.cover]))}" alt="" width="72" height="54" loading="lazy">` : ''}<span><b>${esc(d.t)}</b><span class="hrs">${esc(d.sum)}</span></span></button></div></li>`).join('')}</ol>`;
   } else {
     const d = day(cur), ids = dayPts(d);
     const route = ids.length > 1 ? `https://www.google.com/maps/dir/?api=1&origin=${P[ids[0]].lat},${P[ids[0]].lon}&destination=${P[ids.at(-1)].lat},${P[ids.at(-1)].lon}${ids.length > 2 ? '&waypoints=' + ids.slice(1, -1).map(i => P[i].lat + ',' + P[i].lon).join('|') : ''}` : '';
-    el.innerHTML = `<div class="dayhead"><h2 style="color:${ink(d.city)}">${esc(d.d)}, ${esc(d.w)} — ${esc(d.t)}</h2><p class="sum">${esc(d.sum)}</p></div>
+    el.innerHTML = `<div class="dayhead"><h2 style="color:${ink(d.city)}">${esc(d.d)}, ${esc(d.w)} — ${esc(d.t)}</h2><p class="sum">${esc(d.sum)}</p>${WX[d.iso] ? `<p class="wx" data-wx="${d.iso}"></p>` : ''}</div>
     <div class="toolbar">${route ? `<a class="btn" href="${esc(route)}" target="_blank" rel="noopener">${T.route}</a>` : ''}<button class="btn ${editing ? 'primary' : ''}" type="button" data-act="edit" aria-pressed="${editing}">${editing ? T.done : T.edit}</button>${editing ? `<button class="btn" type="button" data-act="add">${T.add_place}</button><button class="btn" type="button" data-act="note">${T.add_note}</button>` : ''}</div>
     <ol class="steps">${d.items.map((it, i) => stepHtml(it, i, d)).join('')}</ol>
     ${d.food.length ? `<h3 style="margin-top:20px">${T.eat}</h3><div class="food">${d.food.map(foodHtml).join('')}</div>` : ''}
     ${d.tip ? `<div class="tip">${esc(d.tip)}</div>` : ''}
     ${d.rain ? `<div class="tip rain"><b>${T.rain}</b> ${esc(d.rain)}</div>` : ''}`;
   }
-  draw();
+  wxPaint(); draw();
 }
 function setDay(id, focus){
   cur = id; editing = false; hl = null;
   try { history.replaceState(null, '', id === 'all' ? location.pathname + location.search : '#' + id); } catch {}
   render(); zoomTo();
+  // the new day starts at its map and title, not in the middle of the old scroll position
+  const top = $('.app').getBoundingClientRect().top - $('.daybar').offsetHeight;
+  if (top < 0) scrollTo({top: scrollY + top, behavior: 'instant'});
   if (focus) $('#plan').focus({preventScroll: true});
 }
 
@@ -238,7 +258,7 @@ $('#plan').addEventListener('change', e => {
   const f = e.target.dataset.f; if (!f) return;
   const d = day(cur), idx = +e.target.closest('[data-idx]').dataset.idx, it = d.items[idx];
   if (f === 'move') { const to = day(e.target.value); mutate(() => { d.items.splice(idx, 1); to.items.push(it); }, T.moved + to.d); return; }
-  it[f] = e.target.value; save(); if (f === 't') { const tm = e.target.closest('[data-idx]').querySelector('.tm'); if (tm) tm.textContent = it.t; }
+  it[f] = e.target.value; save(); if (f === 't') { const tm = e.target.closest('.step').querySelector('.tm'); if (tm) tm.textContent = it.t; }
 });
 function openPicker(){
   const list = Object.values(P).filter(p => p.kind !== 'move').sort((a, b) => (a.kind === 'extra' ? 0 : 1) - (b.kind === 'extra' ? 0 : 1));
@@ -261,8 +281,9 @@ function showLink(url){
 }
 function banner(){
   const el = $('#edited'), changed = !same(plan, BASE);
-  el.hidden = !changed;
-  if (changed) el.innerHTML = `<span>${T.edited}</span><button class="btn sm" type="button" id="share">${T.share}</button><button class="btn sm" type="button" id="reset">${T.reset}</button>`;
+  el.hidden = !changed && !editing;
+  if (!changed) el.textContent = editing ? T.edit_hint : '';
+  else el.innerHTML = `<span>${T.edited}</span><button class="btn sm" type="button" id="share">${T.share}</button><button class="btn sm" type="button" id="reset">${T.reset}</button>`;
 }
 document.addEventListener('click', async e => {
   if (e.target.id === 'share') {
@@ -337,8 +358,8 @@ function statics(){
 
 // ---------- boot ----------
 async function boot(){
-  const [places, base, info] = await Promise.all(['places', 'plan', 'info'].map(n => `data/${n}${SFX}.json?v=${window.HK_V}`).map(u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status + ' ' + u); return r.json(); })));
-  places.forEach(p => P[p.id] = p); BASE = base; INFO = info;
+  const [places, base, info, wx] = await window.HK_DATA;
+  places.forEach(p => P[p.id] = p); BASE = base; INFO = info; WX = wx.days;
   plan = structuredClone(BASE);
   const h = location.hash.slice(1);
   if (h.startsWith('p=')) {
@@ -353,7 +374,7 @@ async function boot(){
     if (s?.days) { try { plan = unslim(s.days); } catch { store.del(KEY); } }
     if (plan.days.some(d => d.id === h)) cur = h;
   }
-  banner(); statics(); render(); fitNow(false);
+  fitNow(false); statics(); render(); $('main').classList.add('ready'); wxLive();
   addEventListener('hashchange', () => { const id = location.hash.slice(1); if (plan.days.some(d => d.id === id) && id !== cur) setDay(id); });
 }
 boot().catch(err => { $('#plan').innerHTML = `<p>${esc(T.load_fail.replace('{e}', err.message))}</p>`; });

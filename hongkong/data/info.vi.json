@@ -47,11 +47,20 @@
  ],
  "apps": [
   {
-   "h": "Giờ, tiền, thời tiết",
+   "h": "Thời tiết và đồ cần mang",
+   "li": [
+    "Theo dự báo ngày 22.12: 24.12 trời ấm, 25.12 có không khí lạnh tràn về, lạnh nhất là 26 và 27.12 (10–16 °C), đến 29.12 ấm trở lại.",
+    "Thâm Quyến 30.12–02.01: ban ngày 20–22 °C, ban đêm 11–15 °C. Dự báo xa như vậy vẫn có thể thay đổi.",
+    "Ngày 26.12 trên đỉnh Peak lạnh hơn dưới phố 3–4 °C và gió mạnh: mang áo khoác ấm, mũ và găng tay, nhất là cho trẻ em. Đi phà buổi tối cũng nhiều gió.",
+    "Mặc nhiều lớp: áo thun, áo len hoặc áo nỉ, áo khoác chắn gió. Quần dài, giày kín thoải mái, một chiếc ô nhỏ.",
+    "Nhiệt độ của từng ngày tự cập nhật: Hồng Kông theo Đài Thiên văn Hồng Kông, Thâm Quyến theo Open-Meteo."
+   ]
+  },
+  {
+   "h": "Giờ và tiền",
    "li": [
     "Hồng Kông và Trung Quốc là UTC+8, sớm hơn Việt Nam 1 tiếng. Giờ bay ghi theo giờ địa phương.",
     "Hồng Kông dùng đô la Hồng Kông (HK$) và thẻ Octopus; Thâm Quyến dùng nhân dân tệ (¥) qua Alipay. Octopus không dùng được ở Thâm Quyến. Rút một ít tiền mặt nhân dân tệ ở ATM ga Futian hoặc COCO Park.",
-    "Cuối tháng 12: ban ngày 16–20 °C, sáng và tối có thể xuống 10–12 °C; trên phà và đỉnh Peak có gió — mang áo khoác. Dự báo xem ở hko.gov.hk trước 2–3 ngày.",
     "Thị thực: kiểm tra quy định theo hộ chiếu của bạn — riêng cho Hồng Kông và cho Trung Quốc đại lục (Thâm Quyến)."
    ]
   },
@@ -151,6 +160,11 @@
    "id": "alipay",
    "when": "trước 24.12",
    "txt": "Alipay: liên kết thẻ, kiểm tra DiDi trong Alipay. Tải bản đồ offline Apple Maps, Organic Maps"
+  },
+  {
+   "id": "pack",
+   "when": "trước 24.12",
+   "txt": "Chuẩn bị đồ ấm: áo khoác, áo len, mũ và găng tay cho từng người (26–27.12 trời 10–16 °C và có gió)"
   },
   {
    "id": "dinner25",

@@ -2,6 +2,8 @@
 // UI strings. Trip data is translated in data/*.en.json and data/*.vi.json.
 window.I18N = {
  en: {
+  edit_hint: 'Edit mode: changes are saved in this browser only.',
+  wx: 'Weather', wx_low: 'rain unlikely', wx_mid: 'rain possible', wx_high: 'rain likely', wx_cold: 'warm jacket and hat', wx_mild: 'light jacket',
   link_replace: 'This link replaces your own edits in this browser. Continue?',
   china_note: 'In mainland China, Google Maps links need a VPN — use the Amap button or Copy 中文 for a taxi.',
   name: 'English',
@@ -18,9 +20,9 @@ window.I18N = {
   cafe: 'Café', hotel: 'Hotel', extra: 'Backup',
   loc_show: 'Show me on the map', loc_hide: 'Hide my location', loc_center: 'Center on me', loc_denied: 'Location access is off. Allow it for this site in the browser settings (iPhone: Settings → Privacy → Location Services → Safari).', loc_err: 'Could not get your location. Try again outdoors or check that location is on.',
   legend_note: 'Dashed line = order of places, not the road. Numbers = order of visits',
-  transport_h: 'Crossing the border: train, car, ferry',
+  transport_h: 'Trains and the border',
   todo_h: 'To buy and book', todo_sub: 'Ticks are saved in this browser.',
-  apps_h: 'Maps, taxis, internet, money',
+  apps_h: 'Weather, maps, taxis, internet, money',
   extra_h: 'Backup places', extra_sub: 'Places that did not make it into the plan. Turn on “Edit plan” to add any of them to a day.',
   foot1: 'Opening hours and prices were checked on 21.12.2026 in Google Maps and on official websites. Re-check in Google Maps or Dianping before you go. Photos are from Google Maps (visitors’ and owners’ pictures); the source is shown under each gallery. Map © OpenStreetMap contributors.',
   foot2: 'Emergency numbers: Hong Kong — 999; mainland China — 110 (police), 120 (ambulance), 119 (fire).',
@@ -48,6 +50,8 @@ window.I18N = {
   load_fail: 'Could not load the data: {e}. Reload the page.'
  },
  ru: {
+  edit_hint: 'Режим правки: изменения сохраняются только в этом браузере.',
+  wx: 'Погода', wx_low: 'дождь маловероятен', wx_mid: 'возможен дождь', wx_high: 'вероятен дождь', wx_cold: 'тёплая куртка и шапка', wx_mild: 'лёгкая куртка',
   link_replace: 'План из ссылки заменит ваши изменения в этом браузере. Продолжить?',
   china_note: 'В материковом Китае ссылки Google Maps без VPN не откроются — используйте кнопку Amap или «Копировать 中文» для такси.',
   name: 'Русский',
@@ -64,9 +68,9 @@ window.I18N = {
   cafe: 'Кафе', hotel: 'Отель', extra: 'В запасе',
   loc_show: 'Показать меня на карте', loc_hide: 'Скрыть меня', loc_center: 'Ко мне', loc_denied: 'Доступ к геопозиции выключен. Разрешите его для этого сайта в настройках браузера (iPhone: Настройки → Конфиденциальность → Службы геолокации → Safari).', loc_err: 'Не удалось определить местоположение. Попробуйте ещё раз на улице или проверьте, что геолокация включена.',
   legend_note: 'Пунктир — порядок мест, не дорога. Цифры — порядок посещения',
-  transport_h: 'Граница: поезд, машина, паром',
+  transport_h: 'Поезда и граница',
   todo_h: 'Что купить и забронировать', todo_sub: 'Галочки сохраняются в этом браузере.',
-  apps_h: 'Карты, такси, интернет, деньги',
+  apps_h: 'Погода, карты, такси, интернет, деньги',
   extra_h: 'В запасе', extra_sub: 'Места из списка, которые не вошли в план. Если включить «Изменить план», любое из них можно добавить в день.',
   foot1: 'Часы работы и цены проверены 21.12.2026 по Google Maps и официальным сайтам. Перед поездкой лучше перепроверить в Google Maps или Dianping. Фото — из Google Maps (снимки посетителей и владельцев мест), источник указан под каждой галереей. Карта © участники OpenStreetMap.',
   foot2: 'Экстренные номера: Гонконг — 999, Китай — 110 (полиция), 120 (скорая), 119 (пожарные).',
@@ -94,6 +98,8 @@ window.I18N = {
   load_fail: 'Не удалось загрузить данные: {e}. Обновите страницу.'
  },
  vi: {
+  edit_hint: 'Chế độ sửa: thay đổi chỉ được lưu trong trình duyệt này.',
+  wx: 'Thời tiết', wx_low: 'ít khả năng mưa', wx_mid: 'có thể mưa', wx_high: 'dễ có mưa', wx_cold: 'áo khoác ấm và mũ', wx_mild: 'áo khoác nhẹ',
   link_replace: 'Liên kết này sẽ thay thế các thay đổi của bạn trong trình duyệt này. Tiếp tục?',
   china_note: 'Ở Trung Quốc đại lục, link Google Maps cần VPN — hãy dùng nút Amap hoặc Sao chép 中文 để đưa tài xế taxi.',
   name: 'Tiếng Việt',
@@ -110,9 +116,9 @@ window.I18N = {
   cafe: 'Quán ăn', hotel: 'Khách sạn', extra: 'Dự phòng',
   loc_show: 'Hiện vị trí của tôi', loc_hide: 'Ẩn vị trí của tôi', loc_center: 'Về vị trí của tôi', loc_denied: 'Quyền truy cập vị trí đang tắt. Hãy cho phép trang này trong cài đặt trình duyệt (iPhone: Cài đặt → Quyền riêng tư → Dịch vụ định vị → Safari).', loc_err: 'Không xác định được vị trí. Hãy thử lại ở ngoài trời hoặc kiểm tra định vị đã bật chưa.',
   legend_note: 'Nét đứt = thứ tự các điểm, không phải đường đi. Số = thứ tự tham quan',
-  transport_h: 'Qua biên giới: tàu, ô tô, phà',
+  transport_h: 'Tàu cao tốc và cửa khẩu',
   todo_h: 'Cần mua và đặt trước', todo_sub: 'Dấu tích được lưu trong trình duyệt này.',
-  apps_h: 'Bản đồ, taxi, internet, tiền',
+  apps_h: 'Thời tiết, bản đồ, taxi, internet, tiền',
   extra_h: 'Địa điểm dự phòng', extra_sub: 'Những nơi chưa có trong kế hoạch. Bật “Sửa kế hoạch” để thêm bất kỳ nơi nào vào một ngày.',
   foot1: 'Giờ mở cửa và giá được kiểm tra ngày 21.12.2026 trên Google Maps và trang chính thức. Nên kiểm tra lại trên Google Maps hoặc Dianping trước khi đi. Ảnh lấy từ Google Maps (ảnh của khách và chủ địa điểm), nguồn ghi dưới mỗi bộ ảnh. Bản đồ © cộng tác viên OpenStreetMap.',
   foot2: 'Số khẩn cấp: Hồng Kông — 999; Trung Quốc đại lục — 110 (công an), 120 (cấp cứu), 119 (cứu hỏa).',
@@ -148,7 +154,7 @@ window.pickLang = function(){
   const nav = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en']).map(x => String(x).toLowerCase().split('-')[0]);
   return ok(q) || ok(s) || nav.map(ok).find(Boolean) || 'en';
 };
-window.HK_V = '2026-12-22e';
+window.HK_V = '2026-12-22f';
 document.documentElement.lang = window.pickLang();
 // Static page text; called right after the markup so other languages don't flash English.
 window.applyStatic = function(){
@@ -160,3 +166,9 @@ window.applyStatic = function(){
   document.querySelectorAll('[data-i18n-aria]').forEach(el => { const v = T[el.dataset.i18nAria]; if (v == null) return; el.setAttribute('aria-label', v); if (el.hasAttribute('title')) el.title = v; });
   document.querySelectorAll('[data-lang]').forEach(b => { const n = window.I18N[b.dataset.lang].name; b.setAttribute('aria-pressed', b.dataset.lang === L); b.title = n; b.setAttribute('aria-label', n); });
 };
+// Start loading the trip data right away, in parallel with the map library.
+{
+  const L = window.pickLang(), x = L === 'ru' ? '' : '.' + L;
+  window.HK_DATA = Promise.all([`places${x}`, `plan${x}`, `info${x}`, 'weather'].map(n => `data/${n}.json?v=${window.HK_V}`).map(u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status + ' ' + u); return r.json(); })));
+  window.HK_DATA.catch(() => {}); // boot() in app.js shows the error
+}
