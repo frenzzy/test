@@ -78,6 +78,7 @@ function hoursFor(p, d){
 // ---------- tickets: where to buy or book; places missing here are free, need no ticket or are paid on the spot ----------
 const BUY = {
   space: [['URBTIX', 'https://www.urbtix.hk/event-detail/15993/']],
+  science: [['URBTIX', 'https://www.urbtix.hk/venue-detail/14/']],
   k11: [['LEGOLAND', 'https://me-ldchk-lg.as.tickets.legolanddiscoverycentre.com/packageList/keyword/LDCHK_SingleTickets_EN?l=en-hk']],
   peaktram: [['Klook', 'https://www.klook.com/activity/765-peak-tram-sky-terrace-hongkong/']],
   peak: [['Klook', 'https://www.klook.com/activity/765-peak-tram-sky-terrace-hongkong/']],

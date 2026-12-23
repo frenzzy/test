@@ -125,11 +125,11 @@
   "price": [
    "Các phòng trưng bày: HK$10, ưu đãi HK$5, trẻ dưới 4 tuổi miễn phí.",
    "Space Theatre (mái vòm): HK$40 / HK$30, ưu đãi HK$20 / HK$15. Không nhận trẻ dưới 3 tuổi.",
-   "Vé suất chiếu mua qua URBTIX hoặc ở quầy. Dịp lễ bán hết nhanh, nên mua trước."
+   "Vé suất chiếu mua qua URBTIX hoặc ở quầy tại chỗ. Sáng 23.12, suất 11:00 ngày 25.12 vẫn còn nhiều ghế."
   ],
   "tips": [
    "25.12 là ngày lễ: mở 10:00–21:00. 24.12 đóng lúc 17:00. Thứ Ba nghỉ.",
-   "Suất chiếu lúc 10:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00. Suất có dấu sao chiếu tiếng Anh, các suất còn lại phát tai nghe tiếng Anh.",
+   "25.12: 11:00 Wild Asia, 12:30 Explore 3D, 14:00 Shenzhou 13, sau đó 15:30, 17:00, 18:30, 20:00. Có tai nghe tiếng Anh.",
    "Hiện đang chiếu Explore 3D (28 phút), Wild Asia (43 phút), Shenzhou 13 (28 phút)."
   ],
   "website": "https://hk.space.museum/",
@@ -186,7 +186,7 @@
   "kind": "sight",
   "short": "LEGOLAND",
   "price": [
-   "Online từ HK$199 (giảm đến 17–18% khi mua trước), kèm VR — HK$239.",
+   "Ngày 25.12: online HK$229 một người (kiểm tra ngày 23.12). Không hoàn, không đổi vé.",
    "Mua tại quầy đắt hơn. Trên Klook và Trip.com thường không rẻ hơn trang chính thức."
   ],
   "tips": [
@@ -243,6 +243,62 @@
    }
   ],
   "q": "LEGOLAND Discovery Centre Hong Kong K11 MUSEA"
+ },
+ {
+  "id": "science",
+  "zh": "香港科學館",
+  "lat": 22.30101,
+  "lon": 114.17766,
+  "city": "hk",
+  "kind": "sight",
+  "website": "https://hk.science.museum/",
+  "address": "2 Science Museum Rd, Tsim Sha Tsui East, Kowloon, Hong Kong",
+  "phone": "+852 2732 3232",
+  "rating": "4.4",
+  "reviews": "3,710",
+  "gmaps": "https://www.google.com/maps/place/Hong+Kong+Science+Museum/@22.3010111,114.177655,17z/data=!3m1!4b1!4m6!3m5!1s0x340401dcec5e6d53:0xeebfa2619aacac8d!8m2!3d22.3010111!4d114.177655!16zL20vMDUxd2Yw",
+  "q": "Hong Kong Science Museum",
+  "n": "Bảo tàng Khoa học",
+  "short": "Bảo tàng Khoa học",
+  "note": "Bảo tàng tương tác lớn: khủng long, gương, âm thanh và ánh sáng, gần như món nào cũng được chạm vào. Ở Tsim Sha Tsui East.",
+  "price": [
+   "Triển lãm thường xuyên: HK$20, học sinh sinh viên miễn phí khi có giấy tờ, trẻ dưới 4 tuổi miễn phí.",
+   "Kèm triển lãm Meet the Ocean (trình diễn ánh sáng về đại dương, đến 14.04.2027): HK$50, đã gồm vé vào bảo tàng.",
+   "Mua ở quầy hoặc máy bán vé tại chỗ, hoặc trên URBTIX trước tối đa 7 ngày."
+  ],
+  "tips": [
+   "25.12 là ngày lễ: 10:00–21:00, quầy vé đến 20:00. 24.12 đóng cửa. Thứ Năm nghỉ.",
+   "Energy Machine đang đóng để bảo trì (thông báo ngày 21.12.2026).",
+   "Có khu thiếu nhi Children's Gallery."
+  ],
+  "hours": [
+   "Monday10 AM–7 PM",
+   "Tuesday10 AM–7 PM",
+   "Wednesday10 AM–7 PM",
+   "ThursdayClosed (trừ ngày lễ)",
+   "Friday(Christmas)10 AM–9 PM (chính thức, ngày lễ)",
+   "Saturday(Boxing Day)10 AM–9 PM",
+   "Sunday10 AM–9 PM"
+  ],
+  "dur": "2–3 giờ",
+  "kids": "Hợp với bé 6 tuổi: nút bấm, gương, khủng long lớn biết cử động, khu thiếu nhi.",
+  "photos": [
+   {
+    "t": "img/science/0-t.jpg",
+    "f": "img/science/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/science/1-t.jpg",
+    "f": "img/science/1.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/science/2-t.jpg",
+    "f": "img/science/2.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
  },
  {
   "id": "avenue",
@@ -2904,6 +2960,123 @@
    }
   ],
   "q": "Luigi's Italian American Elements"
+ },
+ {
+  "id": "yungs",
+  "n": "Yung’s Tangerine Peel Roast Goose",
+  "zh": "榕哥陳皮燒鵝",
+  "lat": 22.29928,
+  "lon": 114.17508,
+  "p": "HK$60–150",
+  "b": "",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop B, G/F, 48 Cameron Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "website": "https://yungsgoose.com",
+  "phone": "+852 2338 6926",
+  "rating": "4.2",
+  "reviews": "764",
+  "hours": [
+   "Monday7 AM–12 AM",
+   "Tuesday7 AM–12 AM",
+   "Wednesday7 AM–12 AM",
+   "Thursday7 AM–12 AM",
+   "Friday(Christmas)7 AM–12 AM Hours might differ",
+   "Saturday(Boxing Day)7 AM–12 AM Hours might differ",
+   "Sunday7 AM–12 AM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Yung%E2%80%99s+Tangerine+Peel+Roast+Goose/@22.2992795,114.1750781,17z/data=!3m1!4b1!4m6!3m5!1s0x340401e5309bfacb:0x52425407e4b5a32e!8m2!3d22.2992795!4d114.1750781!16s%2Fg%2F11vd3ky32h",
+  "q": "Yung's Tangerine Peel Roast Goose 48 Cameron Road",
+  "c": "Ngỗng quay Quảng Đông",
+  "k": "cơm xá xíu, cơm chiên",
+  "h": "7:00–24:00",
+  "photos": [
+   {
+    "t": "img/yungs/0-t.jpg",
+    "f": "img/yungs/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/yungs/1-t.jpg",
+    "f": "img/yungs/1.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/yungs/2-t.jpg",
+    "f": "img/yungs/2.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/yungs/3-t.jpg",
+    "f": "img/yungs/3.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/yungs/4-t.jpg",
+    "f": "img/yungs/4.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/yungs/5-t.jpg",
+    "f": "img/yungs/5.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
+ },
+ {
+  "id": "fog",
+  "n": "Fog Antipasto Express",
+  "lat": 22.29937,
+  "lon": 114.1778,
+  "p": "HK$50–150",
+  "b": "",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop G35, G/F, Peninsula Centre, 67 Mody Rd, Tsim Sha Tsui East, Kowloon, Hong Kong",
+  "phone": "+852 2153 3686",
+  "rating": "4.5",
+  "reviews": "463",
+  "hours": [
+   "Monday11 AM–10:30 PM",
+   "Tuesday11 AM–10:30 PM",
+   "Wednesday11 AM–10:30 PM",
+   "Thursday11 AM–10:30 PM",
+   "Friday(Christmas)11 AM–10:30 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–10:30 PM Hours might differ",
+   "Sunday11 AM–10:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Fog+Antipasto+Express/@22.2993732,114.1778035,17z/data=!3m1!4b1!4m6!3m5!1s0x340400efa8b4aa35:0x3cc13715569509c0!8m2!3d22.2993732!4d114.1778035!16s%2Fg%2F11bc8dg03s",
+  "q": "Fog Antipasto Express Peninsula Centre",
+  "c": "Món Ý",
+  "k": "pizza, mì Ý sốt cà chua",
+  "h": "11:00–22:30",
+  "photos": [
+   {
+    "t": "img/fog/0-t.jpg",
+    "f": "img/fog/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/fog/1-t.jpg",
+    "f": "img/fog/1.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/fog/2-t.jpg",
+    "f": "img/fog/2.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/fog/3-t.jpg",
+    "f": "img/fog/3.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/fog/4-t.jpg",
+    "f": "img/fog/4.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
  },
  {
   "id": "flatiron",

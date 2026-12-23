@@ -144,12 +144,12 @@
   {
    "id": "tickets",
    "when": "ngay bây giờ",
-   "txt": "LEGOLAND ngày 25.12 khoảng 14:00 (trang chính thức, từ HK$199) và Ocean Park ngày 27.12 (Klook)"
+   "txt": "Ocean Park ngày 27.12 (Klook). LEGOLAND chỉ khi chọn đi: trang chính thức, HK$229 cho ngày 25.12, không hoàn tiền"
   },
   {
    "id": "space",
-   "when": "trước 24.12",
-   "txt": "Space Theatre ở Bảo tàng Vũ trụ ngày 25.12 — URBTIX, suất tiếng Anh"
+   "when": "tùy thích",
+   "txt": "Phim mái vòm ở Bảo tàng Vũ trụ ngày 25.12: URBTIX hoặc quầy vé tại chỗ"
   },
   {
    "id": "esim",

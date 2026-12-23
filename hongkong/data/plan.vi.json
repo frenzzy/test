@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22e",
+ "version": "2026-12-23b",
  "days": [
   {
    "id": "d24",
@@ -47,9 +47,9 @@
    "w": "T6",
    "iso": "2026-12-25",
    "city": "hk",
-   "cover": "space",
-   "t": "Vũ trụ, LEGO và hội chợ Giáng sinh",
-   "sum": "Cả ngày ở Tsim Sha Tsui, tối đến làng Giáng sinh ở West Kowloon.",
+   "cover": "science",
+   "t": "Vũ trụ, khoa học và hội chợ Giáng sinh",
+   "sum": "Hai bảo tàng và bữa trưa gần đó ở Tsim Sha Tsui, tối đến làng Giáng sinh ở West Kowloon.",
    "items": [
     {
      "t": "9:45",
@@ -59,22 +59,32 @@
     {
      "t": "10:30",
      "pid": "space",
-     "txt": "Bảo tàng Vũ trụ: một suất ở mái vòm (Space Theatre, đặt trước trên URBTIX, chọn suất tiếng Anh có dấu sao) và các phòng trưng bày, 1,5–2 giờ"
+     "txt": "Bảo tàng Vũ trụ: các phòng có mô hình và nút bấm, 1–1,5 giờ. Phim ở mái vòm thì tùy thích, mua vé tại chỗ được: đây là phim tài liệu, suất gần nhất lúc 11:00, 43 phút"
     },
     {
-     "t": "12:30",
-     "pid": "",
-     "txt": "Ăn trưa: Pici hoặc Flat Iron Burger gần đó"
+     "t": "12:00",
+     "pid": "yungs",
+     "txt": "Bữa trưa, lựa chọn 1: ngỗng quay. Cách Bảo tàng Vũ trụ khoảng 10 phút đi bộ, rồi 6–8 phút đến Bảo tàng Khoa học. Cho bé: cơm xá xíu hoặc cơm chiên"
     },
     {
-     "t": "14:00",
+     "t": "12:00",
+     "pid": "fog",
+     "txt": "Bữa trưa, lựa chọn 2: pizza và mì Ý. Cách Bảo tàng Vũ trụ khoảng 15 phút đi bộ, đến Bảo tàng Khoa học 4–5 phút"
+    },
+    {
+     "t": "13:30",
+     "pid": "science",
+     "txt": "Bảo tàng Khoa học, 2–3 giờ: khủng long, gương, khu thiếu nhi. Vé HK$20 mua tại chỗ, 25.12 mở đến 21:00"
+    },
+    {
+     "t": "13:30",
      "pid": "k11",
-     "txt": "LEGOLAND Discovery Centre, 2–3 giờ. Vé online từ HK$199"
+     "txt": "Hoặc thay cho Bảo tàng Khoa học: LEGOLAND, 2–3 giờ. Mua trước vé theo giờ, HK$229 cho ngày 25.12, không hoàn tiền"
     },
     {
      "t": "16:30",
      "pid": "avenue",
-     "txt": "Đi dạo bờ vịnh và Đại lộ Ngôi sao"
+     "txt": "Đi dạo bờ vịnh và Đại lộ Ngôi sao: cách Bảo tàng Khoa học khoảng 15 phút đi bộ"
     },
     {
      "t": "17:30",
@@ -93,6 +103,8 @@
     }
    ],
    "food": [
+    "yungs",
+    "fog",
     "luigi",
     "tiantian",
     "thwwk",

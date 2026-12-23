@@ -144,12 +144,12 @@
   {
    "id": "tickets",
    "when": "now",
-   "txt": "LEGOLAND on 25.12 around 14:00 (official site, from HK$199) and Ocean Park on 27.12 (Klook)"
+   "txt": "Ocean Park on 27.12 (Klook). LEGOLAND only if you choose it: official site, HK$229 for 25.12, non-refundable"
   },
   {
    "id": "space",
-   "when": "by 24.12",
-   "txt": "Space Theatre at the Space Museum on 25.12: URBTIX, English show"
+   "when": "optional",
+   "txt": "Dome film at the Space Museum on 25.12: URBTIX or the ticket office on site"
   },
   {
    "id": "esim",

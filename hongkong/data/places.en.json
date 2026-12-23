@@ -125,11 +125,11 @@
   "price": [
    "Exhibition halls: HK$10, concession HK$5, free under 4.",
    "Space Theatre (dome): HK$40 / HK$30, concession HK$20 / HK$15. Children under 3 are not admitted.",
-   "Show tickets via URBTIX or the ticket office. They sell out on holidays, so better to buy ahead."
+   "Show tickets via URBTIX or the ticket office on site. On the morning of 23.12 the 11:00 show on 25.12 still had plenty of seats."
   ],
   "tips": [
    "25.12 is a holiday: open 10:00–21:00. 24.12 until 17:00. Closed on Tuesdays.",
-   "Shows at 10:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00. Shows marked with an asterisk are in English; for the others you get headphones with English audio.",
+   "25.12: 11:00 Wild Asia, 12:30 Explore 3D, 14:00 Shenzhou 13, then 15:30, 17:00, 18:30, 20:00. Headphones with English audio are provided.",
    "Currently showing: Explore 3D (28 min), Wild Asia (43 min), Shenzhou 13 (28 min)."
   ],
   "website": "https://hk.space.museum/",
@@ -186,7 +186,7 @@
   "kind": "sight",
   "short": "LEGOLAND",
   "price": [
-   "Online from HK$199 (up to 17–18% off when bought in advance), with VR HK$239.",
+   "For 25.12: HK$229 per person online (checked 23.12). No refunds or exchanges.",
    "More expensive at the ticket office. On Klook and Trip.com it is usually no cheaper than the official site."
   ],
   "tips": [
@@ -243,6 +243,62 @@
    }
   ],
   "q": "LEGOLAND Discovery Centre Hong Kong K11 MUSEA"
+ },
+ {
+  "id": "science",
+  "zh": "香港科學館",
+  "lat": 22.30101,
+  "lon": 114.17766,
+  "city": "hk",
+  "kind": "sight",
+  "website": "https://hk.science.museum/",
+  "address": "2 Science Museum Rd, Tsim Sha Tsui East, Kowloon, Hong Kong",
+  "phone": "+852 2732 3232",
+  "rating": "4.4",
+  "reviews": "3,710",
+  "gmaps": "https://www.google.com/maps/place/Hong+Kong+Science+Museum/@22.3010111,114.177655,17z/data=!3m1!4b1!4m6!3m5!1s0x340401dcec5e6d53:0xeebfa2619aacac8d!8m2!3d22.3010111!4d114.177655!16zL20vMDUxd2Yw",
+  "q": "Hong Kong Science Museum",
+  "n": "Hong Kong Science Museum",
+  "short": "Science Museum",
+  "note": "Large hands-on museum: dinosaurs, mirrors, sound and light, and you can touch almost everything. In Tsim Sha Tsui East.",
+  "price": [
+   "Permanent exhibition: HK$20, full-time students free with proof, free under 4.",
+   "With the Meet the Ocean exhibition (immersive light show, until 14.04.2027): HK$50, museum entry included.",
+   "Buy at the box office or kiosks on site, or on URBTIX up to 7 days ahead."
+  ],
+  "tips": [
+   "25.12 is a holiday: 10:00–21:00, box office until 20:00. Closed on 24.12. Closed on Thursdays.",
+   "The Energy Machine is closed for maintenance (notice of 21.12.2026).",
+   "There is a Children's Gallery."
+  ],
+  "hours": [
+   "Monday10 AM–7 PM",
+   "Tuesday10 AM–7 PM",
+   "Wednesday10 AM–7 PM",
+   "ThursdayClosed (except public holidays)",
+   "Friday(Christmas)10 AM–9 PM (official, holiday)",
+   "Saturday(Boxing Day)10 AM–9 PM",
+   "Sunday10 AM–9 PM"
+  ],
+  "dur": "2–3 h",
+  "kids": "Good for a 6-year-old: buttons, mirrors, a big moving dinosaur, the Children's Gallery.",
+  "photos": [
+   {
+    "t": "img/science/0-t.jpg",
+    "f": "img/science/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/science/1-t.jpg",
+    "f": "img/science/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/science/2-t.jpg",
+    "f": "img/science/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
  },
  {
   "id": "avenue",
@@ -2904,6 +2960,123 @@
    }
   ],
   "q": "Luigi's Italian American Elements"
+ },
+ {
+  "id": "yungs",
+  "n": "Yung’s Tangerine Peel Roast Goose",
+  "zh": "榕哥陳皮燒鵝",
+  "lat": 22.29928,
+  "lon": 114.17508,
+  "p": "HK$60–150",
+  "b": "",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop B, G/F, 48 Cameron Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "website": "https://yungsgoose.com",
+  "phone": "+852 2338 6926",
+  "rating": "4.2",
+  "reviews": "764",
+  "hours": [
+   "Monday7 AM–12 AM",
+   "Tuesday7 AM–12 AM",
+   "Wednesday7 AM–12 AM",
+   "Thursday7 AM–12 AM",
+   "Friday(Christmas)7 AM–12 AM Hours might differ",
+   "Saturday(Boxing Day)7 AM–12 AM Hours might differ",
+   "Sunday7 AM–12 AM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Yung%E2%80%99s+Tangerine+Peel+Roast+Goose/@22.2992795,114.1750781,17z/data=!3m1!4b1!4m6!3m5!1s0x340401e5309bfacb:0x52425407e4b5a32e!8m2!3d22.2992795!4d114.1750781!16s%2Fg%2F11vd3ky32h",
+  "q": "Yung's Tangerine Peel Roast Goose 48 Cameron Road",
+  "c": "Cantonese roast goose",
+  "k": "rice with char siu (sweet pork), fried rice",
+  "h": "7:00–24:00",
+  "photos": [
+   {
+    "t": "img/yungs/0-t.jpg",
+    "f": "img/yungs/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/yungs/1-t.jpg",
+    "f": "img/yungs/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/yungs/2-t.jpg",
+    "f": "img/yungs/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/yungs/3-t.jpg",
+    "f": "img/yungs/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/yungs/4-t.jpg",
+    "f": "img/yungs/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/yungs/5-t.jpg",
+    "f": "img/yungs/5.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
+ },
+ {
+  "id": "fog",
+  "n": "Fog Antipasto Express",
+  "lat": 22.29937,
+  "lon": 114.1778,
+  "p": "HK$50–150",
+  "b": "",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop G35, G/F, Peninsula Centre, 67 Mody Rd, Tsim Sha Tsui East, Kowloon, Hong Kong",
+  "phone": "+852 2153 3686",
+  "rating": "4.5",
+  "reviews": "463",
+  "hours": [
+   "Monday11 AM–10:30 PM",
+   "Tuesday11 AM–10:30 PM",
+   "Wednesday11 AM–10:30 PM",
+   "Thursday11 AM–10:30 PM",
+   "Friday(Christmas)11 AM–10:30 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–10:30 PM Hours might differ",
+   "Sunday11 AM–10:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Fog+Antipasto+Express/@22.2993732,114.1778035,17z/data=!3m1!4b1!4m6!3m5!1s0x340400efa8b4aa35:0x3cc13715569509c0!8m2!3d22.2993732!4d114.1778035!16s%2Fg%2F11bc8dg03s",
+  "q": "Fog Antipasto Express Peninsula Centre",
+  "c": "Italian",
+  "k": "pizza, pasta with tomato sauce",
+  "h": "11:00–22:30",
+  "photos": [
+   {
+    "t": "img/fog/0-t.jpg",
+    "f": "img/fog/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/fog/1-t.jpg",
+    "f": "img/fog/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/fog/2-t.jpg",
+    "f": "img/fog/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/fog/3-t.jpg",
+    "f": "img/fog/3.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/fog/4-t.jpg",
+    "f": "img/fog/4.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
  },
  {
   "id": "flatiron",

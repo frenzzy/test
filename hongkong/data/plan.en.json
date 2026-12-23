@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22e",
+ "version": "2026-12-23b",
  "days": [
   {
    "id": "d24",
@@ -47,9 +47,9 @@
    "w": "Fri",
    "iso": "2026-12-25",
    "city": "hk",
-   "cover": "space",
-   "t": "Space, LEGO and the Christmas market",
-   "sum": "All day in Tsim Sha Tsui, then the Christmas village in West Kowloon in the evening.",
+   "cover": "science",
+   "t": "Space, science and the Christmas market",
+   "sum": "Two museums with lunch close by in Tsim Sha Tsui, then the Christmas village in West Kowloon in the evening.",
    "items": [
     {
      "t": "9:45",
@@ -59,22 +59,32 @@
     {
      "t": "10:30",
      "pid": "space",
-     "txt": "Space Museum: one show in the dome (Space Theatre, book ahead on URBTIX, English shows are marked with a star) and the exhibition halls, 1.5–2 hours"
+     "txt": "Space Museum: halls with models and buttons, 1–1.5 hours. The dome film is optional and you can buy tickets on site: it is a documentary, the next show is at 11:00, 43 minutes"
     },
     {
-     "t": "12:30",
-     "pid": "",
-     "txt": "Lunch: Pici or Flat Iron Burger nearby"
+     "t": "12:00",
+     "pid": "yungs",
+     "txt": "Lunch option 1: roast goose. About 10 minutes on foot from the Space Museum, then 6–8 to the Science Museum. For the child: rice with char siu or fried rice"
     },
     {
-     "t": "14:00",
+     "t": "12:00",
+     "pid": "fog",
+     "txt": "Lunch option 2: pizza and pasta. About 15 minutes on foot from the Space Museum, 4–5 minutes to the Science Museum"
+    },
+    {
+     "t": "13:30",
+     "pid": "science",
+     "txt": "Science Museum, 2–3 hours: dinosaurs, mirrors, Children's Gallery. HK$20 ticket on site, open until 21:00 on 25.12"
+    },
+    {
+     "t": "13:30",
      "pid": "k11",
-     "txt": "LEGOLAND Discovery Centre, 2–3 hours. Online ticket from HK$199"
+     "txt": "Or instead of the Science Museum: LEGOLAND, 2–3 hours. Buy a timed ticket ahead, HK$229 for 25.12, non-refundable"
     },
     {
      "t": "16:30",
      "pid": "avenue",
-     "txt": "Waterfront promenade and Avenue of Stars"
+     "txt": "Waterfront promenade and Avenue of Stars: about 15 minutes on foot from the Science Museum"
     },
     {
      "t": "17:30",
@@ -93,6 +103,8 @@
     }
    ],
    "food": [
+    "yungs",
+    "fog",
     "luigi",
     "tiantian",
     "thwwk",

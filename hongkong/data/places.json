@@ -125,11 +125,11 @@
   "price": [
    "Залы: HK$10, льготный HK$5, до 4 лет бесплатно.",
    "Space Theatre (купол): HK$40 / HK$30, льготные HK$20 / HK$15. Детей до 3 лет не пускают.",
-   "Билеты на сеансы — URBTIX или касса. В праздник раскупают, лучше заранее."
+   "Билеты на сеансы — URBTIX или касса на месте. На утро 23.12 на сеанс 25.12 в 11:00 было много свободных мест."
   ],
   "tips": [
    "25.12 — праздник: открыт 10:00–21:00. 24.12 — до 17:00. По вторникам выходной.",
-   "Сеансы в 10:30, 11:00, 12:30, 14:00, 15:30, 17:00, 18:30, 20:00. Сеансы со звёздочкой — на английском, на остальные дают наушники с английским.",
+   "25.12: 11:00 Wild Asia, 12:30 Explore 3D, 14:00 Shenzhou 13, дальше 15:30, 17:00, 18:30, 20:00. Дают наушники с английским.",
    "Сейчас идут Explore 3D (28 мин), Wild Asia (43 мин), Shenzhou 13 (28 мин)."
   ],
   "website": "https://hk.space.museum/",
@@ -186,7 +186,7 @@
   "kind": "sight",
   "short": "LEGOLAND",
   "price": [
-   "Онлайн от HK$199 (до 17–18% скидки при покупке заранее), с VR — HK$239.",
+   "На 25.12 онлайн HK$229 с человека (проверено 23.12). Билеты без возврата и обмена.",
    "В кассе дороже. На Klook и Trip.com обычно не дешевле официального сайта."
   ],
   "tips": [
@@ -243,6 +243,62 @@
    }
   ],
   "q": "LEGOLAND Discovery Centre Hong Kong K11 MUSEA"
+ },
+ {
+  "id": "science",
+  "zh": "香港科學館",
+  "lat": 22.30101,
+  "lon": 114.17766,
+  "city": "hk",
+  "kind": "sight",
+  "website": "https://hk.science.museum/",
+  "address": "2 Science Museum Rd, Tsim Sha Tsui East, Kowloon, Hong Kong",
+  "phone": "+852 2732 3232",
+  "rating": "4.4",
+  "reviews": "3,710",
+  "gmaps": "https://www.google.com/maps/place/Hong+Kong+Science+Museum/@22.3010111,114.177655,17z/data=!3m1!4b1!4m6!3m5!1s0x340401dcec5e6d53:0xeebfa2619aacac8d!8m2!3d22.3010111!4d114.177655!16zL20vMDUxd2Yw",
+  "q": "Hong Kong Science Museum",
+  "n": "Музей науки",
+  "short": "Музей науки",
+  "note": "Большой интерактивный музей: динозавры, зеркала, звук и свет, почти всё можно трогать. В Цимшацуе Восточном.",
+  "price": [
+   "Постоянная выставка: HK$20, школьникам и студентам бесплатно по документу, до 4 лет бесплатно.",
+   "С выставкой Meet the Ocean (световое шоу про океан, до 14.04.2027): HK$50, вход в музей уже включён.",
+   "Купить можно в кассе и автоматах на месте или на URBTIX, за 7 дней."
+  ],
+  "tips": [
+   "25.12 — праздник: 10:00–21:00, касса до 20:00. 24.12 закрыт. По четвергам выходной.",
+   "Energy Machine (большая установка с шарами) закрыта на ремонт, объявление от 21.12.2026.",
+   "Есть детская галерея Children's Gallery."
+  ],
+  "hours": [
+   "Monday10 AM–7 PM",
+   "Tuesday10 AM–7 PM",
+   "Wednesday10 AM–7 PM",
+   "ThursdayClosed (кроме праздников)",
+   "Friday(Christmas)10 AM–9 PM (официально, праздник)",
+   "Saturday(Boxing Day)10 AM–9 PM",
+   "Sunday10 AM–9 PM"
+  ],
+  "dur": "2–3 ч",
+  "kids": "Хорошо для 6 лет: кнопки, зеркала, большой двигающийся динозавр, детская галерея.",
+  "photos": [
+   {
+    "t": "img/science/0-t.jpg",
+    "f": "img/science/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/science/1-t.jpg",
+    "f": "img/science/1.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/science/2-t.jpg",
+    "f": "img/science/2.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
  },
  {
   "id": "avenue",
@@ -2904,6 +2960,123 @@
    }
   ],
   "q": "Luigi's Italian American Elements"
+ },
+ {
+  "id": "yungs",
+  "n": "Yung’s Tangerine Peel Roast Goose",
+  "zh": "榕哥陳皮燒鵝",
+  "lat": 22.29928,
+  "lon": 114.17508,
+  "p": "HK$60–150",
+  "b": "",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop B, G/F, 48 Cameron Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "website": "https://yungsgoose.com",
+  "phone": "+852 2338 6926",
+  "rating": "4.2",
+  "reviews": "764",
+  "hours": [
+   "Monday7 AM–12 AM",
+   "Tuesday7 AM–12 AM",
+   "Wednesday7 AM–12 AM",
+   "Thursday7 AM–12 AM",
+   "Friday(Christmas)7 AM–12 AM Hours might differ",
+   "Saturday(Boxing Day)7 AM–12 AM Hours might differ",
+   "Sunday7 AM–12 AM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Yung%E2%80%99s+Tangerine+Peel+Roast+Goose/@22.2992795,114.1750781,17z/data=!3m1!4b1!4m6!3m5!1s0x340401e5309bfacb:0x52425407e4b5a32e!8m2!3d22.2992795!4d114.1750781!16s%2Fg%2F11vd3ky32h",
+  "q": "Yung's Tangerine Peel Roast Goose 48 Cameron Road",
+  "c": "Кантонский гусь",
+  "k": "рис с чар-сиу (сладкая свинина), жареный рис",
+  "h": "7:00–24:00",
+  "photos": [
+   {
+    "t": "img/yungs/0-t.jpg",
+    "f": "img/yungs/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/yungs/1-t.jpg",
+    "f": "img/yungs/1.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/yungs/2-t.jpg",
+    "f": "img/yungs/2.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/yungs/3-t.jpg",
+    "f": "img/yungs/3.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/yungs/4-t.jpg",
+    "f": "img/yungs/4.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/yungs/5-t.jpg",
+    "f": "img/yungs/5.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
+ },
+ {
+  "id": "fog",
+  "n": "Fog Antipasto Express",
+  "lat": 22.29937,
+  "lon": 114.1778,
+  "p": "HK$50–150",
+  "b": "",
+  "city": "hk",
+  "kind": "food",
+  "address": "Shop G35, G/F, Peninsula Centre, 67 Mody Rd, Tsim Sha Tsui East, Kowloon, Hong Kong",
+  "phone": "+852 2153 3686",
+  "rating": "4.5",
+  "reviews": "463",
+  "hours": [
+   "Monday11 AM–10:30 PM",
+   "Tuesday11 AM–10:30 PM",
+   "Wednesday11 AM–10:30 PM",
+   "Thursday11 AM–10:30 PM",
+   "Friday(Christmas)11 AM–10:30 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–10:30 PM Hours might differ",
+   "Sunday11 AM–10:30 PM"
+  ],
+  "gmaps": "https://www.google.com/maps/place/Fog+Antipasto+Express/@22.2993732,114.1778035,17z/data=!3m1!4b1!4m6!3m5!1s0x340400efa8b4aa35:0x3cc13715569509c0!8m2!3d22.2993732!4d114.1778035!16s%2Fg%2F11bc8dg03s",
+  "q": "Fog Antipasto Express Peninsula Centre",
+  "c": "Итальянская",
+  "k": "пицца, паста с томатным соусом",
+  "h": "11:00–22:30",
+  "photos": [
+   {
+    "t": "img/fog/0-t.jpg",
+    "f": "img/fog/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/fog/1-t.jpg",
+    "f": "img/fog/1.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/fog/2-t.jpg",
+    "f": "img/fog/2.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/fog/3-t.jpg",
+    "f": "img/fog/3.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/fog/4-t.jpg",
+    "f": "img/fog/4.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
  },
  {
   "id": "flatiron",
