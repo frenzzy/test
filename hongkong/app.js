@@ -75,6 +75,20 @@ function hoursFor(p, d){
   if (!line) return '';
   return to24(line.slice(wd.length).replace(/^\(([^)]*)\)/, '').replace('Hours might differ', '').trim());
 }
+// ---------- tickets: where to buy or book; places missing here are free, need no ticket or are paid on the spot ----------
+const BUY = {
+  space: [['URBTIX', 'https://www.urbtix.hk/event-detail/15993/']],
+  k11: [['LEGOLAND', 'https://me-ldchk-lg.as.tickets.legolanddiscoverycentre.com/packageList/keyword/LDCHK_SingleTickets_EN?l=en-hk']],
+  peaktram: [['Klook', 'https://www.klook.com/activity/765-peak-tram-sky-terrace-hongkong/']],
+  peak: [['Klook', 'https://www.klook.com/activity/765-peak-tram-sky-terrace-hongkong/']],
+  ocean: [['Klook', 'https://www.klook.com/activity/23-ocean-park-hong-kong-hong-kong/']],
+  disney: [['Disneyland', 'https://www.hongkongdisneyland.com/book/general-tickets/']],
+  splendid: [['Trip.com', 'https://www.trip.com/travel-guide/attraction/shenzhen/splendid-china-and-folk-culture-villages-75867'], ['Klook', 'https://www.klook.com/activity/9338-splendid-china-folk-village-ticket-guangdong/']],
+  octharbour: [['Nickelodeon, Klook', 'https://www.klook.com/activity/230966-shen-zhen-nick-playtime/']],
+  wow: [['Klook', 'https://www.klook.com/activity/9352-window-of-the-world-ticket-guangdong/']],
+  luigi: [['Bistrochat', 'https://book.bistrochat.com/luigis', 'table']]
+};
+const buyLinks = id => (BUY[id] || []).map(([s, u, k]) => `<a class="btn sm buy" href="${esc(u)}" target="_blank" rel="noopener">${k === 'table' ? T.book_table : T.buy} · ${esc(s)}</a>`).join('');
 function gmLink(p){ return p.gmaps || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.q || short(p))}`; }
 function mapLinks(p){
   let h = `<a class="btn sm" href="${esc(gmLink(p))}" target="_blank" rel="noopener">Google Maps</a>`;
@@ -190,7 +204,7 @@ function stepHtml(it, idx, d){
       <button class="btn sm" type="button" data-act="del">${T.del}</button>
       <textarea data-f="txt" aria-label="${T.descr}">${esc(it.txt)}</textarea></div>`;
   }
-  return `<li class="step" style="--c:${col(d.city)};--ci:${ink(d.city)}"><div class="tm">${esc(it.t)}</div><div>${place}${it.txt ? `<div class="txt">${esc(it.txt)}</div>` : ''}${edit}</div></li>`;
+  return `<li class="step" style="--c:${col(d.city)};--ci:${ink(d.city)}"><div class="tm">${esc(it.t)}</div><div>${place}${p && BUY[p.id] ? `<div class="links buys">${buyLinks(p.id)}</div>` : ''}${it.txt ? `<div class="txt">${esc(it.txt)}</div>` : ''}${edit}</div></li>`;
 }
 function foodHtml(id){
   const f = P[id]; if (!f) return '';
@@ -317,7 +331,7 @@ function openPlace(id){
    ${hrs}
    ${sec(T.address_h, p.address)}
    ${p.city === 'sz' ? `<p class="m" style="margin:0 0 8px">${T.china_note}</p>` : ''}
-   <div class="links">${mapLinks(p)}${p.website ? `<a class="btn sm" href="${esc(p.website)}" target="_blank" rel="noopener">${T.site}</a>` : ''}${p.social ? `<a class="btn sm" href="${esc(p.social)}" target="_blank" rel="noopener">${T.social}</a>` : ''}${p.phone ? `<a class="btn sm" href="tel:${esc(p.phone.replace(/\s/g, ''))}">${esc(p.phone)}</a>` : ''}</div>
+   <div class="links">${buyLinks(p.id)}${mapLinks(p)}${p.website ? `<a class="btn sm" href="${esc(p.website)}" target="_blank" rel="noopener">${T.site}</a>` : ''}${p.social ? `<a class="btn sm" href="${esc(p.social)}" target="_blank" rel="noopener">${T.social}</a>` : ''}${p.phone ? `<a class="btn sm" href="tel:${esc(p.phone.replace(/\s/g, ''))}">${esc(p.phone)}</a>` : ''}</div>
    ${p.photos?.length ? `<p class="m" style="margin-top:12px">${T.photos_src}${esc([...new Set(p.photos.map(x => x.src))].join(', '))}</p>` : ''}
   </div>`;
   if (!$('#sheet').open) $('#sheet').showModal();

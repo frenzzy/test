@@ -44,7 +44,7 @@ window.I18N = {
   reset_q: 'Restore the original plan? Your changes in this browser will be lost.', reset_done: 'Original plan restored',
   photo: 'Photo', hours_h: 'Opening hours (Google Maps)', there: 'What they have', price: 'Price: ', hours: 'Hours: ',
   reviews: 'reviews', in_plan: 'In the plan: ', kids_h: 'For kids', tickets_h: 'Tickets and prices', tips_h: 'Tips', address_h: 'Address',
-  site: 'Website', social: 'Social', photos_src: 'Photos: ', prev: 'Previous', next: 'Next',
+  site: 'Website', buy: 'Buy ticket', book_table: 'Book a table', social: 'Social', photos_src: 'Photos: ', prev: 'Previous', next: 'Next',
   copied: 'Copied: ', copy_fail: 'Could not copy', copy_zh: 'Copy 中文',
   opened: 'Opened a plan from a link — it is saved in this browser', link_fail: 'Could not read the plan from the link',
   load_fail: 'Could not load the data: {e}. Reload the page.'
@@ -92,7 +92,7 @@ window.I18N = {
   reset_q: 'Вернуть исходный план? Ваши изменения в этом браузере пропадут.', reset_done: 'Исходный план восстановлен',
   photo: 'Фото', hours_h: 'Часы работы (Google Maps)', there: 'Что там есть', price: 'Цена: ', hours: 'Часы: ',
   reviews: 'отзывов', in_plan: 'В плане: ', kids_h: 'Детям', tickets_h: 'Билеты и цены', tips_h: 'Советы', address_h: 'Адрес',
-  site: 'Сайт', social: 'Соцсети', photos_src: 'Фото: ', prev: 'Предыдущее', next: 'Следующее',
+  site: 'Сайт', buy: 'Купить билет', book_table: 'Забронировать стол', social: 'Соцсети', photos_src: 'Фото: ', prev: 'Предыдущее', next: 'Следующее',
   copied: 'Скопировано: ', copy_fail: 'Не удалось скопировать', copy_zh: 'Копировать 中文',
   opened: 'Открыт план из ссылки — он сохранён в этом браузере', link_fail: 'Не удалось прочитать план из ссылки',
   load_fail: 'Не удалось загрузить данные: {e}. Обновите страницу.'
@@ -140,7 +140,7 @@ window.I18N = {
   reset_q: 'Khôi phục kế hoạch gốc? Các thay đổi của bạn trong trình duyệt này sẽ mất.', reset_done: 'Đã khôi phục kế hoạch gốc',
   photo: 'Ảnh', hours_h: 'Giờ mở cửa (Google Maps)', there: 'Có món gì', price: 'Giá: ', hours: 'Giờ mở cửa: ',
   reviews: 'đánh giá', in_plan: 'Trong kế hoạch: ', kids_h: 'Cho trẻ em', tickets_h: 'Vé và giá', tips_h: 'Lời khuyên', address_h: 'Địa chỉ',
-  site: 'Trang web', social: 'Mạng xã hội', photos_src: 'Ảnh: ', prev: 'Trước', next: 'Tiếp',
+  site: 'Trang web', buy: 'Mua vé', book_table: 'Đặt bàn', social: 'Mạng xã hội', photos_src: 'Ảnh: ', prev: 'Trước', next: 'Tiếp',
   copied: 'Đã sao chép: ', copy_fail: 'Không sao chép được', copy_zh: 'Sao chép 中文',
   opened: 'Đã mở kế hoạch từ liên kết — đã lưu trong trình duyệt này', link_fail: 'Không đọc được kế hoạch từ liên kết',
   load_fail: 'Không tải được dữ liệu: {e}. Hãy tải lại trang.'
@@ -154,7 +154,7 @@ window.pickLang = function(){
   const nav = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en']).map(x => String(x).toLowerCase().split('-')[0]);
   return ok(q) || ok(s) || nav.map(ok).find(Boolean) || 'en';
 };
-window.HK_V = '2026-12-22f';
+window.HK_V = '2026-12-23a';
 document.documentElement.lang = window.pickLang();
 // Static page text; called right after the markup so other languages don't flash English.
 window.applyStatic = function(){
