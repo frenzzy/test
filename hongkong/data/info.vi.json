@@ -49,9 +49,9 @@
   {
    "h": "Thời tiết và đồ cần mang",
    "li": [
-    "Theo dự báo ngày 22.12: 24.12 trời ấm, 25.12 có không khí lạnh tràn về, lạnh nhất là 26 và 27.12 (10–16 °C), đến 29.12 ấm trở lại.",
-    "Thâm Quyến 30.12–02.01: ban ngày 20–22 °C, ban đêm 11–15 °C. Dự báo xa như vậy vẫn có thể thay đổi.",
-    "Ngày 26.12 trên đỉnh Peak lạnh hơn dưới phố 3–4 °C và gió mạnh: mang áo khoác ấm, mũ và găng tay, nhất là cho trẻ em. Đi phà buổi tối cũng nhiều gió.",
+    "Theo dự báo tối 25.12: 26.12 — 11–14 °C và gió mạnh, 27.12 — 9–15 °C, 28.12 — 12–17 °C, 29.12 — 16–21 °C.",
+    "Ở Thâm Quyến 30–31.12: ban ngày 24–25 °C, ban đêm khoảng 15 °C. Đêm 01.01 lạnh xuống 7 °C, ngày 02.01 là 5–15 °C. Dự báo xa như vậy vẫn có thể thay đổi.",
+    "Ngày 28.12 trên đỉnh Peak lạnh hơn dưới phố 3–4 °C: mang áo khoác ấm, mũ và găng tay, nhất là cho trẻ em. Ngày 26.12 gió lạnh ở ven biển và trên phà.",
     "Mặc nhiều lớp: áo thun, áo len hoặc áo nỉ, áo khoác chắn gió. Quần dài, giày kín thoải mái, một chiếc ô nhỏ.",
     "Nhiệt độ của từng ngày tự cập nhật: Hồng Kông theo Đài Thiên văn Hồng Kông, Thâm Quyến theo Open-Meteo."
    ]
@@ -138,18 +138,13 @@
   },
   {
    "id": "peak",
-   "when": "ngay bây giờ",
-   "txt": "Peak Tram + Sky Terrace ngày 26.12 (combo HK$182 / trẻ em HK$118) — online hoặc trên Klook, có mặt ở ga tàu lúc 9:00"
+   "when": "trước 28.12",
+   "txt": "Peak Tram + Sky Terrace ngày 28.12 (combo HK$182 / trẻ em HK$118) — online hoặc trên Klook, có mặt ở ga tàu lúc 9:30"
   },
   {
    "id": "tickets",
    "when": "ngay bây giờ",
-   "txt": "Ocean Park ngày 27.12 (Klook). LEGOLAND chỉ khi chọn đi: trang chính thức, HK$229 cho ngày 25.12, không hoàn tiền"
-  },
-  {
-   "id": "space",
-   "when": "tùy thích",
-   "txt": "Phim mái vòm ở Bảo tàng Vũ trụ ngày 25.12: URBTIX hoặc quầy vé tại chỗ"
+   "txt": "Ocean Park ngày 27.12 (Klook)"
   },
   {
    "id": "esim",
@@ -165,11 +160,6 @@
    "id": "pack",
    "when": "trước 24.12",
    "txt": "Chuẩn bị đồ ấm: áo khoác, áo len, mũ và găng tay cho từng người (26–27.12 trời 10–16 °C và có gió)"
-  },
-  {
-   "id": "dinner25",
-   "when": "trước 24.12",
-   "txt": "Đặt bàn ăn tối 25.12 lúc 17:30 ở Luigi's (Elements) — book.bistrochat.com/luigis hoặc +852 2736 4887, bàn trong nhà"
   },
   {
    "id": "nye",

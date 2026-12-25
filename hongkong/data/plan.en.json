@@ -1,5 +1,5 @@
 {
- "version": "2026-12-23b",
+ "version": "2026-12-25a",
  "days": [
   {
    "id": "d24",
@@ -47,74 +47,24 @@
    "w": "Fri",
    "iso": "2026-12-25",
    "city": "hk",
-   "cover": "science",
-   "t": "Space, science and the Christmas market",
-   "sum": "Two museums with lunch close by in Tsim Sha Tsui, then the Christmas village in West Kowloon in the evening.",
+   "cover": "space",
+   "t": "Space and LEGO",
+   "sum": "We visited the Space Museum and the LEGO centre in Tsim Sha Tsui.",
    "items": [
     {
-     "t": "9:45",
-     "pid": "dorsett",
-     "txt": "A calm morning after the late arrival. At Tai Wo Hau station, buy the child a children's Octopus (the airport only sells adult tourist cards). Metro to Tsim Sha Tsui with no changes, about 25 minutes"
-    },
-    {
-     "t": "10:30",
+     "t": "✓",
      "pid": "space",
-     "txt": "Space Museum: halls with models and buttons, 1–1.5 hours. The dome film is optional and you can buy tickets on site: it is a documentary, the next show is at 11:00, 43 minutes"
+     "txt": "Space Museum — visited"
     },
     {
-     "t": "12:00",
-     "pid": "yungs",
-     "txt": "Lunch option 1: roast goose. About 10 minutes on foot from the Space Museum, then 6–8 to the Science Museum. For the child: rice with char siu or fried rice"
-    },
-    {
-     "t": "12:00",
-     "pid": "fog",
-     "txt": "Lunch option 2: pizza and pasta. About 15 minutes on foot from the Space Museum, 4–5 minutes to the Science Museum"
-    },
-    {
-     "t": "13:30",
-     "pid": "science",
-     "txt": "Science Museum, 2–3 hours: dinosaurs, mirrors, Children's Gallery. HK$20 ticket on site, open until 21:00 on 25.12"
-    },
-    {
-     "t": "13:30",
+     "t": "✓",
      "pid": "k11",
-     "txt": "Or instead of the Science Museum: LEGOLAND, 2–3 hours. Buy a timed ticket ahead, HK$229 for 25.12, non-refundable"
-    },
-    {
-     "t": "16:30",
-     "pid": "avenue",
-     "txt": "Waterfront promenade and Avenue of Stars: about 15 minutes on foot from the Science Museum"
-    },
-    {
-     "t": "17:30",
-     "pid": "",
-     "txt": "Dinner at Elements (book by 24.12, see the to-do list): Luigi's (table inside, not on the roof) or Tian Tian. To Elements: taxi 10 minutes (~HK$40–50) or metro East Tsim Sha Tsui → Austin and an 8-minute walk"
-    },
-    {
-     "t": "19:00",
-     "pid": "westk",
-     "txt": "WestK Christmas at Art Park: 12 m tree, market, performances, free entry, open until 01:00 on 25.12"
-    },
-    {
-     "t": "20:30",
-     "pid": "dorsett",
-     "txt": "Home by metro: from Kowloon station take the Tung Chung line to Lai King, then the Tsuen Wan line to Tai Wo Hau, about 20 minutes. Taxis at Elements have a queue on the holiday"
+     "txt": "LEGO centre at K11 MUSEA — visited"
     }
    ],
-   "food": [
-    "yungs",
-    "fog",
-    "luigi",
-    "tiantian",
-    "thwwk",
-    "shakeel",
-    "flatiron",
-    "picitst",
-    "cheese"
-   ],
-   "tip": "25 and 26 December are public holidays in Hong Kong. Book dinner ahead or arrive before 18:00.",
-   "rain": "The day is mostly indoors anyway: instead of the waterfront, go to K11 MUSEA and Harbour City."
+   "food": [],
+   "tip": "",
+   "rain": ""
   },
   {
    "id": "d26",
@@ -122,65 +72,61 @@
    "w": "Sat",
    "iso": "2026-12-26",
    "city": "hk",
-   "cover": "peak",
-   "t": "The Peak, SoHo and an evening ferry",
-   "sum": "Peak Tram in the morning, the Peak and lunch at the top, SoHo and the escalator, then the ferry with the lights in the evening.",
+   "cover": "science",
+   "t": "Science Museum and the harbour",
+   "sum": "A cold, windy day: the morning in the museum, a short walk by the water in the warmest hours, the evening indoors at Harbour City.",
    "items": [
     {
-     "t": "8:15",
+     "t": "10:00",
      "pid": "dorsett",
-     "txt": "Metro to Central (no changes, about 30 minutes), exit J2, then a 10–15 minute walk to Garden Road"
+     "txt": "Metro to Tsim Sha Tsui with no changes, about 25 minutes, then about 15 minutes on foot. In the morning wind it feels like about 3 °C: hats, gloves, windproof jackets"
     },
     {
-     "t": "9:00",
-     "pid": "peaktram",
-     "txt": "Peak Tram at 9:00–9:15, while the boarding queue is short. Buy the Sky Terrace combo online in advance"
+     "t": "10:45",
+     "pid": "science",
+     "txt": "Science Museum, 2–3 hours: dinosaurs, mirrors, Children's Gallery. HK$20 ticket on site, open 10:00–21:00, box office until 20:00"
     },
     {
-     "t": "9:30",
-     "pid": "peak",
-     "txt": "Sky Terrace 428 and the loop walk around the Peak"
+     "t": "13:15",
+     "pid": "fog",
+     "txt": "Lunch option 1: pizza and pasta, 4–5 minutes on foot from the museum"
     },
     {
-     "t": "11:30",
-     "pid": "",
-     "txt": "Lunch at the top: Shake Shack (from 9:30) or Peak Pizza (from 11:00). If you want Bubba Gump (opens at 12:00), go down at 13:30 instead"
+     "t": "13:15",
+     "pid": "yungs",
+     "txt": "Lunch option 2: roast goose, 6–8 minutes on foot from the museum. For the child: rice with char siu"
     },
     {
-     "t": "12:45",
-     "pid": "",
-     "txt": "Go down (or at 13:30 after Bubba Gump) by bus 15 or green minibus 1 — about 30–40 minutes, no tram queue"
+     "t": "14:30",
+     "pid": "avenue",
+     "txt": "Waterfront promenade and Avenue of Stars, 30–40 minutes: the warmest time of the day, about 14 °C. If you get cold, warm up in K11 MUSEA right on the promenade"
     },
     {
-     "t": "14:15",
-     "pid": "escalator",
-     "txt": "Mid-Levels Escalator up to SoHo, afternoon snack, then walk down the stairs"
-    },
-    {
-     "t": "17:15",
+     "t": "15:30",
      "pid": "starferry",
-     "txt": "Star Ferry from Central to Tsim Sha Tsui — golden hour before sunset (sunset about 17:45), upper deck, 10 minutes across"
+     "txt": "Optional: Star Ferry to Central and back, 10 minutes each way. In the cold, sit inside the cabin rather than by the rail"
+    },
+    {
+     "t": "16:30",
+     "pid": "",
+     "txt": "Harbour City next to the ferry pier: Christmas decorations at Ocean Terminal (until 03.01), shops, warm. Early dinner there: Flat Iron Burger or The Cheesecake Factory"
     },
     {
      "t": "17:45",
      "pid": "",
-     "txt": "Dinner in Tsim Sha Tsui, then home by metro from Tsim Sha Tsui to Tai Wo Hau with no changes"
+     "txt": "Sunset and harbour lights, 10 minutes by the pier. Home by metro from Tsim Sha Tsui to Tai Wo Hau with no changes"
     }
    ],
    "food": [
-    "shakepeak",
-    "peakpizza",
-    "bubba",
-    "falcone",
-    "pizzaproj",
-    "thwcen",
-    "pici",
-    "picitst",
+    "fog",
+    "yungs",
     "flatiron",
+    "cheese",
+    "picitst",
     "shakeaos"
    ],
-   "tip": "Come back from the Peak by bus 15: the tram down also has a queue on the holiday (there is a Queue Easy electronic queue). It is windy on the ferry in the evening, so bring jackets.",
-   "rain": "In fog or rain the Peak is pointless: make 26.12 a calm indoor day (Hong Kong Science Museum in TST East) and move the Peak to 28.12."
+   "tip": "The Peak has moved to 28.12: on 26.12 winds on high ground may reach gale force. If you haven't been to WestK Christmas yet, it is open until 01:00 on 26.12, but it is outdoors, about 10 °C and windy in the evening.",
+   "rain": "Instead of the promenade and the ferry: K11 MUSEA and Harbour City."
   },
   {
    "id": "d27",
@@ -225,7 +171,7 @@
     "nplus",
     "chefscuts"
    ],
-   "tip": "Tickets: adult HK$538, child HK$269, usually HK$20–60 cheaper on Klook. Check the 27.12 opening hours the day before in the Daily Schedule on the park's website (in December 2025 it was 10:00–19:00).",
+   "tip": "Tickets: adult HK$538, child HK$269, usually HK$20–60 cheaper on Klook. Check the 27.12 opening hours the day before in the Daily Schedule on the park's website (in December 2025 it was 10:00–19:00). Forecast for 27.12: sunny, 9–15 °C, windy in the morning. Wind may stop the cable car — then take the Ocean Express up.",
    "rain": "Ocean Park in the rain: Grand Aquarium, pandas and penguins are indoors. The cable car may be stopped, so go up on the Ocean Express train."
   },
   {
@@ -234,46 +180,65 @@
    "w": "Mon",
    "iso": "2026-12-28",
    "city": "hk",
-   "cover": "braemar",
-   "t": "A calm day before the birthday",
-   "sum": "A slow morning, a short walk to the Braemar Hill viewpoint and a ride on the Ding Ding tram.",
+   "cover": "peak",
+   "t": "The Peak and the Ding Ding tram",
+   "sum": "A sunny morning on the Peak, lunch at the top, down by bus and a Ding Ding tram ride. Home by evening — Disneyland is tomorrow.",
    "items": [
     {
-     "t": "morning",
+     "t": "8:45",
      "pid": "dorsett",
-     "txt": "Sleep in. The hotel has a kids' room and a 24/7 laundry"
+     "txt": "Metro to Central (no changes, about 30 minutes), exit J2, then a 10–15 minute walk to Garden Road"
     },
     {
-     "t": "11:00",
-     "pid": "braemar",
-     "txt": "Leave about 9:45: metro to Tin Hau (change at Admiralty), then green minibus 49M to the last stop and 10–15 minutes on the trail; at the viewpoint about 11:00. Slippery rocks at the end — hold the child's hand"
+     "t": "9:30",
+     "pid": "peaktram",
+     "txt": "Peak Tram while the boarding queue is short. Buy the Sky Terrace combo online in advance"
     },
     {
-     "t": "12:45",
+     "t": "10:00",
+     "pid": "peak",
+     "txt": "Sky Terrace 428 and the loop walk around the Peak. Morning is better: clouds are forecast later"
+    },
+    {
+     "t": "11:45",
      "pid": "",
-     "txt": "Go down by green minibus 25 straight to Causeway Bay. Lunch: Paradise Dynasty (xiaolongbao, noodles) or Pici"
+     "txt": "Lunch at the top: Shake Shack, Peak Pizza or Bubba Gump (from 12:00)"
+    },
+    {
+     "t": "13:00",
+     "pid": "",
+     "txt": "Down by bus 15 or green minibus 1 to Central, about 30–40 minutes"
     },
     {
      "t": "14:00",
      "pid": "dingding",
-     "txt": "Ding Ding tram from Causeway Bay to Central, about 30–40 minutes. Upper deck, front row. HK$3.3 adult, HK$1.6 child"
+     "txt": "Ding Ding tram through Central, 20–30 minutes. Upper deck, front row. HK$3.3 adult, HK$1.6 child"
     },
     {
-     "t": "15:00",
+     "t": "14:45",
+     "pid": "escalator",
+     "txt": "Optional, if you still have energy: Mid-Levels Escalator and an afternoon snack in SoHo"
+    },
+    {
+     "t": "15:30",
      "pid": "dorsett",
      "txt": "Metro home from Central. Early dinner near the hotel: Shake Shack at Metroplaza (hotel shuttle). Disney prep: link the tickets and DPA in the app, check the park hours"
     }
    ],
    "food": [
-    "paradise",
-    "picicwb",
+    "shakepeak",
+    "peakpizza",
+    "bubba",
+    "falcone",
+    "pizzaproj",
     "thwcen",
+    "pici",
     "shakeifc",
     "shakemp",
     "feather"
    ],
-   "tip": "If you don't feel like walking: the Goldfish Market in Mong Kok (roughly 10:00–20:00) and the Flower Market next to it.",
-   "rain": "Hong Kong Science Museum (open on Monday). The Goldfish Market and Braemar Hill are no good in the rain."
+   "tip": "The Peak is 3–4 °C colder than the city (12–17 °C below): jackets and hats. For a calmer day, swap the Peak for the Braemar Hill viewpoint: metro to Tin Hau, minibus 49M and 10–15 minutes on the trail.",
+   "rain": "In fog or rain the Peak is pointless: have a calm indoor day at the malls near the hotel."
   },
   {
    "id": "d29",

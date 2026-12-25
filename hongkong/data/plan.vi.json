@@ -1,5 +1,5 @@
 {
- "version": "2026-12-23b",
+ "version": "2026-12-25a",
  "days": [
   {
    "id": "d24",
@@ -47,74 +47,24 @@
    "w": "T6",
    "iso": "2026-12-25",
    "city": "hk",
-   "cover": "science",
-   "t": "Vũ trụ, khoa học và hội chợ Giáng sinh",
-   "sum": "Hai bảo tàng và bữa trưa gần đó ở Tsim Sha Tsui, tối đến làng Giáng sinh ở West Kowloon.",
+   "cover": "space",
+   "t": "Vũ trụ và LEGO",
+   "sum": "Đã đi Bảo tàng Vũ trụ và trung tâm LEGO ở Tsim Sha Tsui.",
    "items": [
     {
-     "t": "9:45",
-     "pid": "dorsett",
-     "txt": "Buổi sáng thong thả sau chuyến bay muộn. Ở ga Tai Wo Hau mua thẻ Octopus trẻ em cho bé (sân bay chỉ bán thẻ du lịch người lớn). Tàu điện ngầm đến Tsim Sha Tsui không phải đổi tuyến, khoảng 25 phút"
-    },
-    {
-     "t": "10:30",
+     "t": "✓",
      "pid": "space",
-     "txt": "Bảo tàng Vũ trụ: các phòng có mô hình và nút bấm, 1–1,5 giờ. Phim ở mái vòm thì tùy thích, mua vé tại chỗ được: đây là phim tài liệu, suất gần nhất lúc 11:00, 43 phút"
+     "txt": "Bảo tàng Vũ trụ — đã đi"
     },
     {
-     "t": "12:00",
-     "pid": "yungs",
-     "txt": "Bữa trưa, lựa chọn 1: ngỗng quay. Cách Bảo tàng Vũ trụ khoảng 10 phút đi bộ, rồi 6–8 phút đến Bảo tàng Khoa học. Cho bé: cơm xá xíu hoặc cơm chiên"
-    },
-    {
-     "t": "12:00",
-     "pid": "fog",
-     "txt": "Bữa trưa, lựa chọn 2: pizza và mì Ý. Cách Bảo tàng Vũ trụ khoảng 15 phút đi bộ, đến Bảo tàng Khoa học 4–5 phút"
-    },
-    {
-     "t": "13:30",
-     "pid": "science",
-     "txt": "Bảo tàng Khoa học, 2–3 giờ: khủng long, gương, khu thiếu nhi. Vé HK$20 mua tại chỗ, 25.12 mở đến 21:00"
-    },
-    {
-     "t": "13:30",
+     "t": "✓",
      "pid": "k11",
-     "txt": "Hoặc thay cho Bảo tàng Khoa học: LEGOLAND, 2–3 giờ. Mua trước vé theo giờ, HK$229 cho ngày 25.12, không hoàn tiền"
-    },
-    {
-     "t": "16:30",
-     "pid": "avenue",
-     "txt": "Đi dạo bờ vịnh và Đại lộ Ngôi sao: cách Bảo tàng Khoa học khoảng 15 phút đi bộ"
-    },
-    {
-     "t": "17:30",
-     "pid": "",
-     "txt": "Ăn tối ở Elements (đặt bàn trước 24.12, xem danh sách việc cần làm): Luigi's (bàn trong nhà, không ngồi sân thượng) hoặc Tian Tian. Đến Elements đi taxi 10 phút (~HK$40–50) hoặc tàu East Tsim Sha Tsui → Austin rồi đi bộ 8 phút"
-    },
-    {
-     "t": "19:00",
-     "pid": "westk",
-     "txt": "WestK Christmas ở Art Park: cây thông 12 m, hội chợ, biểu diễn, vào cổng miễn phí, ngày 25.12 mở đến 01:00"
-    },
-    {
-     "t": "20:30",
-     "pid": "dorsett",
-     "txt": "Về bằng tàu điện ngầm: từ ga Kowloon đi tuyến Tung Chung đến Lai King, đổi sang Tsuen Wan line đến Tai Wo Hau, khoảng 20 phút. Taxi ở Elements ngày lễ phải xếp hàng"
+     "txt": "Trung tâm LEGO ở K11 MUSEA — đã đi"
     }
    ],
-   "food": [
-    "yungs",
-    "fog",
-    "luigi",
-    "tiantian",
-    "thwwk",
-    "shakeel",
-    "flatiron",
-    "picitst",
-    "cheese"
-   ],
-   "tip": "Ngày 25 và 26 tháng 12 ở Hồng Kông là ngày nghỉ lễ. Nên đặt bàn ăn tối trước hoặc đến trước 18:00.",
-   "rain": "Cả ngày gần như trong nhà: thay cho bờ vịnh thì đi K11 MUSEA và Harbour City."
+   "food": [],
+   "tip": "",
+   "rain": ""
   },
   {
    "id": "d26",
@@ -122,65 +72,61 @@
    "w": "T7",
    "iso": "2026-12-26",
    "city": "hk",
-   "cover": "peak",
-   "t": "Đỉnh Peak, SoHo và phà buổi tối",
-   "sum": "Sáng đi Peak Tram, lên Peak và ăn trưa trên đó, rồi SoHo và thang cuốn, tối đi phà ngắm đèn.",
+   "cover": "science",
+   "t": "Bảo tàng Khoa học và bến cảng",
+   "sum": "Ngày lạnh và nhiều gió: buổi sáng ở bảo tàng, đi dạo ngắn ven biển vào lúc ấm nhất, buổi tối trong nhà ở Harbour City.",
    "items": [
     {
-     "t": "8:15",
+     "t": "10:00",
      "pid": "dorsett",
-     "txt": "Tàu điện ngầm đến Central (không đổi tuyến, khoảng 30 phút), cửa J2, rồi đi bộ 10–15 phút đến Garden Road"
+     "txt": "Tàu điện ngầm đến Tsim Sha Tsui không đổi tuyến, khoảng 25 phút, rồi đi bộ khoảng 15 phút. Buổi sáng gió lạnh, cảm giác chỉ khoảng 3 °C: mang mũ, găng tay, áo khoác chắn gió"
     },
     {
-     "t": "9:00",
-     "pid": "peaktram",
-     "txt": "Lên Peak Tram lúc 9:00–9:15, khi hàng chờ còn ngắn. Mua trước online vé combo kèm Sky Terrace"
+     "t": "10:45",
+     "pid": "science",
+     "txt": "Bảo tàng Khoa học, 2–3 giờ: khủng long, gương, khu thiếu nhi. Vé HK$20 mua tại chỗ, mở cửa 10:00–21:00, quầy vé đến 20:00"
     },
     {
-     "t": "9:30",
-     "pid": "peak",
-     "txt": "Sky Terrace 428 và đi dạo vòng quanh đỉnh Peak"
+     "t": "13:15",
+     "pid": "fog",
+     "txt": "Ăn trưa, lựa chọn 1: pizza và mì Ý, cách bảo tàng 4–5 phút đi bộ"
     },
     {
-     "t": "11:30",
-     "pid": "",
-     "txt": "Ăn trưa trên đỉnh: Shake Shack (từ 9:30) hoặc Peak Pizza (từ 11:00). Nếu muốn ăn Bubba Gump (mở cửa 12:00) thì xuống núi lúc 13:30"
+     "t": "13:15",
+     "pid": "yungs",
+     "txt": "Ăn trưa, lựa chọn 2: ngỗng quay, cách bảo tàng 6–8 phút đi bộ. Cho bé: cơm xá xíu"
     },
     {
-     "t": "12:45",
-     "pid": "",
-     "txt": "Xuống núi (hoặc 13:30 nếu ăn Bubba Gump) bằng xe buýt 15 hoặc minibus xanh số 1 — khoảng 30–40 phút, không phải xếp hàng tàu điện"
+     "t": "14:30",
+     "pid": "avenue",
+     "txt": "Bờ biển và Đại lộ Ngôi sao, 30–40 phút: lúc ấm nhất trong ngày, khoảng 14 °C. Nếu lạnh thì vào K11 MUSEA ngay cạnh cho ấm"
     },
     {
-     "t": "14:15",
-     "pid": "escalator",
-     "txt": "Đi thang cuốn Mid-Levels lên SoHo, ăn xế, rồi đi bộ xuống bằng cầu thang"
-    },
-    {
-     "t": "17:15",
+     "t": "15:30",
      "pid": "starferry",
-     "txt": "Star Ferry từ Central sang Tsim Sha Tsui — giờ vàng trước hoàng hôn (mặt trời lặn khoảng 17:45), tầng trên, qua cảng mất 10 phút"
+     "txt": "Tùy thích: Star Ferry sang Central rồi quay lại, mỗi chiều 10 phút. Trời lạnh nên ngồi trong khoang, đừng ngồi sát mạn"
+    },
+    {
+     "t": "16:30",
+     "pid": "",
+     "txt": "Harbour City cạnh bến phà: trang trí Giáng sinh ở Ocean Terminal (đến 03.01), cửa hàng, ấm áp. Ăn tối sớm tại đó: Flat Iron Burger hoặc The Cheesecake Factory"
     },
     {
      "t": "17:45",
      "pid": "",
-     "txt": "Ăn tối ở Tsim Sha Tsui, về bằng tàu điện ngầm từ Tsim Sha Tsui đến Tai Wo Hau không phải đổi tuyến"
+     "txt": "Hoàng hôn và ánh đèn bến cảng, 10 phút ở bến phà. Về bằng tàu điện ngầm từ Tsim Sha Tsui đến Tai Wo Hau không phải đổi tuyến"
     }
    ],
    "food": [
-    "shakepeak",
-    "peakpizza",
-    "bubba",
-    "falcone",
-    "pizzaproj",
-    "thwcen",
-    "pici",
-    "picitst",
+    "fog",
+    "yungs",
     "flatiron",
+    "cheese",
+    "picitst",
     "shakeaos"
    ],
-   "tip": "Từ Peak đi về bằng xe buýt 15: ngày lễ tàu Peak Tram chiều xuống cũng phải xếp hàng, có hệ thống xếp hàng điện tử Queue Easy. Tối đi phà gió lớn, mang áo khoác.",
-   "rain": "Trời sương mù hoặc mưa thì lên Peak không đáng. Ngày 26 chuyển thành ngày nhẹ nhàng trong nhà (Hong Kong Science Museum ở TST East), còn Peak dời sang 28.12."
+   "tip": "Đỉnh Peak dời sang 28.12: ngày 26 trên cao gió có thể rất mạnh. Nếu chưa đi WestK Christmas thì 26.12 mở đến 01:00, nhưng ở ngoài trời, buổi tối khoảng 10 °C và có gió.",
+   "rain": "Thay bờ biển và phà bằng K11 MUSEA và Harbour City."
   },
   {
    "id": "d27",
@@ -225,7 +171,7 @@
     "nplus",
     "chefscuts"
    ],
-   "tip": "Vé: người lớn HK$538, trẻ em HK$269, trên Klook thường rẻ hơn HK$20–60. Giờ mở cửa ngày 27.12 xem hôm trước trong Daily Schedule trên trang của công viên (tháng 12 năm 2025 là 10:00–19:00).",
+   "tip": "Vé: người lớn HK$538, trẻ em HK$269, trên Klook thường rẻ hơn HK$20–60. Giờ mở cửa ngày 27.12 xem hôm trước trong Daily Schedule trên trang của công viên (tháng 12 năm 2025 là 10:00–19:00). Dự báo 27.12: nắng, 9–15 °C, buổi sáng có gió. Gió có thể làm cáp treo ngừng chạy, khi đó lên bằng tàu Ocean Express.",
    "rain": "Ocean Park khi mưa: Grand Aquarium, gấu trúc, chim cánh cụt đều trong nhà. Cáp treo có thể ngừng chạy, khi đó lên núi bằng tàu Ocean Express."
   },
   {
@@ -234,46 +180,65 @@
    "w": "T2",
    "iso": "2026-12-28",
    "city": "hk",
-   "cover": "braemar",
-   "t": "Ngày nhẹ nhàng trước sinh nhật",
-   "sum": "Sáng không vội, đi bộ ngắn đến điểm ngắm cảnh Braemar Hill và đi tàu điện Ding Ding.",
+   "cover": "peak",
+   "t": "Đỉnh Peak và tàu điện Ding Ding",
+   "sum": "Buổi sáng nắng trên Peak, ăn trưa trên đó, xuống bằng xe buýt rồi đi tàu điện Ding Ding. Chiều về khách sạn — mai đi Disneyland.",
    "items": [
     {
-     "t": "sáng",
+     "t": "8:45",
      "pid": "dorsett",
-     "txt": "Ngủ bù. Khách sạn có phòng trẻ em và giặt là 24/7"
+     "txt": "Tàu điện ngầm đến Central (không đổi tuyến, khoảng 30 phút), cửa J2, rồi đi bộ 10–15 phút đến Garden Road"
     },
     {
-     "t": "11:00",
-     "pid": "braemar",
-     "txt": "Đi lúc khoảng 9:45: tàu điện ngầm đến Tin Hau (đổi tuyến ở Admiralty), sau đó minibus xanh 49M đến bến cuối và đi bộ 10–15 phút theo đường mòn; đến điểm ngắm cảnh khoảng 11:00. Đoạn cuối đá trơn — nắm tay bé"
+     "t": "9:30",
+     "pid": "peaktram",
+     "txt": "Lên Peak Tram khi hàng chờ còn ngắn. Mua trước online vé combo kèm Sky Terrace"
     },
     {
-     "t": "12:45",
+     "t": "10:00",
+     "pid": "peak",
+     "txt": "Sky Terrace 428 và đi dạo vòng quanh đỉnh Peak. Nên đi buổi sáng: dự báo về sau nhiều mây"
+    },
+    {
+     "t": "11:45",
      "pid": "",
-     "txt": "Xuống bằng minibus xanh 25 thẳng đến Causeway Bay. Ăn trưa: Paradise Dynasty (tiểu long bao, mì) hoặc Pici"
+     "txt": "Ăn trưa trên đỉnh: Shake Shack, Peak Pizza hoặc Bubba Gump (từ 12:00)"
+    },
+    {
+     "t": "13:00",
+     "pid": "",
+     "txt": "Xuống Central bằng xe buýt 15 hoặc minibus xanh số 1, khoảng 30–40 phút"
     },
     {
      "t": "14:00",
      "pid": "dingding",
-     "txt": "Tàu điện Ding Ding từ Causeway Bay đến Central, khoảng 30–40 phút. Tầng trên, hàng đầu. Người lớn HK$3,3, trẻ em HK$1,6"
+     "txt": "Tàu điện Ding Ding qua Central, 20–30 phút. Tầng trên, hàng đầu. Người lớn HK$3,3, trẻ em HK$1,6"
     },
     {
-     "t": "15:00",
+     "t": "14:45",
+     "pid": "escalator",
+     "txt": "Tùy thích, nếu còn sức: thang cuốn Mid-Levels và ăn xế ở SoHo"
+    },
+    {
+     "t": "15:30",
      "pid": "dorsett",
      "txt": "Về khách sạn bằng tàu điện ngầm từ Central. Ăn tối sớm gần khách sạn: Shake Shack ở Metroplaza (có xe đưa đón của khách sạn). Chuẩn bị cho Disney: liên kết vé và DPA trong app, kiểm tra giờ mở cửa công viên"
     }
    ],
    "food": [
-    "paradise",
-    "picicwb",
+    "shakepeak",
+    "peakpizza",
+    "bubba",
+    "falcone",
+    "pizzaproj",
     "thwcen",
+    "pici",
     "shakeifc",
     "shakemp",
     "feather"
    ],
-   "tip": "Nếu không muốn đi bộ: chợ cá vàng ở Mong Kok (khoảng 10:00–20:00) và chợ hoa ngay cạnh.",
-   "rain": "Hong Kong Science Museum (thứ Hai vẫn mở). Chợ cá vàng và Braemar Hill không hợp khi mưa."
+   "tip": "Trên Peak lạnh hơn dưới phố 3–4 °C (dưới phố 12–17 °C): mang áo khoác và mũ. Nếu muốn nhẹ nhàng hơn, thay Peak bằng điểm ngắm cảnh Braemar Hill: tàu điện ngầm đến Tin Hau, minibus 49M và 10–15 phút đường mòn.",
+   "rain": "Trời sương mù hoặc mưa thì lên Peak không đáng: nghỉ ngơi trong nhà, các trung tâm thương mại gần khách sạn."
   },
   {
    "id": "d29",

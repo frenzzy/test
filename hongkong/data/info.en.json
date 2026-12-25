@@ -49,9 +49,9 @@
   {
    "h": "Weather and what to pack",
    "li": [
-    "Forecast as of 22.12: warm on 24.12, a cold front arrives on 25.12, the coldest days are 26 and 27.12 (10–16 °C), warmer again by 29.12.",
-    "Shenzhen on 30.12–02.01: 20–22 °C in the day, 11–15 °C at night. A forecast this far ahead can still change.",
-    "On 26.12 the Peak is 3–4 °C colder than the city, with strong wind: warm jacket, hat and gloves, especially for the kids. The evening ferry is windy too.",
+    "Forecast as of the evening of 25.12: 26.12 — 11–14 °C with strong wind, 27.12 — 9–15 °C, 28.12 — 12–17 °C, 29.12 — 16–21 °C.",
+    "In Shenzhen on 30–31.12: 24–25 °C by day, about 15 °C at night. It cools to 7 °C by the night of 01.01, and 02.01 is 5–15 °C. A forecast this far ahead may still change.",
+    "On 28.12 the Peak is 3–4 °C colder than the city: warm jacket, hat and gloves, especially for the kids. On 26.12 the wind is cold by the water and on the ferry.",
     "Dress in layers: T-shirt, sweater or fleece, windproof jacket. Long trousers, comfortable closed shoes, a small umbrella.",
     "The temperature shown for each day updates by itself: Hong Kong from the Hong Kong Observatory, Shenzhen from Open-Meteo."
    ]
@@ -138,18 +138,13 @@
   },
   {
    "id": "peak",
-   "when": "now",
-   "txt": "Peak Tram + Sky Terrace for 26.12 (combo HK$182 / child HK$118): online or on Klook, be at the tram by 9:00"
+   "when": "by 28.12",
+   "txt": "Peak Tram + Sky Terrace for 28.12 (combo HK$182 / child HK$118): online or on Klook, be at the tram by 9:30"
   },
   {
    "id": "tickets",
    "when": "now",
-   "txt": "Ocean Park on 27.12 (Klook). LEGOLAND only if you choose it: official site, HK$229 for 25.12, non-refundable"
-  },
-  {
-   "id": "space",
-   "when": "optional",
-   "txt": "Dome film at the Space Museum on 25.12: URBTIX or the ticket office on site"
+   "txt": "Ocean Park on 27.12 (Klook)"
   },
   {
    "id": "esim",
@@ -165,11 +160,6 @@
    "id": "pack",
    "when": "by 24.12",
    "txt": "Pack warm clothes: a jacket, sweater, hat and gloves for everyone (26–27.12 will be 10–16 °C and windy)"
-  },
-  {
-   "id": "dinner25",
-   "when": "by 24.12",
-   "txt": "Dinner reservation for 25.12 at 17:30 at Luigi's (Elements): book.bistrochat.com/luigis or +852 2736 4887, table inside"
   },
   {
    "id": "nye",
