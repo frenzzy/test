@@ -3717,5 +3717,259 @@
   "city": "sz",
   "kind": "food",
   "q": "McDonald's, Sea World (зона C)"
+ },
+ {
+  "id": "alley",
+  "n": "Alley Snacks",
+  "zh": "巷仔小食",
+  "lat": 22.29644,
+  "lon": 114.17294,
+  "city": "hk",
+  "kind": "food",
+  "rating": "4.9",
+  "reviews": "70",
+  "gmaps": "https://maps.app.goo.gl/4Wdxh6er6hULFri67",
+  "q": "Alley Snacks 巷仔小食 The Heath",
+  "hours": [
+   "Saturday(Boxing Day)10:30 AM–10 PM Hours might differ"
+  ],
+  "c": "Лапша",
+  "k": "неострое: суп с вонтонами, рисовая лапша в прозрачном бульоне, рис с чар-сиу и яйцом",
+  "p": "HK$1–50",
+  "h": "10:30–22:00",
+  "b": "",
+  "address": "Shop 12, B/F, The Heath, 36-44 Nathan Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "phone": "+852 5122 4166",
+  "photos": [
+   {
+    "t": "img/alley/0-t.jpg",
+    "f": "img/alley/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/alley/1-t.jpg",
+    "f": "img/alley/1.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/alley/2-t.jpg",
+    "f": "img/alley/2.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
+ },
+ {
+  "id": "h1881",
+  "n": "1881 Heritage",
+  "zh": "1881",
+  "lat": 22.29519,
+  "lon": 114.16981,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.2",
+  "reviews": "6,950",
+  "gmaps": "https://maps.app.goo.gl/jb3tirGYDhE9U3s26",
+  "q": "1881 Heritage",
+  "hours": [
+   "Monday7 AM–12 AM",
+   "Tuesday7 AM–12 AM",
+   "Wednesday7 AM–12 AM",
+   "Thursday7 AM–12 AM",
+   "Friday(Christmas)7 AM–12 AM Hours might differ",
+   "Saturday(Boxing Day)7 AM–12 AM Hours might differ",
+   "Sunday7 AM–12 AM"
+  ],
+  "short": "1881 Heritage",
+  "note": "Бывшая штаб-квартира морской полиции XIX века, теперь дворик с галереями и магазинами. Вечером красивая подсветка.",
+  "price": "Вход свободный.",
+  "dur": "20–30 мин",
+  "kids": "Лестницы, пушки и праздничные украшения для фото.",
+  "photos": [
+   {
+    "t": "img/h1881/0-t.jpg",
+    "f": "img/h1881/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/h1881/1-t.jpg",
+    "f": "img/h1881/1.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
+ },
+ {
+  "id": "timeball",
+  "n": "Башня Time Ball Tower (1881 Heritage)",
+  "zh": "1881時間球塔",
+  "lat": 22.29469,
+  "lon": 114.16981,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.4",
+  "reviews": "202",
+  "gmaps": "https://maps.app.goo.gl/1FA7ZRzLhXcRjNns9",
+  "q": "Time Ball Tower 1881 Heritage",
+  "hours": [
+   "Monday10 AM–10 PM",
+   "Tuesday10 AM–10 PM",
+   "Wednesday10 AM–10 PM",
+   "Thursday10 AM–10 PM",
+   "Friday(Christmas)10 AM–10 PM Hours might differ",
+   "Saturday(Boxing Day)10 AM–10 PM Hours might differ",
+   "Sunday10 AM–10 PM"
+  ],
+  "short": "Time Ball Tower",
+  "note": "Круглая белая башня: по падающему шару моряки в гавани когда-то сверяли часы.",
+  "dur": "10–15 мин",
+  "kids": "Можно рассказать, как шар на башне заменял кораблям часы.",
+  "photos": [
+   {
+    "t": "img/timeball/0-t.jpg",
+    "f": "img/timeball/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/timeball/1-t.jpg",
+    "f": "img/timeball/1.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
+ },
+ {
+  "id": "clock",
+  "n": "Часовая башня Цимшацуй",
+  "zh": "前九廣鐵路鐘樓",
+  "lat": 22.29356,
+  "lon": 114.16956,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.4",
+  "reviews": "5,622",
+  "gmaps": "https://maps.app.goo.gl/RKGPieV1t8qeAMgb6",
+  "q": "Former Kowloon-Canton Railway Clock Tower",
+  "hours": [
+   "MondayOpen 24 hours",
+   "TuesdayOpen 24 hours",
+   "WednesdayOpen 24 hours",
+   "ThursdayOpen 24 hours",
+   "Friday(Christmas)Open 24 hours Hours might differ",
+   "Saturday(Boxing Day)Open 24 hours Hours might differ",
+   "SundayOpen 24 hours"
+  ],
+  "short": "Часовая башня",
+  "note": "Башня 1915 года, всё, что осталось от старого вокзала Коулуна. Рядом гавань и причал Star Ferry.",
+  "price": "Бесплатно.",
+  "dur": "10 мин",
+  "kids": "Быстрое фото, на ветру не задерживаться.",
+  "photos": [
+   {
+    "t": "img/clock/0-t.jpg",
+    "f": "img/clock/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/clock/1-t.jpg",
+    "f": "img/clock/1.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
+ },
+ {
+  "id": "flagpoles",
+  "n": "Five Flag Poles, Harbour City",
+  "zh": "海港城五枝旗桿",
+  "lat": 22.29431,
+  "lon": 114.16856,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.4",
+  "reviews": "108",
+  "gmaps": "https://www.google.com/maps/search/?api=1&query=The+Five+Flag+Poles+Harbour+City",
+  "q": "The Five Flag Poles, Harbour City",
+  "hours": [
+   "MondayOpen 24 hours",
+   "TuesdayOpen 24 hours",
+   "WednesdayOpen 24 hours",
+   "ThursdayOpen 24 hours",
+   "Friday(Christmas)Open 24 hours Hours might differ",
+   "Saturday(Boxing Day)Open 24 hours Hours might differ",
+   "SundayOpen 24 hours"
+  ],
+  "short": "Five Flag Poles",
+  "note": "Площадка у причала Star Ferry перед Harbour City: праздничные украшения и вид на гавань.",
+  "price": "Бесплатно.",
+  "dur": "10–15 мин",
+  "kids": "Фото с украшениями.",
+  "photos": [
+   {
+    "t": "img/flagpoles/0-t.jpg",
+    "f": "img/flagpoles/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/flagpoles/1-t.jpg",
+    "f": "img/flagpoles/1.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
+ },
+ {
+  "id": "oceanplaza",
+  "n": "Ocean Terminal, рождественская площадь Harbour City",
+  "zh": "海港城海運大廈露天廣場",
+  "lat": 22.29469,
+  "lon": 114.16856,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.6",
+  "reviews": "54",
+  "gmaps": "https://maps.app.goo.gl/W9x7UqZAfKrEUM5L9",
+  "q": "Ocean Terminal Outdoor Plaza, Harbour City",
+  "hours": [
+   "Monday10 AM–10 PM",
+   "Tuesday10 AM–10 PM",
+   "Wednesday10 AM–10 PM",
+   "Thursday10 AM–10 PM",
+   "Friday(Christmas)10 AM–10 PM Hours might differ",
+   "Saturday(Boxing Day)10 AM–10 PM Hours might differ",
+   "Sunday10 AM–10 PM"
+  ],
+  "short": "Рождество Harbour City",
+  "note": "Рождественский вокзал длиной 40 м: ёлка 8 м, в которую можно войти, больше 30 мишек и поезд. 19.11.2026–03.01.2027, 10:00–22:00.",
+  "price": "Вход свободный.",
+  "dur": "40–60 мин",
+  "kids": "Поезд запускают каждый час и каждые полчаса. Искать мишек и шесть Санта-Клаусов.",
+  "photos": [
+   {
+    "t": "img/oceanplaza/0-t.jpg",
+    "f": "img/oceanplaza/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
+ },
+ {
+  "id": "xiqu",
+  "n": "Xiqu Centre, центр китайской оперы",
+  "zh": "戲曲中心",
+  "lat": 22.30219,
+  "lon": 114.16731,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.0",
+  "reviews": "4,235",
+  "gmaps": "https://maps.app.goo.gl/GVhMUcUpv2boPJC7A",
+  "q": "Xiqu Centre",
+  "short": "Xiqu Centre",
+  "note": "Театр кантонской оперы с необычным фасадом-занавесом, вечером подсвечен. Внутри открытый атриум.",
+  "price": "Зайти посмотреть — бесплатно, спектакли по билетам.",
+  "dur": "20–30 мин",
+  "kids": "Необычное здание, внутри можно погреться.",
+  "photos": [
+   {
+    "t": "img/xiqu/0-t.jpg",
+    "f": "img/xiqu/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
  }
 ]

@@ -3717,5 +3717,259 @@
   "city": "sz",
   "kind": "food",
   "q": "McDonald's, Sea World (zone C)"
+ },
+ {
+  "id": "alley",
+  "n": "Alley Snacks",
+  "zh": "巷仔小食",
+  "lat": 22.29644,
+  "lon": 114.17294,
+  "city": "hk",
+  "kind": "food",
+  "rating": "4.9",
+  "reviews": "70",
+  "gmaps": "https://maps.app.goo.gl/4Wdxh6er6hULFri67",
+  "q": "Alley Snacks 巷仔小食 The Heath",
+  "hours": [
+   "Saturday(Boxing Day)10:30 AM–10 PM Hours might differ"
+  ],
+  "c": "Mì",
+  "k": "món không cay: mì hoành thánh, bún nước trong, cơm xá xíu trứng",
+  "p": "HK$1–50",
+  "h": "10:30–22:00",
+  "b": "",
+  "address": "Shop 12, B/F, The Heath, 36-44 Nathan Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "phone": "+852 5122 4166",
+  "photos": [
+   {
+    "t": "img/alley/0-t.jpg",
+    "f": "img/alley/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/alley/1-t.jpg",
+    "f": "img/alley/1.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/alley/2-t.jpg",
+    "f": "img/alley/2.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
+ },
+ {
+  "id": "h1881",
+  "n": "1881 Heritage",
+  "zh": "1881",
+  "lat": 22.29519,
+  "lon": 114.16981,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.2",
+  "reviews": "6,950",
+  "gmaps": "https://maps.app.goo.gl/jb3tirGYDhE9U3s26",
+  "q": "1881 Heritage",
+  "hours": [
+   "Monday7 AM–12 AM",
+   "Tuesday7 AM–12 AM",
+   "Wednesday7 AM–12 AM",
+   "Thursday7 AM–12 AM",
+   "Friday(Christmas)7 AM–12 AM Hours might differ",
+   "Saturday(Boxing Day)7 AM–12 AM Hours might differ",
+   "Sunday7 AM–12 AM"
+  ],
+  "short": "1881 Heritage",
+  "note": "Trụ sở cũ của cảnh sát biển từ thế kỷ 19, nay là khu sân trong với hành lang vòm và cửa hàng. Buổi tối lên đèn rất đẹp.",
+  "price": "Vào cửa tự do.",
+  "dur": "20–30 phút",
+  "kids": "Cầu thang, súng đại bác và trang trí lễ hội để chụp ảnh.",
+  "photos": [
+   {
+    "t": "img/h1881/0-t.jpg",
+    "f": "img/h1881/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/h1881/1-t.jpg",
+    "f": "img/h1881/1.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
+ },
+ {
+  "id": "timeball",
+  "n": "Tháp Time Ball Tower (1881 Heritage)",
+  "zh": "1881時間球塔",
+  "lat": 22.29469,
+  "lon": 114.16981,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.4",
+  "reviews": "202",
+  "gmaps": "https://maps.app.goo.gl/1FA7ZRzLhXcRjNns9",
+  "q": "Time Ball Tower 1881 Heritage",
+  "hours": [
+   "Monday10 AM–10 PM",
+   "Tuesday10 AM–10 PM",
+   "Wednesday10 AM–10 PM",
+   "Thursday10 AM–10 PM",
+   "Friday(Christmas)10 AM–10 PM Hours might differ",
+   "Saturday(Boxing Day)10 AM–10 PM Hours might differ",
+   "Sunday10 AM–10 PM"
+  ],
+  "short": "Time Ball Tower",
+  "note": "Tháp tròn màu trắng: ngày xưa tàu trong cảng chỉnh giờ theo quả cầu rơi trên tháp.",
+  "dur": "10–15 phút",
+  "kids": "Có thể kể cho bé vì sao quả cầu trên tháp từng là đồng hồ của tàu thuyền.",
+  "photos": [
+   {
+    "t": "img/timeball/0-t.jpg",
+    "f": "img/timeball/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/timeball/1-t.jpg",
+    "f": "img/timeball/1.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
+ },
+ {
+  "id": "clock",
+  "n": "Tháp đồng hồ Tsim Sha Tsui",
+  "zh": "前九廣鐵路鐘樓",
+  "lat": 22.29356,
+  "lon": 114.16956,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.4",
+  "reviews": "5,622",
+  "gmaps": "https://maps.app.goo.gl/RKGPieV1t8qeAMgb6",
+  "q": "Former Kowloon-Canton Railway Clock Tower",
+  "hours": [
+   "MondayOpen 24 hours",
+   "TuesdayOpen 24 hours",
+   "WednesdayOpen 24 hours",
+   "ThursdayOpen 24 hours",
+   "Friday(Christmas)Open 24 hours Hours might differ",
+   "Saturday(Boxing Day)Open 24 hours Hours might differ",
+   "SundayOpen 24 hours"
+  ],
+  "short": "Tháp đồng hồ",
+  "note": "Tháp xây năm 1915, phần còn lại của ga Kowloon cũ. Ngay cạnh bến cảng và bến phà Star Ferry.",
+  "price": "Miễn phí.",
+  "dur": "10 phút",
+  "kids": "Chụp ảnh nhanh, đừng đứng lâu ngoài gió.",
+  "photos": [
+   {
+    "t": "img/clock/0-t.jpg",
+    "f": "img/clock/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/clock/1-t.jpg",
+    "f": "img/clock/1.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
+ },
+ {
+  "id": "flagpoles",
+  "n": "Five Flag Poles, Harbour City",
+  "zh": "海港城五枝旗桿",
+  "lat": 22.29431,
+  "lon": 114.16856,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.4",
+  "reviews": "108",
+  "gmaps": "https://www.google.com/maps/search/?api=1&query=The+Five+Flag+Poles+Harbour+City",
+  "q": "The Five Flag Poles, Harbour City",
+  "hours": [
+   "MondayOpen 24 hours",
+   "TuesdayOpen 24 hours",
+   "WednesdayOpen 24 hours",
+   "ThursdayOpen 24 hours",
+   "Friday(Christmas)Open 24 hours Hours might differ",
+   "Saturday(Boxing Day)Open 24 hours Hours might differ",
+   "SundayOpen 24 hours"
+  ],
+  "short": "Five Flag Poles",
+  "note": "Khu cạnh bến phà Star Ferry, trước Harbour City: trang trí lễ hội và view bến cảng.",
+  "price": "Miễn phí.",
+  "dur": "10–15 phút",
+  "kids": "Chụp ảnh với đồ trang trí.",
+  "photos": [
+   {
+    "t": "img/flagpoles/0-t.jpg",
+    "f": "img/flagpoles/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/flagpoles/1-t.jpg",
+    "f": "img/flagpoles/1.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
+ },
+ {
+  "id": "oceanplaza",
+  "n": "Ocean Terminal, quảng trường Giáng sinh Harbour City",
+  "zh": "海港城海運大廈露天廣場",
+  "lat": 22.29469,
+  "lon": 114.16856,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.6",
+  "reviews": "54",
+  "gmaps": "https://maps.app.goo.gl/W9x7UqZAfKrEUM5L9",
+  "q": "Ocean Terminal Outdoor Plaza, Harbour City",
+  "hours": [
+   "Monday10 AM–10 PM",
+   "Tuesday10 AM–10 PM",
+   "Wednesday10 AM–10 PM",
+   "Thursday10 AM–10 PM",
+   "Friday(Christmas)10 AM–10 PM Hours might differ",
+   "Saturday(Boxing Day)10 AM–10 PM Hours might differ",
+   "Sunday10 AM–10 PM"
+  ],
+  "short": "Giáng sinh Harbour City",
+  "note": "Nhà ga Giáng sinh dài 40 m: cây thông 8 m có thể bước vào trong, hơn 30 chú gấu và tàu hỏa. 19.11.2026–03.01.2027, 10:00–22:00.",
+  "price": "Vào cửa tự do.",
+  "dur": "40–60 phút",
+  "kids": "Tàu chạy vào đầu giờ và mỗi nửa giờ. Tìm các chú gấu và sáu ông già Noel.",
+  "photos": [
+   {
+    "t": "img/oceanplaza/0-t.jpg",
+    "f": "img/oceanplaza/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
+ },
+ {
+  "id": "xiqu",
+  "n": "Xiqu Centre, nhà hát hí khúc",
+  "zh": "戲曲中心",
+  "lat": 22.30219,
+  "lon": 114.16731,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.0",
+  "reviews": "4,235",
+  "gmaps": "https://maps.app.goo.gl/GVhMUcUpv2boPJC7A",
+  "q": "Xiqu Centre",
+  "short": "Xiqu Centre",
+  "note": "Nhà hát kinh kịch Quảng Đông có mặt tiền như tấm rèm, buổi tối lên đèn. Bên trong có sảnh mở.",
+  "price": "Vào xem miễn phí, buổi diễn cần vé.",
+  "dur": "20–30 phút",
+  "kids": "Tòa nhà lạ mắt, vào trong cho ấm.",
+  "photos": [
+   {
+    "t": "img/xiqu/0-t.jpg",
+    "f": "img/xiqu/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
  }
 ]

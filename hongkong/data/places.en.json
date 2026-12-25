@@ -3717,5 +3717,259 @@
   "city": "sz",
   "kind": "food",
   "q": "McDonald's, Sea World (zone C)"
+ },
+ {
+  "id": "alley",
+  "n": "Alley Snacks",
+  "zh": "巷仔小食",
+  "lat": 22.29644,
+  "lon": 114.17294,
+  "city": "hk",
+  "kind": "food",
+  "rating": "4.9",
+  "reviews": "70",
+  "gmaps": "https://maps.app.goo.gl/4Wdxh6er6hULFri67",
+  "q": "Alley Snacks 巷仔小食 The Heath",
+  "hours": [
+   "Saturday(Boxing Day)10:30 AM–10 PM Hours might differ"
+  ],
+  "c": "Noodles",
+  "k": "not spicy: wonton noodles, clear rice noodle soup, BBQ pork rice with egg",
+  "p": "HK$1–50",
+  "h": "10:30–22:00",
+  "b": "",
+  "address": "Shop 12, B/F, The Heath, 36-44 Nathan Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "phone": "+852 5122 4166",
+  "photos": [
+   {
+    "t": "img/alley/0-t.jpg",
+    "f": "img/alley/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/alley/1-t.jpg",
+    "f": "img/alley/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/alley/2-t.jpg",
+    "f": "img/alley/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
+ },
+ {
+  "id": "h1881",
+  "n": "1881 Heritage",
+  "zh": "1881",
+  "lat": 22.29519,
+  "lon": 114.16981,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.2",
+  "reviews": "6,950",
+  "gmaps": "https://maps.app.goo.gl/jb3tirGYDhE9U3s26",
+  "q": "1881 Heritage",
+  "hours": [
+   "Monday7 AM–12 AM",
+   "Tuesday7 AM–12 AM",
+   "Wednesday7 AM–12 AM",
+   "Thursday7 AM–12 AM",
+   "Friday(Christmas)7 AM–12 AM Hours might differ",
+   "Saturday(Boxing Day)7 AM–12 AM Hours might differ",
+   "Sunday7 AM–12 AM"
+  ],
+  "short": "1881 Heritage",
+  "note": "The former Marine Police headquarters from the 19th century, now a courtyard with arcades and shops. Beautifully lit in the evening.",
+  "price": "Free entry.",
+  "dur": "20–30 min",
+  "kids": "Stairs, cannons and festive decorations for photos.",
+  "photos": [
+   {
+    "t": "img/h1881/0-t.jpg",
+    "f": "img/h1881/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/h1881/1-t.jpg",
+    "f": "img/h1881/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
+ },
+ {
+  "id": "timeball",
+  "n": "Time Ball Tower (1881 Heritage)",
+  "zh": "1881時間球塔",
+  "lat": 22.29469,
+  "lon": 114.16981,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.4",
+  "reviews": "202",
+  "gmaps": "https://maps.app.goo.gl/1FA7ZRzLhXcRjNns9",
+  "q": "Time Ball Tower 1881 Heritage",
+  "hours": [
+   "Monday10 AM–10 PM",
+   "Tuesday10 AM–10 PM",
+   "Wednesday10 AM–10 PM",
+   "Thursday10 AM–10 PM",
+   "Friday(Christmas)10 AM–10 PM Hours might differ",
+   "Saturday(Boxing Day)10 AM–10 PM Hours might differ",
+   "Sunday10 AM–10 PM"
+  ],
+  "short": "Time Ball Tower",
+  "note": "A round white tower: ships in the harbour once set their clocks by its falling ball.",
+  "dur": "10–15 min",
+  "kids": "A good story: how a ball on a tower worked as a clock for ships.",
+  "photos": [
+   {
+    "t": "img/timeball/0-t.jpg",
+    "f": "img/timeball/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/timeball/1-t.jpg",
+    "f": "img/timeball/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
+ },
+ {
+  "id": "clock",
+  "n": "Tsim Sha Tsui Clock Tower",
+  "zh": "前九廣鐵路鐘樓",
+  "lat": 22.29356,
+  "lon": 114.16956,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.4",
+  "reviews": "5,622",
+  "gmaps": "https://maps.app.goo.gl/RKGPieV1t8qeAMgb6",
+  "q": "Former Kowloon-Canton Railway Clock Tower",
+  "hours": [
+   "MondayOpen 24 hours",
+   "TuesdayOpen 24 hours",
+   "WednesdayOpen 24 hours",
+   "ThursdayOpen 24 hours",
+   "Friday(Christmas)Open 24 hours Hours might differ",
+   "Saturday(Boxing Day)Open 24 hours Hours might differ",
+   "SundayOpen 24 hours"
+  ],
+  "short": "Clock Tower",
+  "note": "The 1915 tower is all that remains of the old Kowloon railway station. The harbour and the Star Ferry pier are next to it.",
+  "price": "Free.",
+  "dur": "10 min",
+  "kids": "A quick photo; don't linger in the wind.",
+  "photos": [
+   {
+    "t": "img/clock/0-t.jpg",
+    "f": "img/clock/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/clock/1-t.jpg",
+    "f": "img/clock/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
+ },
+ {
+  "id": "flagpoles",
+  "n": "Five Flag Poles, Harbour City",
+  "zh": "海港城五枝旗桿",
+  "lat": 22.29431,
+  "lon": 114.16856,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.4",
+  "reviews": "108",
+  "gmaps": "https://www.google.com/maps/search/?api=1&query=The+Five+Flag+Poles+Harbour+City",
+  "q": "The Five Flag Poles, Harbour City",
+  "hours": [
+   "MondayOpen 24 hours",
+   "TuesdayOpen 24 hours",
+   "WednesdayOpen 24 hours",
+   "ThursdayOpen 24 hours",
+   "Friday(Christmas)Open 24 hours Hours might differ",
+   "Saturday(Boxing Day)Open 24 hours Hours might differ",
+   "SundayOpen 24 hours"
+  ],
+  "short": "Five Flag Poles",
+  "note": "The spot by the Star Ferry pier in front of Harbour City: festive decorations and a harbour view.",
+  "price": "Free.",
+  "dur": "10–15 min",
+  "kids": "Photos with the decorations.",
+  "photos": [
+   {
+    "t": "img/flagpoles/0-t.jpg",
+    "f": "img/flagpoles/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/flagpoles/1-t.jpg",
+    "f": "img/flagpoles/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
+ },
+ {
+  "id": "oceanplaza",
+  "n": "Ocean Terminal, Harbour City Christmas plaza",
+  "zh": "海港城海運大廈露天廣場",
+  "lat": 22.29469,
+  "lon": 114.16856,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.6",
+  "reviews": "54",
+  "gmaps": "https://maps.app.goo.gl/W9x7UqZAfKrEUM5L9",
+  "q": "Ocean Terminal Outdoor Plaza, Harbour City",
+  "hours": [
+   "Monday10 AM–10 PM",
+   "Tuesday10 AM–10 PM",
+   "Wednesday10 AM–10 PM",
+   "Thursday10 AM–10 PM",
+   "Friday(Christmas)10 AM–10 PM Hours might differ",
+   "Saturday(Boxing Day)10 AM–10 PM Hours might differ",
+   "Sunday10 AM–10 PM"
+  ],
+  "short": "Harbour City Christmas",
+  "note": "A 40 m Christmas railway station: an 8 m tree you can step inside, over 30 bears and a train. 19.11.2026–03.01.2027, 10:00–22:00.",
+  "price": "Free entry.",
+  "dur": "40–60 min",
+  "kids": "The train runs on the hour and every half hour. Look for the bears and six Santas.",
+  "photos": [
+   {
+    "t": "img/oceanplaza/0-t.jpg",
+    "f": "img/oceanplaza/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
+ },
+ {
+  "id": "xiqu",
+  "n": "Xiqu Centre, Chinese opera theatre",
+  "zh": "戲曲中心",
+  "lat": 22.30219,
+  "lon": 114.16731,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.0",
+  "reviews": "4,235",
+  "gmaps": "https://maps.app.goo.gl/GVhMUcUpv2boPJC7A",
+  "q": "Xiqu Centre",
+  "short": "Xiqu Centre",
+  "note": "A Cantonese opera theatre with an unusual curtain-like facade, lit up in the evening. Open atrium inside.",
+  "price": "Free to look inside, shows are ticketed.",
+  "dur": "20–30 min",
+  "kids": "An unusual building, and a place to warm up.",
+  "photos": [
+   {
+    "t": "img/xiqu/0-t.jpg",
+    "f": "img/xiqu/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
  }
 ]

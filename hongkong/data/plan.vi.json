@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25b",
+ "version": "2026-12-25c",
  "days": [
   {
    "id": "d24",
@@ -78,8 +78,8 @@
    "iso": "2026-12-26",
    "city": "hk",
    "cover": "science",
-   "t": "Bảo tàng Khoa học và bến cảng",
-   "sum": "Ngày lạnh và nhiều gió: buổi sáng ở bảo tàng, đi dạo ngắn ven biển vào lúc ấm nhất, buổi tối trong nhà ở Harbour City.",
+   "t": "Bảo tàng Khoa học, Kowloon xưa và ánh đèn Giáng sinh",
+   "sum": "Buổi sáng ở bảo tàng, sau bữa trưa đi dạo từ 1881 Heritage đến tháp đồng hồ, rồi quảng trường Giáng sinh Harbour City và Xiqu Centre.",
    "items": [
     {
      "t": "10:00",
@@ -93,40 +93,65 @@
     },
     {
      "t": "13:15",
-     "pid": "fog",
-     "txt": "Ăn trưa, lựa chọn 1: pizza và mì Ý, cách bảo tàng 4–5 phút đi bộ"
+     "pid": "yungs",
+     "txt": "Ăn trưa, lựa chọn 1: ngỗng quay, cách bảo tàng 6–8 phút đi bộ. Cho bé: cơm xá xíu"
     },
     {
      "t": "13:15",
-     "pid": "yungs",
-     "txt": "Ăn trưa, lựa chọn 2: ngỗng quay, cách bảo tàng 6–8 phút đi bộ. Cho bé: cơm xá xíu"
+     "pid": "alley",
+     "txt": "Ăn trưa, lựa chọn 2: mì, quán nhỏ ở tầng hầm The Heath, cách bảo tàng khoảng 15 phút đi bộ. Nhiều món cay; cho bé: mì hoành thánh hoặc cơm xá xíu trứng"
     },
     {
-     "t": "15:00",
-     "pid": "starferry",
-     "txt": "Star Ferry sang Central rồi quay lại, mỗi chiều 10 phút: lúc ấm nhất trong ngày, khoảng 14 °C. Từ chỗ ăn trưa đi bộ đến bến phà khoảng 20 phút. Trời lạnh nên ngồi trong khoang, đừng ngồi sát mạn"
+     "t": "14:30",
+     "pid": "h1881",
+     "txt": "1881 Heritage: tòa nhà cảnh sát biển cũ, sân trong và đồ trang trí. Từ chỗ ăn trưa đi bộ 5–10 phút"
+    },
+    {
+     "t": "14:50",
+     "pid": "timeball",
+     "txt": "Tháp nằm trong cùng khu, đi lên cầu thang"
+    },
+    {
+     "t": "15:10",
+     "pid": "clock",
+     "txt": "Tháp đồng hồ bên cảng, 3–5 phút đi bộ qua Salisbury Road. Chỗ trống, nhiều gió"
+    },
+    {
+     "t": "15:25",
+     "pid": "flagpoles",
+     "txt": "Five Flag Poles cạnh bến phà Star Ferry: đồ trang trí và view"
     },
     {
      "t": "15:45",
-     "pid": "",
-     "txt": "Harbour City cạnh bến phà: trang trí Giáng sinh ở Ocean Terminal (đến 03.01), cửa hàng, ấm áp. Ăn tối sớm tại đó: Flat Iron Burger hoặc The Cheesecake Factory"
+     "pid": "oceanplaza",
+     "txt": "Nhà ga Giáng sinh Harbour City: tàu chạy vào đầu giờ và mỗi nửa giờ, mở đến 22:00"
     },
     {
-     "t": "17:45",
+     "t": "16:45",
      "pid": "",
-     "txt": "Hoàng hôn và ánh đèn bến cảng, 10 phút ở bến phà. Về bằng tàu điện ngầm từ Tsim Sha Tsui đến Tai Wo Hau không phải đổi tuyến"
+     "txt": "Vào Harbour City cho ấm và ăn tối sớm: Flat Iron Burger hoặc The Cheesecake Factory. Khoảng 17:45 ra ngoài ngắm cây thông và bến cảng lên đèn"
+    },
+    {
+     "t": "18:00",
+     "pid": "xiqu",
+     "txt": "Xiqu Centre lên đèn buổi tối: khoảng 15 phút đi bộ dọc Canton Road, hoặc đi taxi"
+    },
+    {
+     "t": "18:30",
+     "pid": "dorsett",
+     "txt": "Về bằng tàu điện ngầm từ ga Austin (cạnh Xiqu Centre): đổi tuyến ở Mei Foo, rồi đến Tai Wo Hau"
     }
    ],
    "food": [
-    "fog",
     "yungs",
+    "alley",
+    "fog",
     "flatiron",
     "cheese",
-    "picitst",
-    "shakeaos"
+    "picitst"
    ],
-   "tip": "Đỉnh Peak dời sang 28.12: ngày 26 trên cao gió có thể rất mạnh. Nếu chưa đi WestK Christmas thì 26.12 mở đến 01:00, nhưng ở ngoài trời, buổi tối khoảng 10 °C và có gió.",
-   "rain": "Thay phà bằng cách đi thẳng đến Harbour City hoặc K11 MUSEA."
+   "tip": "Quảng trường Harbour City có đồ trang trí và tàu hỏa; trang web không nhắc đến gian hàng. Hội chợ thật sự là WestK Christmas ở Art Park, 26.12 mở đến 01:00: có thể ghé sau Xiqu Centre nếu không lạnh (buổi tối khoảng 10 °C và có gió). Star Ferry ở ngay tháp đồng hồ nếu muốn đi phà.",
+   "rain": "Rút ngắn đi dạo: 1881 Heritage 10 phút, rồi vào trong Harbour City."
   },
   {
    "id": "d27",

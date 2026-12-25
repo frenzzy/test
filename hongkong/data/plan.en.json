@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25b",
+ "version": "2026-12-25c",
  "days": [
   {
    "id": "d24",
@@ -78,8 +78,8 @@
    "iso": "2026-12-26",
    "city": "hk",
    "cover": "science",
-   "t": "Science Museum and the harbour",
-   "sum": "A cold, windy day: the morning in the museum, a short walk by the water in the warmest hours, the evening indoors at Harbour City.",
+   "t": "Science Museum, old Kowloon and Christmas lights",
+   "sum": "The morning in the museum, after lunch a walk from 1881 Heritage to the Clock Tower, then the Harbour City Christmas plaza and Xiqu Centre.",
    "items": [
     {
      "t": "10:00",
@@ -93,40 +93,65 @@
     },
     {
      "t": "13:15",
-     "pid": "fog",
-     "txt": "Lunch option 1: pizza and pasta, 4–5 minutes on foot from the museum"
+     "pid": "yungs",
+     "txt": "Lunch option 1: roast goose, 6–8 minutes on foot from the museum. For the child: rice with char siu"
     },
     {
      "t": "13:15",
-     "pid": "yungs",
-     "txt": "Lunch option 2: roast goose, 6–8 minutes on foot from the museum. For the child: rice with char siu"
+     "pid": "alley",
+     "txt": "Lunch option 2: noodles, a small place in the basement of The Heath, about 15 minutes on foot from the museum. Much is spicy; for the child: wonton noodles or BBQ pork rice with egg"
     },
     {
-     "t": "15:00",
-     "pid": "starferry",
-     "txt": "Star Ferry to Central and back, 10 minutes each way: the warmest time of the day, about 14 °C. About 20 minutes on foot from lunch to the pier. In the cold, sit inside the cabin rather than by the rail"
+     "t": "14:30",
+     "pid": "h1881",
+     "txt": "1881 Heritage: the old Marine Police building, courtyard and decorations. 5–10 minutes on foot from lunch"
+    },
+    {
+     "t": "14:50",
+     "pid": "timeball",
+     "txt": "The tower is in the same complex, up the stairs"
+    },
+    {
+     "t": "15:10",
+     "pid": "clock",
+     "txt": "Clock Tower by the harbour, 3–5 minutes on foot across Salisbury Road. Exposed and windy"
+    },
+    {
+     "t": "15:25",
+     "pid": "flagpoles",
+     "txt": "Five Flag Poles by the Star Ferry pier: decorations and the view"
     },
     {
      "t": "15:45",
-     "pid": "",
-     "txt": "Harbour City next to the ferry pier: Christmas decorations at Ocean Terminal (until 03.01), shops, warm. Early dinner there: Flat Iron Burger or The Cheesecake Factory"
+     "pid": "oceanplaza",
+     "txt": "Harbour City Christmas station: the train runs on the hour and every half hour, open until 22:00"
     },
     {
-     "t": "17:45",
+     "t": "16:45",
      "pid": "",
-     "txt": "Sunset and harbour lights, 10 minutes by the pier. Home by metro from Tsim Sha Tsui to Tai Wo Hau with no changes"
+     "txt": "Warm up and have an early dinner in Harbour City: Flat Iron Burger or The Cheesecake Factory. Step out about 17:45, when the trees and the harbour are lit"
+    },
+    {
+     "t": "18:00",
+     "pid": "xiqu",
+     "txt": "Xiqu Centre with its evening lights: about 15 minutes on foot along Canton Road, or a taxi"
+    },
+    {
+     "t": "18:30",
+     "pid": "dorsett",
+     "txt": "Home by metro from Austin (next to Xiqu Centre): change at Mei Foo, then to Tai Wo Hau"
     }
    ],
    "food": [
-    "fog",
     "yungs",
+    "alley",
+    "fog",
     "flatiron",
     "cheese",
-    "picitst",
-    "shakeaos"
+    "picitst"
    ],
-   "tip": "The Peak has moved to 28.12: on 26.12 winds on high ground may reach gale force. If you haven't been to WestK Christmas yet, it is open until 01:00 on 26.12, but it is outdoors, about 10 °C and windy in the evening.",
-   "rain": "Instead of the ferry, go straight to Harbour City or K11 MUSEA."
+   "tip": "The Harbour City plaza has decorations and a train; its website mentions no market stalls. The real market is WestK Christmas at Art Park, open until 01:00 on 26.12: drop in after Xiqu Centre if you aren't cold (about 10 °C and windy in the evening). The Star Ferry is by the Clock Tower if you feel like a ride.",
+   "rain": "Shorten the walk: 10 minutes at 1881 Heritage, then stay inside Harbour City."
   },
   {
    "id": "d27",
