@@ -4064,5 +4064,97 @@
     "src": "Google Maps (фото посетителей и владельцев)"
    }
   ]
+ },
+ {
+  "id": "ikeatst",
+  "n": "IKEA Bistro, K11 Art Mall",
+  "zh": "宜家家居",
+  "lat": 22.2973,
+  "lon": 114.17434,
+  "city": "hk",
+  "kind": "food",
+  "rating": "3.9",
+  "reviews": "67",
+  "gmaps": "https://www.google.com/maps/search/?api=1&query=IKEA+Bistro+K11+Art+Mall",
+  "q": "IKEA Bistro K11 Art Mall",
+  "address": "B204-B210, B2/F, K11 Art Mall, 18 Hanoi Rd, Tsim Sha Tsui, Hong Kong",
+  "phone": "+852 3125 0888",
+  "hours": [
+   "Monday11 AM–9 PM",
+   "Tuesday11 AM–9 PM",
+   "Wednesday11 AM–9 PM",
+   "Thursday11 AM–9 PM",
+   "Friday(Christmas)11 AM–9 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–9 PM Hours might differ",
+   "Sunday11 AM–9 PM"
+  ],
+  "h": "11:00–21:00",
+  "p": "HK$15–50",
+  "c": "Быстрая еда",
+  "k": "хот-дог, фрикадельки",
+  "b": "Хот-дог с напитком HK$16, 5 фрикаделек HK$13 (декабрь 2026). Это буфет, полного меню нет",
+  "photos": [
+   {
+    "t": "img/ikeatst/0-t.jpg",
+    "f": "img/ikeatst/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/ikeatst/1-t.jpg",
+    "f": "img/ikeatst/1.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/ikeatst/2-t.jpg",
+    "f": "img/ikeatst/2.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
+ },
+ {
+  "id": "ikeatw",
+  "n": "Ресторан IKEA, Цуэнван",
+  "zh": "宜家家居",
+  "lat": 22.37533,
+  "lon": 114.11307,
+  "city": "hk",
+  "kind": "food",
+  "rating": "4.0",
+  "reviews": "5,065",
+  "gmaps": "https://www.google.com/maps/search/?api=1&query=IKEA+Tsuen+Wan",
+  "q": "IKEA Tsuen Wan",
+  "address": "L7, IKEA, 8½, 388 Castle Peak Rd, Tsuen Wan, Hong Kong",
+  "phone": "+852 3125 0888",
+  "hours": [
+   "Monday11 AM–8:30 PM",
+   "Tuesday11 AM–8:30 PM",
+   "Wednesday11 AM–8:30 PM",
+   "Thursday11 AM–8:30 PM",
+   "Friday(Christmas)11 AM–8:30 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–8:30 PM Hours might differ",
+   "Sunday11 AM–8:30 PM"
+  ],
+  "h": "11:00–20:30",
+  "p": "HK$30–80",
+  "c": "Шведская, полное меню",
+  "k": "детский набор, фрикадельки с пюре",
+  "b": "Рейтинг — всего магазина. По старым фото меню: 8 фрикаделек с пюре HK$26, детский набор HK$23, лосось HK$53",
+  "photos": [
+   {
+    "t": "img/ikeatw/0-t.jpg",
+    "f": "img/ikeatw/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/ikeatw/1-t.jpg",
+    "f": "img/ikeatw/1.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   },
+   {
+    "t": "img/ikeatw/2-t.jpg",
+    "f": "img/ikeatw/2.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
  }
 ]

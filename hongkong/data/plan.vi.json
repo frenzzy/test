@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25e",
+ "version": "2026-12-25f",
  "days": [
   {
    "id": "d24",
@@ -102,6 +102,11 @@
      "txt": "Ăn trưa, lựa chọn 2: mì, quán nhỏ ở tầng hầm The Heath, cách bảo tàng khoảng 15 phút đi bộ. Nhiều món cay; cho bé: mì hoành thánh hoặc cơm xá xíu trứng"
     },
     {
+     "t": "13:15",
+     "pid": "ikeatst",
+     "txt": "Ăn trưa, lựa chọn 3: IKEA Bistro — hot dog và thịt viên, nhanh và rẻ. K11 Art Mall, tầng B2, cách bảo tàng khoảng 10 phút đi bộ"
+    },
+    {
      "t": "14:30",
      "pid": "h1881",
      "txt": "1881 Heritage: tòa nhà cảnh sát biển cũ, sân trong và đồ trang trí. Từ chỗ ăn trưa đi bộ 5–10 phút"
@@ -129,7 +134,7 @@
     {
      "t": "16:45",
      "pid": "",
-     "txt": "Vào Harbour City cho ấm và ăn nhẹ, đừng ăn no: bữa tối mua ở Don Don Donki. Khoảng 17:45 ra ngoài ngắm cây thông và bến cảng lên đèn"
+     "txt": "Vào Harbour City cho ấm và ăn nhẹ, đừng ăn no: bữa tối ăn sau, Donki hoặc IKEA. Khoảng 17:45 ra ngoài ngắm cây thông và bến cảng lên đèn"
     },
     {
      "t": "18:00",
@@ -139,18 +144,25 @@
     {
      "t": "18:35",
      "pid": "donki",
-     "txt": "Don Don Donki ở Mira Place 2, tầng B1: mua bữa tối mang về. Cách Xiqu Centre 10–15 phút đi bộ. Nếu không muốn xách đồ thì có cửa hàng khác ở Tsuen Wan (OP Mall, đến 01:00)"
+     "txt": "Ăn tối, lựa chọn 1: Don Don Donki ở Mira Place 2, tầng B1: mua bữa tối mang về. Cách Xiqu Centre 10–15 phút đi bộ. Nếu không muốn xách đồ thì có cửa hàng khác ở Tsuen Wan (OP Mall, đến 01:00)"
     },
     {
-     "t": "19:15",
+     "t": "19:10",
+     "pid": "ikeatw",
+     "txt": "Ăn tối, lựa chọn 2: nhà hàng IKEA ở Tsuen Wan, thực đơn đầy đủ, mở đến 20:30. Từ Xiqu Centre đi thẳng bằng tàu điện ngầm: Austin → Mei Foo → Tsuen Wan, cửa A3 và 10 phút đi bộ, tổng cộng khoảng 45 phút. Gần đó có Donki ở OP Mall để mua đồ ăn sáng"
+    },
+    {
+     "t": "sau bữa tối",
      "pid": "dorsett",
-     "txt": "Về bằng tàu điện ngầm từ Tsim Sha Tsui đến Tai Wo Hau không phải đổi tuyến, ăn tối ở khách sạn"
+     "txt": "Về khách sạn: từ Donki đi Tsim Sha Tsui đến Tai Wo Hau không đổi tuyến, ăn tối ở khách sạn. Từ IKEA đi một ga từ Tsuen Wan đến Tai Wo Hau"
     }
    ],
    "food": [
     "yungs",
     "alley",
+    "ikeatst",
     "donki",
+    "ikeatw",
     "fog",
     "flatiron",
     "cheese",

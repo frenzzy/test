@@ -154,7 +154,7 @@ window.pickLang = function(){
   const nav = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en']).map(x => String(x).toLowerCase().split('-')[0]);
   return ok(q) || ok(s) || nav.map(ok).find(Boolean) || 'en';
 };
-window.HK_V = '2026-12-25e';
+window.HK_V = '2026-12-25f';
 document.documentElement.lang = window.pickLang();
 // Static page text; called right after the markup so other languages don't flash English.
 window.applyStatic = function(){

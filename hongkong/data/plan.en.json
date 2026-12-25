@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25e",
+ "version": "2026-12-25f",
  "days": [
   {
    "id": "d24",
@@ -102,6 +102,11 @@
      "txt": "Lunch option 2: noodles, a small place in the basement of The Heath, about 15 minutes on foot from the museum. Much is spicy; for the child: wonton noodles or BBQ pork rice with egg"
     },
     {
+     "t": "13:15",
+     "pid": "ikeatst",
+     "txt": "Lunch option 3: IKEA Bistro — hot dogs and meatballs, quick and cheap. K11 Art Mall, floor B2, about 10 minutes on foot from the museum"
+    },
+    {
      "t": "14:30",
      "pid": "h1881",
      "txt": "1881 Heritage: the old Marine Police building, courtyard and decorations. 5–10 minutes on foot from lunch"
@@ -129,7 +134,7 @@
     {
      "t": "16:45",
      "pid": "",
-     "txt": "Warm up and have a snack in Harbour City, but save room: dinner is from Don Don Donki. Step out about 17:45, when the trees and the harbour are lit"
+     "txt": "Warm up and have a snack in Harbour City, but save room: dinner is later, Donki or IKEA. Step out about 17:45, when the trees and the harbour are lit"
     },
     {
      "t": "18:00",
@@ -139,18 +144,25 @@
     {
      "t": "18:35",
      "pid": "donki",
-     "txt": "Don Don Donki in Mira Place 2, floor B1: pick up dinner to go. 10–15 minutes on foot from Xiqu Centre. If you'd rather not carry bags, there is another store in Tsuen Wan (OP Mall, until 01:00)"
+     "txt": "Dinner option 1: Don Don Donki in Mira Place 2, floor B1: pick up dinner to go. 10–15 minutes on foot from Xiqu Centre. If you'd rather not carry bags, there is another store in Tsuen Wan (OP Mall, until 01:00)"
     },
     {
-     "t": "19:15",
+     "t": "19:10",
+     "pid": "ikeatw",
+     "txt": "Dinner option 2: the IKEA restaurant in Tsuen Wan, full menu, open until 20:30. Go straight from Xiqu Centre by metro: Austin → Mei Foo → Tsuen Wan, exit A3 and 10 minutes on foot, about 45 minutes in all. There is a Donki nearby in OP Mall for breakfast snacks"
+    },
+    {
+     "t": "after dinner",
      "pid": "dorsett",
-     "txt": "Home by metro from Tsim Sha Tsui to Tai Wo Hau with no changes, dinner at the hotel"
+     "txt": "Home: from Donki, Tsim Sha Tsui to Tai Wo Hau with no changes, dinner at the hotel. From IKEA, one stop from Tsuen Wan to Tai Wo Hau"
     }
    ],
    "food": [
     "yungs",
     "alley",
+    "ikeatst",
     "donki",
+    "ikeatw",
     "fog",
     "flatiron",
     "cheese",

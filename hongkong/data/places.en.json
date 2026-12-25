@@ -4064,5 +4064,97 @@
     "src": "Google Maps (visitors’ and owners’ photos)"
    }
   ]
+ },
+ {
+  "id": "ikeatst",
+  "n": "IKEA Bistro, K11 Art Mall",
+  "zh": "宜家家居",
+  "lat": 22.2973,
+  "lon": 114.17434,
+  "city": "hk",
+  "kind": "food",
+  "rating": "3.9",
+  "reviews": "67",
+  "gmaps": "https://www.google.com/maps/search/?api=1&query=IKEA+Bistro+K11+Art+Mall",
+  "q": "IKEA Bistro K11 Art Mall",
+  "address": "B204-B210, B2/F, K11 Art Mall, 18 Hanoi Rd, Tsim Sha Tsui, Hong Kong",
+  "phone": "+852 3125 0888",
+  "hours": [
+   "Monday11 AM–9 PM",
+   "Tuesday11 AM–9 PM",
+   "Wednesday11 AM–9 PM",
+   "Thursday11 AM–9 PM",
+   "Friday(Christmas)11 AM–9 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–9 PM Hours might differ",
+   "Sunday11 AM–9 PM"
+  ],
+  "h": "11:00–21:00",
+  "p": "HK$15–50",
+  "c": "Fast food",
+  "k": "hot dog, meatballs",
+  "b": "Hot dog with a drink HK$16, 5 meatballs HK$13 (December 2026). It is a snack counter without the full menu",
+  "photos": [
+   {
+    "t": "img/ikeatst/0-t.jpg",
+    "f": "img/ikeatst/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/ikeatst/1-t.jpg",
+    "f": "img/ikeatst/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/ikeatst/2-t.jpg",
+    "f": "img/ikeatst/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
+ },
+ {
+  "id": "ikeatw",
+  "n": "IKEA restaurant, Tsuen Wan",
+  "zh": "宜家家居",
+  "lat": 22.37533,
+  "lon": 114.11307,
+  "city": "hk",
+  "kind": "food",
+  "rating": "4.0",
+  "reviews": "5,065",
+  "gmaps": "https://www.google.com/maps/search/?api=1&query=IKEA+Tsuen+Wan",
+  "q": "IKEA Tsuen Wan",
+  "address": "L7, IKEA, 8½, 388 Castle Peak Rd, Tsuen Wan, Hong Kong",
+  "phone": "+852 3125 0888",
+  "hours": [
+   "Monday11 AM–8:30 PM",
+   "Tuesday11 AM–8:30 PM",
+   "Wednesday11 AM–8:30 PM",
+   "Thursday11 AM–8:30 PM",
+   "Friday(Christmas)11 AM–8:30 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–8:30 PM Hours might differ",
+   "Sunday11 AM–8:30 PM"
+  ],
+  "h": "11:00–20:30",
+  "p": "HK$30–80",
+  "c": "Swedish, full menu",
+  "k": "kids' meal, meatballs with mash",
+  "b": "The rating is for the whole store. From older menu photos: 8 meatballs with mash HK$26, kids' meal HK$23, salmon HK$53",
+  "photos": [
+   {
+    "t": "img/ikeatw/0-t.jpg",
+    "f": "img/ikeatw/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/ikeatw/1-t.jpg",
+    "f": "img/ikeatw/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/ikeatw/2-t.jpg",
+    "f": "img/ikeatw/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
  }
 ]
