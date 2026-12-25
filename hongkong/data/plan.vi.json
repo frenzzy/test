@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25d",
+ "version": "2026-12-25e",
  "days": [
   {
    "id": "d24",
@@ -129,7 +129,7 @@
     {
      "t": "16:45",
      "pid": "",
-     "txt": "Vào Harbour City cho ấm và ăn tối sớm: Flat Iron Burger hoặc The Cheesecake Factory. Khoảng 17:45 ra ngoài ngắm cây thông và bến cảng lên đèn"
+     "txt": "Vào Harbour City cho ấm và ăn nhẹ, đừng ăn no: bữa tối mua ở Don Don Donki. Khoảng 17:45 ra ngoài ngắm cây thông và bến cảng lên đèn"
     },
     {
      "t": "18:00",
@@ -137,14 +137,20 @@
      "txt": "Xiqu Centre lên đèn buổi tối: khoảng 15 phút đi bộ dọc Canton Road, hoặc đi taxi"
     },
     {
-     "t": "18:30",
+     "t": "18:35",
+     "pid": "donki",
+     "txt": "Don Don Donki ở Mira Place 2, tầng B1: mua bữa tối mang về. Cách Xiqu Centre 10–15 phút đi bộ. Nếu không muốn xách đồ thì có cửa hàng khác ở Tsuen Wan (OP Mall, đến 01:00)"
+    },
+    {
+     "t": "19:15",
      "pid": "dorsett",
-     "txt": "Về bằng tàu điện ngầm từ ga Austin (cạnh Xiqu Centre): đổi tuyến ở Mei Foo, rồi đến Tai Wo Hau"
+     "txt": "Về bằng tàu điện ngầm từ Tsim Sha Tsui đến Tai Wo Hau không phải đổi tuyến, ăn tối ở khách sạn"
     }
    ],
    "food": [
     "yungs",
     "alley",
+    "donki",
     "fog",
     "flatiron",
     "cheese",

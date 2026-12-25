@@ -4017,5 +4017,52 @@
     "src": "Google Maps (visitors’ and owners’ photos)"
    }
   ]
+ },
+ {
+  "id": "donki",
+  "n": "Don Don Donki, Mira Place",
+  "short": "Don Don Donki",
+  "zh": "唐吉訶德",
+  "lat": 22.3003,
+  "lon": 114.17236,
+  "city": "hk",
+  "kind": "food",
+  "rating": "4.0",
+  "reviews": "4,222",
+  "gmaps": "https://maps.app.goo.gl/NFpTPyhBDuP6uxb36",
+  "q": "Don Don Donki Mira Place 2 Tsim Sha Tsui",
+  "address": "Shop B161, 163 & B165-173, B1, Mira Place 2, 118 Nathan Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+  "phone": "+852 2650 0411",
+  "hours": [
+   "MondayOpen 24 hours",
+   "TuesdayOpen 24 hours",
+   "WednesdayOpen 24 hours",
+   "ThursdayOpen 24 hours",
+   "Friday(Christmas)Open 24 hours Hours might differ",
+   "Saturday(Boxing Day)Open 24 hours Hours might differ",
+   "SundayOpen 24 hours"
+  ],
+  "p": "HK$50–120",
+  "h": "24 hours",
+  "c": "Japanese supermarket, ready-made food to go",
+  "k": "sushi rolls, onigiri, fruit",
+  "b": "There is another Donki in Tsuen Wan, OP Mall, 100 Tai Ho Rd, open until 01:00, closer to the hotel",
+  "photos": [
+   {
+    "t": "img/donki/0-t.jpg",
+    "f": "img/donki/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/donki/1-t.jpg",
+    "f": "img/donki/1.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   },
+   {
+    "t": "img/donki/2-t.jpg",
+    "f": "img/donki/2.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
  }
 ]

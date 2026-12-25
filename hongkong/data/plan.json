@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25d",
+ "version": "2026-12-25e",
  "days": [
   {
    "id": "d24",
@@ -129,7 +129,7 @@
     {
      "t": "16:45",
      "pid": "",
-     "txt": "Греться и рано ужинать в Harbour City: Flat Iron Burger или Cheesecake Factory. Около 17:45 выйти — ёлки и гавань уже с огнями"
+     "txt": "Погреться и перекусить в Harbour City, но не наедаться: ужин из Don Don Donki. Около 17:45 выйти — ёлки и гавань уже с огнями"
     },
     {
      "t": "18:00",
@@ -137,14 +137,20 @@
      "txt": "Xiqu Centre с вечерней подсветкой: около 15 минут пешком по Canton Road или такси"
     },
     {
-     "t": "18:30",
+     "t": "18:35",
+     "pid": "donki",
+     "txt": "Don Don Donki в Mira Place 2, этаж B1: взять ужин с собой. От Xiqu Centre 10–15 минут пешком. Если не хочется везти пакеты — такой же магазин в Цуэнване (OP Mall, до 01:00)"
+    },
+    {
+     "t": "19:15",
      "pid": "dorsett",
-     "txt": "Домой на метро от Austin (рядом с Xiqu Centre): пересадка в Mei Foo, дальше Tai Wo Hau"
+     "txt": "Домой на метро от Tsim Sha Tsui до Tai Wo Hau без пересадок, ужин в отеле"
     }
    ],
    "food": [
     "yungs",
     "alley",
+    "donki",
     "fog",
     "flatiron",
     "cheese",

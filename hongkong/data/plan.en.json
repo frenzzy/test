@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25d",
+ "version": "2026-12-25e",
  "days": [
   {
    "id": "d24",
@@ -129,7 +129,7 @@
     {
      "t": "16:45",
      "pid": "",
-     "txt": "Warm up and have an early dinner in Harbour City: Flat Iron Burger or The Cheesecake Factory. Step out about 17:45, when the trees and the harbour are lit"
+     "txt": "Warm up and have a snack in Harbour City, but save room: dinner is from Don Don Donki. Step out about 17:45, when the trees and the harbour are lit"
     },
     {
      "t": "18:00",
@@ -137,14 +137,20 @@
      "txt": "Xiqu Centre with its evening lights: about 15 minutes on foot along Canton Road, or a taxi"
     },
     {
-     "t": "18:30",
+     "t": "18:35",
+     "pid": "donki",
+     "txt": "Don Don Donki in Mira Place 2, floor B1: pick up dinner to go. 10–15 minutes on foot from Xiqu Centre. If you'd rather not carry bags, there is another store in Tsuen Wan (OP Mall, until 01:00)"
+    },
+    {
+     "t": "19:15",
      "pid": "dorsett",
-     "txt": "Home by metro from Austin (next to Xiqu Centre): change at Mei Foo, then to Tai Wo Hau"
+     "txt": "Home by metro from Tsim Sha Tsui to Tai Wo Hau with no changes, dinner at the hotel"
     }
    ],
    "food": [
     "yungs",
     "alley",
+    "donki",
     "fog",
     "flatiron",
     "cheese",
