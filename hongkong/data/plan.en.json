@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25a",
+ "version": "2026-12-25b",
  "days": [
   {
    "id": "d24",
@@ -49,7 +49,7 @@
    "city": "hk",
    "cover": "space",
    "t": "Space and LEGO",
-   "sum": "We visited the Space Museum and the LEGO centre in Tsim Sha Tsui.",
+   "sum": "We visited the Space Museum and the LEGO centre and walked along the Avenue of Stars.",
    "items": [
     {
      "t": "✓",
@@ -60,6 +60,11 @@
      "t": "✓",
      "pid": "k11",
      "txt": "LEGO centre at K11 MUSEA — visited"
+    },
+    {
+     "t": "✓",
+     "pid": "avenue",
+     "txt": "Walked the promenade: Jackie Chan's handprints and the Bruce Lee statue"
     }
    ],
    "food": [],
@@ -97,17 +102,12 @@
      "txt": "Lunch option 2: roast goose, 6–8 minutes on foot from the museum. For the child: rice with char siu"
     },
     {
-     "t": "14:30",
-     "pid": "avenue",
-     "txt": "Waterfront promenade and Avenue of Stars, 30–40 minutes: the warmest time of the day, about 14 °C. If you get cold, warm up in K11 MUSEA right on the promenade"
-    },
-    {
-     "t": "15:30",
+     "t": "15:00",
      "pid": "starferry",
-     "txt": "Optional: Star Ferry to Central and back, 10 minutes each way. In the cold, sit inside the cabin rather than by the rail"
+     "txt": "Star Ferry to Central and back, 10 minutes each way: the warmest time of the day, about 14 °C. About 20 minutes on foot from lunch to the pier. In the cold, sit inside the cabin rather than by the rail"
     },
     {
-     "t": "16:30",
+     "t": "15:45",
      "pid": "",
      "txt": "Harbour City next to the ferry pier: Christmas decorations at Ocean Terminal (until 03.01), shops, warm. Early dinner there: Flat Iron Burger or The Cheesecake Factory"
     },
@@ -126,7 +126,7 @@
     "shakeaos"
    ],
    "tip": "The Peak has moved to 28.12: on 26.12 winds on high ground may reach gale force. If you haven't been to WestK Christmas yet, it is open until 01:00 on 26.12, but it is outdoors, about 10 °C and windy in the evening.",
-   "rain": "Instead of the promenade and the ferry: K11 MUSEA and Harbour City."
+   "rain": "Instead of the ferry, go straight to Harbour City or K11 MUSEA."
   },
   {
    "id": "d27",

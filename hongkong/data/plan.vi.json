@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25a",
+ "version": "2026-12-25b",
  "days": [
   {
    "id": "d24",
@@ -49,7 +49,7 @@
    "city": "hk",
    "cover": "space",
    "t": "Vũ trụ và LEGO",
-   "sum": "Đã đi Bảo tàng Vũ trụ và trung tâm LEGO ở Tsim Sha Tsui.",
+   "sum": "Đã đi Bảo tàng Vũ trụ, trung tâm LEGO và dạo Đại lộ Ngôi sao.",
    "items": [
     {
      "t": "✓",
@@ -60,6 +60,11 @@
      "t": "✓",
      "pid": "k11",
      "txt": "Trung tâm LEGO ở K11 MUSEA — đã đi"
+    },
+    {
+     "t": "✓",
+     "pid": "avenue",
+     "txt": "Đã dạo bờ biển: dấu tay Thành Long và tượng Lý Tiểu Long"
     }
    ],
    "food": [],
@@ -97,17 +102,12 @@
      "txt": "Ăn trưa, lựa chọn 2: ngỗng quay, cách bảo tàng 6–8 phút đi bộ. Cho bé: cơm xá xíu"
     },
     {
-     "t": "14:30",
-     "pid": "avenue",
-     "txt": "Bờ biển và Đại lộ Ngôi sao, 30–40 phút: lúc ấm nhất trong ngày, khoảng 14 °C. Nếu lạnh thì vào K11 MUSEA ngay cạnh cho ấm"
-    },
-    {
-     "t": "15:30",
+     "t": "15:00",
      "pid": "starferry",
-     "txt": "Tùy thích: Star Ferry sang Central rồi quay lại, mỗi chiều 10 phút. Trời lạnh nên ngồi trong khoang, đừng ngồi sát mạn"
+     "txt": "Star Ferry sang Central rồi quay lại, mỗi chiều 10 phút: lúc ấm nhất trong ngày, khoảng 14 °C. Từ chỗ ăn trưa đi bộ đến bến phà khoảng 20 phút. Trời lạnh nên ngồi trong khoang, đừng ngồi sát mạn"
     },
     {
-     "t": "16:30",
+     "t": "15:45",
      "pid": "",
      "txt": "Harbour City cạnh bến phà: trang trí Giáng sinh ở Ocean Terminal (đến 03.01), cửa hàng, ấm áp. Ăn tối sớm tại đó: Flat Iron Burger hoặc The Cheesecake Factory"
     },
@@ -126,7 +126,7 @@
     "shakeaos"
    ],
    "tip": "Đỉnh Peak dời sang 28.12: ngày 26 trên cao gió có thể rất mạnh. Nếu chưa đi WestK Christmas thì 26.12 mở đến 01:00, nhưng ở ngoài trời, buổi tối khoảng 10 °C và có gió.",
-   "rain": "Thay bờ biển và phà bằng K11 MUSEA và Harbour City."
+   "rain": "Thay phà bằng cách đi thẳng đến Harbour City hoặc K11 MUSEA."
   },
   {
    "id": "d27",
