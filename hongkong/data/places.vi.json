@@ -3971,5 +3971,51 @@
     "src": "Google Maps (ảnh của khách và chủ địa điểm)"
    }
   ]
+ },
+ {
+  "id": "maks",
+  "n": "Mak's Noodle",
+  "zh": "麥奀雲吞麵世家",
+  "lat": 22.283,
+  "lon": 114.15463,
+  "city": "hk",
+  "kind": "food",
+  "rating": "4.1",
+  "reviews": "2,397",
+  "gmaps": "https://maps.app.goo.gl/7BVbVyM8FAsnVp9f7",
+  "q": "Mak's Noodle 77 Wellington St Central",
+  "address": "77 Wellington St, Central, Hong Kong Island, Hong Kong",
+  "phone": "+852 2854 3810",
+  "hours": [
+   "Monday11 AM–9 PM",
+   "Tuesday11 AM–9 PM",
+   "Wednesday11 AM–9 PM",
+   "Thursday11 AM–9 PM",
+   "Friday(Christmas)11 AM–9 PM Hours might differ",
+   "Saturday(Boxing Day)11 AM–9 PM Hours might differ",
+   "Sunday11 AM–9 PM"
+  ],
+  "p": "HK$50–100",
+  "h": "11:00–21:00",
+  "c": "Mì hoành thánh",
+  "k": "mì hoành thánh sợi nhỏ, không cay",
+  "b": "Phần ăn nhỏ, đông khách du lịch",
+  "photos": [
+   {
+    "t": "img/maks/0-t.jpg",
+    "f": "img/maks/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/maks/1-t.jpg",
+    "f": "img/maks/1.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/maks/2-t.jpg",
+    "f": "img/maks/2.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
  }
 ]

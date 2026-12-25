@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25c",
+ "version": "2026-12-25d",
  "days": [
   {
    "id": "d24",
@@ -235,22 +235,28 @@
      "txt": "Xuống Central bằng xe buýt 15 hoặc minibus xanh số 1, khoảng 30–40 phút"
     },
     {
-     "t": "14:00",
+     "t": "13:40",
+     "pid": "maks",
+     "txt": "Ăn trưa tùy chọn nếu chưa ăn trên đỉnh: Mak's Noodle, mì hoành thánh. Cách bến cuối xe buýt khoảng 10 phút đi bộ, gần thang cuốn Mid-Levels"
+    },
+    {
+     "t": "14:15",
      "pid": "dingding",
      "txt": "Tàu điện Ding Ding qua Central, 20–30 phút. Tầng trên, hàng đầu. Người lớn HK$3,3, trẻ em HK$1,6"
     },
     {
-     "t": "14:45",
+     "t": "15:00",
      "pid": "escalator",
      "txt": "Tùy thích, nếu còn sức: thang cuốn Mid-Levels và ăn xế ở SoHo"
     },
     {
-     "t": "15:30",
+     "t": "15:45",
      "pid": "dorsett",
      "txt": "Về khách sạn bằng tàu điện ngầm từ Central. Ăn tối sớm gần khách sạn: Shake Shack ở Metroplaza (có xe đưa đón của khách sạn). Chuẩn bị cho Disney: liên kết vé và DPA trong app, kiểm tra giờ mở cửa công viên"
     }
    ],
    "food": [
+    "maks",
     "shakepeak",
     "peakpizza",
     "bubba",

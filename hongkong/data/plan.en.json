@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25c",
+ "version": "2026-12-25d",
  "days": [
   {
    "id": "d24",
@@ -235,22 +235,28 @@
      "txt": "Down by bus 15 or green minibus 1 to Central, about 30–40 minutes"
     },
     {
-     "t": "14:00",
+     "t": "13:40",
+     "pid": "maks",
+     "txt": "Lunch option if you didn't eat at the top: Mak's Noodle, wonton noodle soup. About 10 minutes on foot from the bus terminus, near the Mid-Levels Escalator"
+    },
+    {
+     "t": "14:15",
      "pid": "dingding",
      "txt": "Ding Ding tram through Central, 20–30 minutes. Upper deck, front row. HK$3.3 adult, HK$1.6 child"
     },
     {
-     "t": "14:45",
+     "t": "15:00",
      "pid": "escalator",
      "txt": "Optional, if you still have energy: Mid-Levels Escalator and an afternoon snack in SoHo"
     },
     {
-     "t": "15:30",
+     "t": "15:45",
      "pid": "dorsett",
      "txt": "Metro home from Central. Early dinner near the hotel: Shake Shack at Metroplaza (hotel shuttle). Disney prep: link the tickets and DPA in the app, check the park hours"
     }
    ],
    "food": [
+    "maks",
     "shakepeak",
     "peakpizza",
     "bubba",
