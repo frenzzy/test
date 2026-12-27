@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27a",
+ "version": "2026-12-27b",
  "days": [
   {
    "id": "d24",
@@ -179,67 +179,27 @@
    "city": "hk",
    "cover": "peak",
    "t": "Victoria Peak",
-   "sum": "A sunny day on the Peak: the Christmas village, a walk along Lugard Road and sunset over the harbour.",
+   "sum": "We rode the Peak Tram up, visited Sky Terrace 428 and came down by bus.",
    "items": [
     {
-     "t": "13:45",
+     "t": "✓",
+     "pid": "peaktram",
+     "txt": "Rode the Peak Tram up"
+    },
+    {
+     "t": "✓",
      "pid": "peak",
-     "txt": "The Peak. Christmas Village at Peak Road Garden (12:00–21:00): an 8 m tree, chalets with food and gifts"
+     "txt": "The Peak and Sky Terrace 428"
     },
     {
-     "t": "14:15",
+     "t": "✓",
      "pid": "",
-     "txt": "Lunch at the top: Peak Pizza, Shake Shack or Bubba Gump with a view"
-    },
-    {
-     "t": "15:15",
-     "pid": "",
-     "txt": "Lugard Road: a flat path from Peak Tower, with a free harbour viewpoint after about 20 minutes. Return the same way or do the full 3.5 km loop, about 1.5 hours with a child"
-    },
-    {
-     "t": "16:45",
-     "pid": "",
-     "txt": "Mount Austin Playground or the play area in Peak Galleria"
-    },
-    {
-     "t": "17:30",
-     "pid": "",
-     "txt": "Sunset at about 17:45 and the city lights. Optional: Sky Terrace 428, HK$80 adult, HK$50 child"
-    },
-    {
-     "t": "18:15",
-     "pid": "",
-     "txt": "Down by bus 15 or green minibus 1 to Central, about 30–40 minutes"
-    },
-    {
-     "t": "19:00",
-     "pid": "maks",
-     "txt": "Dinner option: Mak's Noodle, wonton noodle soup, about 10 minutes on foot from the bus terminus"
-    },
-    {
-     "t": "19:45",
-     "pid": "dingding",
-     "txt": "Optional, if you still have energy: Ding Ding tram through Central, 20–30 minutes. HK$3.3 adult, HK$1.6 child"
-    },
-    {
-     "t": "20:15",
-     "pid": "dorsett",
-     "txt": "Metro home from Central, about 30 minutes"
+     "txt": "Down by bus: there was a queue for the tram"
     }
    ],
-   "food": [
-    "peakpizza",
-    "shakepeak",
-    "bubba",
-    "falcone",
-    "maks",
-    "pizzaproj",
-    "thwcen",
-    "pici",
-    "shakeifc"
-   ],
-   "tip": "Clear, about 12 °C at the top in the afternoon and 8–9 °C by evening: jackets and hats. After sunset the Peak Tram queue down is usually long, so the bus or minibus is easier.",
-   "rain": "In fog or rain the Peak is pointless: have a calm indoor day at the malls near the hotel."
+   "food": [],
+   "tip": "",
+   "rain": ""
   },
   {
    "id": "d28",
@@ -247,45 +207,51 @@
    "w": "Mon",
    "iso": "2026-12-28",
    "city": "hk",
-   "cover": "ocean",
-   "t": "Ocean Park",
-   "sum": "A full day at the park: pandas, penguins, the aquarium and the cable car over the sea.",
+   "cover": "maritime",
+   "t": "Central waterfront",
+   "sum": "An easy day before Disneyland: the Maritime Museum, lunch at ifc mall, the Observation Wheel and the Star Ferry.",
    "items": [
     {
-     "t": "9:00",
+     "t": "11:00",
      "pid": "dorsett",
-     "txt": "Metro: Tai Wo Hau → Admiralty (no changes) → South Island Line → Ocean Park, about 45 minutes"
+     "txt": "Metro Tai Wo Hau → Central, no changes, about 45–50 minutes including the walk"
     },
     {
-     "t": "10:00",
-     "pid": "ocean",
-     "txt": "Morning at the Waterfront: pandas, Grand Aquarium, the Whiskers Harbour kids' area, carousels"
+     "t": "11:50",
+     "pid": "maritime",
+     "txt": "Maritime Museum at Pier 8. Nearby, by Pier 9, is Anchor Plaza with the 36-tonne anchor of the Seawise Giant tanker"
     },
     {
-     "t": "12:30",
-     "pid": "",
-     "txt": "Lunch downstairs: Neptune's by the aquarium window"
+     "t": "13:45",
+     "pid": "ifc",
+     "txt": "Lunch at ifc mall, a 5–12 minute walk. Easiest with kids: Shake Shack on level 4"
     },
     {
-     "t": "14:00",
-     "pid": "",
-     "txt": "Cable car to The Summit (shorter queue after lunch): penguins in Polar Adventure, Arctic Blast (OK at 121 cm). Go down on the Ocean Express train"
+     "t": "15:15",
+     "pid": "wheel",
+     "txt": "Observation Wheel. Optional: the AIA Carnival next to it, with rides and games"
     },
     {
-     "t": "17:00",
-     "pid": "",
-     "txt": "Dinner at The Southside (one station): N+ Burger or Chef's Cuts, home in about 45 minutes. Disney prep: link the tickets and DPA in the app, check the park hours"
+     "t": "17:15",
+     "pid": "starferry",
+     "txt": "Star Ferry from Pier 7 to Tsim Sha Tsui, a minute from the wheel. Sunset is at about 17:45, right on the water"
+    },
+    {
+     "t": "17:45",
+     "pid": "dorsett",
+     "txt": "Metro Tsim Sha Tsui → Tai Wo Hau on the same red line. Dinner near the hotel and an early night. Disney prep: link the tickets and DPA in the app, check the park hours"
     }
    ],
    "food": [
-    "tuxedos",
-    "neptune",
-    "pizzaois",
-    "nplus",
-    "chefscuts"
+    "shakeifc",
+    "pici",
+    "thwcen",
+    "pizzaproj",
+    "shakemp",
+    "ikeatw"
    ],
-   "tip": "Tickets: adult HK$538, child HK$269, usually HK$20–60 cheaper on Klook. Google lists Monday hours as 10:00–18:30; check the Daily Schedule on the park's website on the evening of 27.12. Forecast for 28.12: 12–17 °C, clear and cold in the morning, cloudy later, no rain. If the cable car stops, take the Ocean Express up.",
-   "rain": "Ocean Park in the rain: Grand Aquarium, pandas and penguins are indoors. The cable car may be stopped, so go up on the Ocean Express train."
+   "tip": "Everything is close, 5–12 minutes on foot. Forecast: 11–17 °C, clear and cold in the morning, cloudy later; windy by the water, so jackets and hats. The AIA Carnival runs 22.12–21.02 with a separate ticket; see Klook for the price.",
+   "rain": "Indoors: the Maritime Museum and ifc mall. The wheel and the ferry depend on the weather."
   },
   {
    "id": "d29",

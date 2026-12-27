@@ -812,14 +812,14 @@
   "lon": 114.17082,
   "city": "hk",
   "note": "Công viên biển: gấu trúc, chim cánh cụt, Grand Aquarium, cáp treo qua biển.",
-  "kind": "sight",
+  "kind": "extra",
   "short": "Ocean Park",
   "price": [
    "Người lớn (12+) HK$538, trẻ em (3–11 tuổi) HK$269, dưới 3 tuổi miễn phí.",
    "Trên Klook và Trip.com thường rẻ hơn HK$20–60. Ngày cao điểm có thể phụ thu."
   ],
   "tips": [
-   "Tháng 12.2025 mở cửa 10:00–19:00. Giờ ngày 28.12 xem trước một ngày trong Daily Schedule trên website.",
+   "Xem giờ mở cửa hôm trước trong Daily Schedule trên trang của công viên; theo Google, thứ Hai 10:00–18:30.",
    "Với chiều cao 121 cm: chơi được Arctic Blast, Merry-Go-Round, Sea Life Carousel, Balloons Up-Up-And-Away và cả khu Whiskers Harbour. Bumper Blaster chỉ từ 8 tuổi.",
    "Cáp treo và tàu leo núi Ocean Express đã gồm trong vé. Buổi sáng cáp treo đông — nên đi sau bữa trưa.",
    "Chương trình mùa đông Winter Gala năm 2026 chưa được xác nhận."
@@ -4153,6 +4153,135 @@
    {
     "t": "img/ikeatw/2-t.jpg",
     "f": "img/ikeatw/2.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
+ },
+ {
+  "id": "maritime",
+  "zh": "香港海事博物館",
+  "lat": 22.28661,
+  "lon": 114.162,
+  "rating": "4.3",
+  "reviews": "1,863",
+  "q": "Hong Kong Maritime Museum",
+  "website": "https://www.hkmaritimemuseum.org/",
+  "phone": "+852 3713 2500",
+  "address": "Central Pier No. 8, Man Kwong St, Central, Hong Kong",
+  "n": "Bảo tàng Hàng hải Hồng Kông",
+  "short": "Bảo tàng Hàng hải",
+  "note": "Lịch sử hàng hải và cảng, mô hình tàu, khu tương tác. Ở bến số 8 bên cảng.",
+  "price": "Người lớn HK$30, trẻ em (3–18 tuổi) HK$15.",
+  "dur": "1,5 giờ",
+  "kids": "Khu tương tác và mô hình tàu. Gần đó có mỏ neo khổng lồ ở Anchor Plaza.",
+  "tips": [
+   "Ngày thường 9:30–17:30.",
+   "Anchor Plaza nằm giữa vòng quay và bến số 9."
+  ],
+  "city": "hk",
+  "kind": "sight",
+  "hours": [
+   "Monday9:30 AM–5:30 PM",
+   "Tuesday9:30 AM–5:30 PM",
+   "Wednesday9:30 AM–5:30 PM",
+   "Thursday9:30 AM–5:30 PM",
+   "Friday9:30 AM–5:30 PM",
+   "Saturday10 AM–7 PM",
+   "Sunday10 AM–7 PM"
+  ],
+  "photos": [
+   {
+    "t": "img/maritime/0-t.jpg",
+    "f": "img/maritime/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/maritime/1-t.jpg",
+    "f": "img/maritime/1.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
+ },
+ {
+  "id": "ifc",
+  "zh": "國際金融中心商場",
+  "lat": 22.2851,
+  "lon": 114.1584,
+  "rating": "4.2",
+  "reviews": "17,141",
+  "q": "ifc mall Hong Kong",
+  "website": "https://ifc.com.hk/",
+  "phone": "+852 2295 3308",
+  "address": "8 Finance St, Central, Hong Kong",
+  "n": "ifc mall",
+  "short": "ifc mall",
+  "note": "Trung tâm thương mại lớn cạnh bờ cảng, hàng chục quán ăn, có trang trí Giáng sinh.",
+  "dur": "1–1,5 giờ",
+  "kids": "Shake Shack ở tầng 4, nhìn ra cảng.",
+  "price": "Vào cửa miễn phí.",
+  "city": "hk",
+  "kind": "sight",
+  "hours": [
+   "Monday10 AM–10 PM",
+   "Tuesday10 AM–10 PM",
+   "Wednesday10 AM–10 PM",
+   "Thursday10 AM–10 PM",
+   "Friday10 AM–10 PM",
+   "Saturday10 AM–10 PM",
+   "Sunday10 AM–10 PM"
+  ],
+  "photos": [
+   {
+    "t": "img/ifc/0-t.jpg",
+    "f": "img/ifc/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/ifc/1-t.jpg",
+    "f": "img/ifc/1.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   }
+  ]
+ },
+ {
+  "id": "wheel",
+  "zh": "香港摩天輪",
+  "lat": 22.28529,
+  "lon": 114.16172,
+  "rating": "4.3",
+  "reviews": "14,798",
+  "q": "Hong Kong Observation Wheel",
+  "phone": "+852 2339 0777",
+  "address": "33 Man Kwong St, Central, Hong Kong",
+  "n": "Vòng quay Hồng Kông",
+  "short": "Vòng quay",
+  "note": "Vòng quay trên bờ cảng Central, ngắm toàn cảnh vịnh.",
+  "price": "Người lớn HK$20, trẻ em 3–11 tuổi HK$10.",
+  "dur": "30–60 phút kể cả xếp hàng",
+  "kids": "Cabin kín. Ngay cạnh là AIA Carnival: trò chơi, vé riêng.",
+  "tips": [
+   "Thứ Hai–thứ Năm 12:00–22:00, lượt cuối 21:30."
+  ],
+  "city": "hk",
+  "kind": "sight",
+  "hours": [
+   "Monday12–10 PM",
+   "Tuesday12–10 PM",
+   "Wednesday12–10 PM",
+   "Thursday12–10 PM",
+   "Friday11 AM–11 PM",
+   "Saturday11 AM–11 PM",
+   "Sunday11 AM–11 PM"
+  ],
+  "photos": [
+   {
+    "t": "img/wheel/0-t.jpg",
+    "f": "img/wheel/0.jpg",
+    "src": "Google Maps (ảnh của khách và chủ địa điểm)"
+   },
+   {
+    "t": "img/wheel/1-t.jpg",
+    "f": "img/wheel/1.jpg",
     "src": "Google Maps (ảnh của khách và chủ địa điểm)"
    }
   ]

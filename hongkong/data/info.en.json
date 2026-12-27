@@ -49,7 +49,7 @@
   {
    "h": "Weather and what to pack",
    "li": [
-    "Forecast as of 27.12: 28.12 — 12–17 °C, clear in the morning, cloudy later; 29.12 — 16–20 °C, light rain possible in the morning and evening; 30.12 — 19–22 °C.",
+    "Forecast as of the evening of 27.12: 28.12 — 11–17 °C, clear in the morning, cloudy later; 29.12 — 16–20 °C, light rain possible in the morning and evening; 30.12 — 19–22 °C.",
     "In Shenzhen on 30–31.12: 24–25 °C by day, about 15 °C at night. It cools to 7 °C by the night of 01.01, and 02.01 is 5–15 °C. A forecast this far ahead may still change.",
     "The Peak is 3–4 °C colder than the city, 8–9 °C on the evening of 27.12: warm jacket, hat and gloves, especially for the kids.",
     "Dress in layers: T-shirt, sweater or fleece, windproof jacket. Long trousers, comfortable closed shoes, a small umbrella.",
@@ -137,11 +137,6 @@
    "txt": "Message the Qiuguo hotel on Trip.com to confirm they accept foreigners with passports"
   },
   {
-   "id": "tickets",
-   "when": "27.12",
-   "txt": "Ocean Park on 28.12 (Klook)"
-  },
-  {
    "id": "esim",
    "when": "by 24.12",
    "txt": "\"China + Hong Kong\" eSIM for each phone. Link tickets in the Hong Kong Disneyland app, save QR codes offline"
@@ -165,11 +160,6 @@
    "id": "splendid",
    "when": "morning of 31.12",
    "txt": "Splendid China: evening ticket on Trip.com by passport, buy on the morning of 31.12 once the weather is clear"
-  },
-  {
-   "id": "ocean",
-   "when": "27.12",
-   "txt": "Ocean Park hours for 28.12: Daily Schedule on the park's website"
   },
   {
    "id": "disneyapp",

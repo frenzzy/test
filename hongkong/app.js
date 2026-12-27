@@ -83,6 +83,7 @@ const BUY = {
   peaktram: [['Klook', 'https://www.klook.com/activity/765-peak-tram-sky-terrace-hongkong/']],
   peak: [['Klook', 'https://www.klook.com/activity/765-peak-tram-sky-terrace-hongkong/']],
   ocean: [['Klook', 'https://www.klook.com/activity/23-ocean-park-hong-kong-hong-kong/']],
+  wheel: [['AIA Carnival, Klook', 'https://www.klook.com/en-HK/activity/101018-aiacarnival/']],
   disney: [['Disneyland', 'https://www.hongkongdisneyland.com/book/general-tickets/']],
   splendid: [['Trip.com', 'https://www.trip.com/travel-guide/attraction/shenzhen/splendid-china-and-folk-culture-villages-75867'], ['Klook', 'https://www.klook.com/activity/9338-splendid-china-folk-village-ticket-guangdong/']],
   octharbour: [['Nickelodeon, Klook', 'https://www.klook.com/activity/230966-shen-zhen-nick-playtime/']],

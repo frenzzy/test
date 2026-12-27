@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27a",
+ "version": "2026-12-27b",
  "days": [
   {
    "id": "d24",
@@ -179,67 +179,27 @@
    "city": "hk",
    "cover": "peak",
    "t": "Đỉnh Victoria Peak",
-   "sum": "Ngày nắng trên Peak: làng Giáng sinh, đi dạo Lugard Road và ngắm hoàng hôn trên vịnh.",
+   "sum": "Đã lên bằng Peak Tram, thăm Sky Terrace 428 và xuống bằng xe buýt.",
    "items": [
     {
-     "t": "13:45",
+     "t": "✓",
+     "pid": "peaktram",
+     "txt": "Đã lên bằng Peak Tram"
+    },
+    {
+     "t": "✓",
      "pid": "peak",
-     "txt": "Đỉnh Peak. Làng Giáng sinh ở Peak Road Garden (12:00–21:00): cây thông 8 m, các gian nhà gỗ bán đồ ăn và quà"
+     "txt": "Đỉnh Peak và Sky Terrace 428"
     },
     {
-     "t": "14:15",
+     "t": "✓",
      "pid": "",
-     "txt": "Ăn trưa trên đỉnh: Peak Pizza, Shake Shack hoặc Bubba Gump có view"
-    },
-    {
-     "t": "15:15",
-     "pid": "",
-     "txt": "Lugard Road: đường bằng phẳng từ Peak Tower, khoảng 20 phút là tới điểm ngắm vịnh miễn phí. Quay lại đường cũ hoặc đi hết vòng 3,5 km, có trẻ em thì khoảng 1,5 giờ"
-    },
-    {
-     "t": "16:45",
-     "pid": "",
-     "txt": "Sân chơi Mount Austin hoặc khu vui chơi trong Peak Galleria"
-    },
-    {
-     "t": "17:30",
-     "pid": "",
-     "txt": "Hoàng hôn khoảng 17:45 và ánh đèn thành phố. Tùy thích: Sky Terrace 428, người lớn HK$80, trẻ em HK$50"
-    },
-    {
-     "t": "18:15",
-     "pid": "",
-     "txt": "Xuống Central bằng xe buýt 15 hoặc minibus xanh số 1, khoảng 30–40 phút"
-    },
-    {
-     "t": "19:00",
-     "pid": "maks",
-     "txt": "Ăn tối tùy chọn: Mak's Noodle, mì hoành thánh, cách bến cuối xe buýt khoảng 10 phút đi bộ"
-    },
-    {
-     "t": "19:45",
-     "pid": "dingding",
-     "txt": "Tùy thích, nếu còn sức: tàu điện Ding Ding qua Central, 20–30 phút. Người lớn HK$3,3, trẻ em HK$1,6"
-    },
-    {
-     "t": "20:15",
-     "pid": "dorsett",
-     "txt": "Về khách sạn bằng tàu điện ngầm từ Central, khoảng 30 phút"
+     "txt": "Xuống bằng xe buýt vì hàng chờ Peak Tram đông"
     }
    ],
-   "food": [
-    "peakpizza",
-    "shakepeak",
-    "bubba",
-    "falcone",
-    "maks",
-    "pizzaproj",
-    "thwcen",
-    "pici",
-    "shakeifc"
-   ],
-   "tip": "Trời quang, trên đỉnh buổi chiều khoảng 12 °C, tối 8–9 °C: mang áo khoác và mũ. Sau hoàng hôn hàng chờ Peak Tram đi xuống thường dài, đi xe buýt hoặc minibus tiện hơn.",
-   "rain": "Trời sương mù hoặc mưa thì lên Peak không đáng: nghỉ ngơi trong nhà, các trung tâm thương mại gần khách sạn."
+   "food": [],
+   "tip": "",
+   "rain": ""
   },
   {
    "id": "d28",
@@ -247,45 +207,51 @@
    "w": "T2",
    "iso": "2026-12-28",
    "city": "hk",
-   "cover": "ocean",
-   "t": "Ocean Park",
-   "sum": "Cả ngày ở công viên: gấu trúc, chim cánh cụt, thủy cung, cáp treo trên biển.",
+   "cover": "maritime",
+   "t": "Bờ cảng Central",
+   "sum": "Ngày nhẹ nhàng trước Disneyland: Bảo tàng Hàng hải, ăn trưa ở ifc mall, vòng quay và phà Star Ferry.",
    "items": [
     {
-     "t": "9:00",
+     "t": "11:00",
      "pid": "dorsett",
-     "txt": "Tàu điện ngầm: Tai Wo Hau → Admiralty (không đổi tuyến) → South Island Line → Ocean Park, khoảng 45 phút"
+     "txt": "Tàu điện ngầm Tai Wo Hau → Central, không đổi tuyến, khoảng 45–50 phút kể cả đi bộ"
     },
     {
-     "t": "10:00",
-     "pid": "ocean",
-     "txt": "Buổi sáng ở Waterfront: gấu trúc, Grand Aquarium, khu trẻ em Whiskers Harbour, vòng quay ngựa gỗ"
+     "t": "11:50",
+     "pid": "maritime",
+     "txt": "Bảo tàng Hàng hải ở bến số 8. Gần đó, cạnh bến số 9, là Anchor Plaza với mỏ neo 36 tấn của tàu chở dầu Seawise Giant"
     },
     {
-     "t": "12:30",
-     "pid": "",
-     "txt": "Ăn trưa ở tầng dưới: Neptune's cạnh cửa kính thủy cung"
+     "t": "13:45",
+     "pid": "ifc",
+     "txt": "Ăn trưa ở ifc mall, đi bộ 5–12 phút. Đi cùng trẻ em thì tiện nhất là Shake Shack ở tầng 4"
     },
     {
-     "t": "14:00",
-     "pid": "",
-     "txt": "Cáp treo lên The Summit (sau bữa trưa đỡ đông hơn): chim cánh cụt ở Polar Adventure, Arctic Blast (trẻ cao từ 121 cm chơi được). Xuống bằng tàu Ocean Express"
+     "t": "15:15",
+     "pid": "wheel",
+     "txt": "Vòng quay ngắm cảnh. Tùy thích: hội chợ AIA Carnival ngay bên cạnh, có trò chơi"
     },
     {
-     "t": "17:00",
-     "pid": "",
-     "txt": "Ăn tối ở The Southside (một ga): N+ Burger hoặc Chef's Cuts, về khách sạn khoảng 45 phút. Chuẩn bị cho Disney: liên kết vé và DPA trong app, kiểm tra giờ mở cửa công viên"
+     "t": "17:15",
+     "pid": "starferry",
+     "txt": "Phà Star Ferry từ bến số 7 sang Tsim Sha Tsui, cách vòng quay một phút. Hoàng hôn khoảng 17:45, đúng lúc ở trên mặt nước"
+    },
+    {
+     "t": "17:45",
+     "pid": "dorsett",
+     "txt": "Tàu điện ngầm Tsim Sha Tsui → Tai Wo Hau, cùng tuyến màu đỏ. Ăn tối gần khách sạn và ngủ sớm. Chuẩn bị cho Disney: liên kết vé và DPA trong app, kiểm tra giờ mở cửa công viên"
     }
    ],
    "food": [
-    "tuxedos",
-    "neptune",
-    "pizzaois",
-    "nplus",
-    "chefscuts"
+    "shakeifc",
+    "pici",
+    "thwcen",
+    "pizzaproj",
+    "shakemp",
+    "ikeatw"
    ],
-   "tip": "Vé: người lớn HK$538, trẻ em HK$269, trên Klook thường rẻ hơn HK$20–60. Theo Google, thứ Hai mở cửa 10:00–18:30; tối 27.12 kiểm tra Daily Schedule trên trang của công viên. Dự báo 28.12: 12–17 °C, sáng quang và lạnh, sau đó nhiều mây, không mưa. Nếu cáp treo ngừng chạy thì lên bằng tàu Ocean Express.",
-   "rain": "Ocean Park khi mưa: Grand Aquarium, gấu trúc, chim cánh cụt đều trong nhà. Cáp treo có thể ngừng chạy, khi đó lên núi bằng tàu Ocean Express."
+   "tip": "Mọi nơi đều gần nhau, đi bộ 5–12 phút. Dự báo: 11–17 °C, sáng quang và lạnh, sau đó nhiều mây; ven biển có gió, mang áo khoác và mũ. AIA Carnival diễn ra 22.12–21.02, vé riêng, xem giá trên Klook.",
+   "rain": "Trong nhà: Bảo tàng Hàng hải và ifc mall. Vòng quay và phà tùy thời tiết."
   },
   {
    "id": "d29",
