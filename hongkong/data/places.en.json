@@ -4285,5 +4285,38 @@
     "src": "Google Maps (visitors’ and owners’ photos)"
    }
   ]
+ },
+ {
+  "id": "carnival",
+  "zh": "友邦嘉年華",
+  "lat": 22.28336,
+  "lon": 114.1629,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.2",
+  "reviews": "399",
+  "q": "AIA Carnival Central Harbourfront Event Space",
+  "website": "https://www.aiacarnival.com/",
+  "address": "Central Harbourfront Event Space, 9 Lung Wo Rd, Central, Hong Kong",
+  "n": "AIA Carnival",
+  "short": "AIA Carnival",
+  "note": "A funfair with rides and games on the Central waterfront, next to the Observation Wheel. Until 21.02.2027.",
+  "price": [
+   "28.12 is a standard day. Online: adult HK$160 with 10 tokens, child 3–11 HK$105 with 7 tokens.",
+   "On site it costs more: HK$20 extra per adult, HK$5 per child."
+  ],
+  "dur": "1.5–2 h",
+  "kids": "Rides from 4 tokens, games from 2. Check the height limit at each ride.",
+  "tips": [
+   "Open 11:00–23:00 on 28.12, last entry 22:30.",
+   "Circus POP needs a separate ticket."
+  ],
+  "photos": [
+   {
+    "t": "img/carnival/0-t.jpg",
+    "f": "img/carnival/0.jpg",
+    "src": "Google Maps (visitors’ and owners’ photos)"
+   }
+  ]
  }
 ]

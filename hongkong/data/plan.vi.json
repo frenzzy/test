@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27b",
+ "version": "2026-12-27c",
  "days": [
   {
    "id": "d24",
@@ -209,7 +209,7 @@
    "city": "hk",
    "cover": "maritime",
    "t": "Bờ cảng Central",
-   "sum": "Ngày nhẹ nhàng trước Disneyland: Bảo tàng Hàng hải, ăn trưa ở ifc mall, vòng quay và phà Star Ferry.",
+   "sum": "Ngày nhẹ nhàng trước Disneyland: Bảo tàng Hàng hải, ăn trưa ở ifc mall, vòng quay, AIA Carnival và phà Star Ferry.",
    "items": [
     {
      "t": "11:00",
@@ -229,15 +229,20 @@
     {
      "t": "15:15",
      "pid": "wheel",
-     "txt": "Vòng quay ngắm cảnh. Tùy thích: hội chợ AIA Carnival ngay bên cạnh, có trò chơi"
+     "txt": "Vòng quay ngắm cảnh khi trời còn sáng"
     },
     {
-     "t": "17:15",
+     "t": "16:00",
+     "pid": "carnival",
+     "txt": "AIA Carnival cạnh vòng quay: trò chơi trả bằng xu, xu có sẵn trong vé"
+    },
+    {
+     "t": "18:00",
      "pid": "starferry",
-     "txt": "Phà Star Ferry từ bến số 7 sang Tsim Sha Tsui, cách vòng quay một phút. Hoàng hôn khoảng 17:45, đúng lúc ở trên mặt nước"
+     "txt": "Phà Star Ferry từ bến số 7 sang Tsim Sha Tsui, lúc thành phố lên đèn. Nếu mệt thì về sớm hơn"
     },
     {
-     "t": "17:45",
+     "t": "18:30",
      "pid": "dorsett",
      "txt": "Tàu điện ngầm Tsim Sha Tsui → Tai Wo Hau, cùng tuyến màu đỏ. Ăn tối gần khách sạn và ngủ sớm. Chuẩn bị cho Disney: liên kết vé và DPA trong app, kiểm tra giờ mở cửa công viên"
     }
@@ -250,7 +255,7 @@
     "shakemp",
     "ikeatw"
    ],
-   "tip": "Mọi nơi đều gần nhau, đi bộ 5–12 phút. Dự báo: 11–17 °C, sáng quang và lạnh, sau đó nhiều mây; ven biển có gió, mang áo khoác và mũ. AIA Carnival diễn ra 22.12–21.02, vé riêng, xem giá trên Klook.",
+   "tip": "Mọi nơi đều gần nhau, đi bộ 5–12 phút. Dự báo: 11–17 °C, sáng quang và lạnh, sau đó nhiều mây; ven biển có gió, mang áo khoác và mũ. Vé hội chợ mua online rẻ hơn: người lớn HK$160, trẻ em HK$105.",
    "rain": "Trong nhà: Bảo tàng Hàng hải và ifc mall. Vòng quay và phà tùy thời tiết."
   },
   {

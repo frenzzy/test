@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27b",
+ "version": "2026-12-27c",
  "days": [
   {
    "id": "d24",
@@ -209,7 +209,7 @@
    "city": "hk",
    "cover": "maritime",
    "t": "Central waterfront",
-   "sum": "An easy day before Disneyland: the Maritime Museum, lunch at ifc mall, the Observation Wheel and the Star Ferry.",
+   "sum": "An easy day before Disneyland: the Maritime Museum, lunch at ifc mall, the Observation Wheel, the AIA Carnival and the Star Ferry.",
    "items": [
     {
      "t": "11:00",
@@ -229,15 +229,20 @@
     {
      "t": "15:15",
      "pid": "wheel",
-     "txt": "Observation Wheel. Optional: the AIA Carnival next to it, with rides and games"
+     "txt": "Observation Wheel while it is still light"
     },
     {
-     "t": "17:15",
+     "t": "16:00",
+     "pid": "carnival",
+     "txt": "AIA Carnival next to the wheel: rides and games paid with tokens, which come with the ticket"
+    },
+    {
+     "t": "18:00",
      "pid": "starferry",
-     "txt": "Star Ferry from Pier 7 to Tsim Sha Tsui, a minute from the wheel. Sunset is at about 17:45, right on the water"
+     "txt": "Star Ferry from Pier 7 to Tsim Sha Tsui, with the city lights on. If we get tired, we leave earlier"
     },
     {
-     "t": "17:45",
+     "t": "18:30",
      "pid": "dorsett",
      "txt": "Metro Tsim Sha Tsui → Tai Wo Hau on the same red line. Dinner near the hotel and an early night. Disney prep: link the tickets and DPA in the app, check the park hours"
     }
@@ -250,7 +255,7 @@
     "shakemp",
     "ikeatw"
    ],
-   "tip": "Everything is close, 5–12 minutes on foot. Forecast: 11–17 °C, clear and cold in the morning, cloudy later; windy by the water, so jackets and hats. The AIA Carnival runs 22.12–21.02 with a separate ticket; see Klook for the price.",
+   "tip": "Everything is close, 5–12 minutes on foot. Forecast: 11–17 °C, clear and cold in the morning, cloudy later; windy by the water, so jackets and hats. Carnival tickets are cheaper online: adult HK$160, child HK$105.",
    "rain": "Indoors: the Maritime Museum and ifc mall. The wheel and the ferry depend on the weather."
   },
   {

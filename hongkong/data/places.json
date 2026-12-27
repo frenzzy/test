@@ -4285,5 +4285,38 @@
     "src": "Google Maps (фото посетителей и владельцев)"
    }
   ]
+ },
+ {
+  "id": "carnival",
+  "zh": "友邦嘉年華",
+  "lat": 22.28336,
+  "lon": 114.1629,
+  "city": "hk",
+  "kind": "sight",
+  "rating": "4.2",
+  "reviews": "399",
+  "q": "AIA Carnival Central Harbourfront Event Space",
+  "website": "https://www.aiacarnival.com/",
+  "address": "Central Harbourfront Event Space, 9 Lung Wo Rd, Central, Hong Kong",
+  "n": "Карнавал AIA",
+  "short": "Карнавал AIA",
+  "note": "Ярмарка с аттракционами и играми на набережной Central, рядом с колесом обозрения. До 21.02.2027.",
+  "price": [
+   "28.12 обычный день. Онлайн: взрослый HK$160 с 10 жетонами, ребёнок 3–11 лет HK$105 с 7 жетонами.",
+   "На месте дороже: взрослый на HK$20, детский на HK$5."
+  ],
+  "dur": "1,5–2 ч",
+  "kids": "Аттракционы от 4 жетонов, игры от 2. Ограничения по росту смотреть у каждого аттракциона.",
+  "tips": [
+   "28.12 открыт 11:00–23:00, вход до 22:30.",
+   "Цирк Circus POP — отдельный билет."
+  ],
+  "photos": [
+   {
+    "t": "img/carnival/0-t.jpg",
+    "f": "img/carnival/0.jpg",
+    "src": "Google Maps (фото посетителей и владельцев)"
+   }
+  ]
  }
 ]
