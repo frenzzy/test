@@ -49,9 +49,9 @@
   {
    "h": "Thời tiết và đồ cần mang",
    "li": [
-    "Theo dự báo tối 25.12: 26.12 — 11–14 °C và gió mạnh, 27.12 — 9–15 °C, 28.12 — 12–17 °C, 29.12 — 16–21 °C.",
+    "Theo dự báo ngày 27.12: 28.12 — 12–17 °C, sáng quang, sau đó nhiều mây; 29.12 — 16–20 °C, sáng và tối có thể mưa nhỏ; 30.12 — 19–22 °C.",
     "Ở Thâm Quyến 30–31.12: ban ngày 24–25 °C, ban đêm khoảng 15 °C. Đêm 01.01 lạnh xuống 7 °C, ngày 02.01 là 5–15 °C. Dự báo xa như vậy vẫn có thể thay đổi.",
-    "Ngày 28.12 trên đỉnh Peak lạnh hơn dưới phố 3–4 °C: mang áo khoác ấm, mũ và găng tay, nhất là cho trẻ em. Ngày 26.12 gió lạnh ở ven biển và trên phà.",
+    "Trên đỉnh Peak lạnh hơn dưới phố 3–4 °C, tối 27.12 là 8–9 °C: mang áo khoác ấm, mũ và găng tay, nhất là cho trẻ em.",
     "Mặc nhiều lớp: áo thun, áo len hoặc áo nỉ, áo khoác chắn gió. Quần dài, giày kín thoải mái, một chiếc ô nhỏ.",
     "Nhiệt độ của từng ngày tự cập nhật: Hồng Kông theo Đài Thiên văn Hồng Kông, Thâm Quyến theo Open-Meteo."
    ]
@@ -129,7 +129,7 @@
   {
    "id": "arrival",
    "when": "trước 30.12",
-   "txt": "Thẻ nhập cảnh Trung Quốc trực tuyến cho từng người (điền online được từ 20.11.2025, đỡ mất thời gian ở cửa khẩu) — ứng dụng hoặc trang web của National Immigration Administration. Điền vào ngày 28.12 (ngày nhẹ nhàng)"
+   "txt": "Thẻ nhập cảnh Trung Quốc trực tuyến cho từng người (điền online được từ 20.11.2025, đỡ mất thời gian ở cửa khẩu) — ứng dụng hoặc trang web của National Immigration Administration. Điền vào tối 28.12"
   },
   {
    "id": "hotelok",
@@ -137,14 +137,9 @@
    "txt": "Nhắn khách sạn Qiuguo trên Trip.com: xác nhận họ nhận khách nước ngoài bằng hộ chiếu"
   },
   {
-   "id": "peak",
-   "when": "trước 28.12",
-   "txt": "Peak Tram + Sky Terrace ngày 28.12 (combo HK$182 / trẻ em HK$118) — online hoặc trên Klook, có mặt ở ga tàu lúc 9:30"
-  },
-  {
    "id": "tickets",
-   "when": "ngay bây giờ",
-   "txt": "Ocean Park ngày 27.12 (Klook)"
+   "when": "27.12",
+   "txt": "Ocean Park ngày 28.12 (Klook)"
   },
   {
    "id": "esim",
@@ -173,8 +168,8 @@
   },
   {
    "id": "ocean",
-   "when": "26.12",
-   "txt": "Giờ mở cửa Ocean Park ngày 27.12 — Daily Schedule trên trang của công viên"
+   "when": "27.12",
+   "txt": "Giờ mở cửa Ocean Park ngày 28.12 — Daily Schedule trên trang của công viên"
   },
   {
    "id": "disneyapp",

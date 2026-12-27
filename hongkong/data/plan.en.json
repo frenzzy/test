@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25f",
+ "version": "2026-12-27a",
  "days": [
   {
    "id": "d24",
@@ -177,6 +177,76 @@
    "w": "Sun",
    "iso": "2026-12-27",
    "city": "hk",
+   "cover": "peak",
+   "t": "Victoria Peak",
+   "sum": "A sunny day on the Peak: the Christmas village, a walk along Lugard Road and sunset over the harbour.",
+   "items": [
+    {
+     "t": "13:45",
+     "pid": "peak",
+     "txt": "The Peak. Christmas Village at Peak Road Garden (12:00–21:00): an 8 m tree, chalets with food and gifts"
+    },
+    {
+     "t": "14:15",
+     "pid": "",
+     "txt": "Lunch at the top: Peak Pizza, Shake Shack or Bubba Gump with a view"
+    },
+    {
+     "t": "15:15",
+     "pid": "",
+     "txt": "Lugard Road: a flat path from Peak Tower, with a free harbour viewpoint after about 20 minutes. Return the same way or do the full 3.5 km loop, about 1.5 hours with a child"
+    },
+    {
+     "t": "16:45",
+     "pid": "",
+     "txt": "Mount Austin Playground or the play area in Peak Galleria"
+    },
+    {
+     "t": "17:30",
+     "pid": "",
+     "txt": "Sunset at about 17:45 and the city lights. Optional: Sky Terrace 428, HK$80 adult, HK$50 child"
+    },
+    {
+     "t": "18:15",
+     "pid": "",
+     "txt": "Down by bus 15 or green minibus 1 to Central, about 30–40 minutes"
+    },
+    {
+     "t": "19:00",
+     "pid": "maks",
+     "txt": "Dinner option: Mak's Noodle, wonton noodle soup, about 10 minutes on foot from the bus terminus"
+    },
+    {
+     "t": "19:45",
+     "pid": "dingding",
+     "txt": "Optional, if you still have energy: Ding Ding tram through Central, 20–30 minutes. HK$3.3 adult, HK$1.6 child"
+    },
+    {
+     "t": "20:15",
+     "pid": "dorsett",
+     "txt": "Metro home from Central, about 30 minutes"
+    }
+   ],
+   "food": [
+    "peakpizza",
+    "shakepeak",
+    "bubba",
+    "falcone",
+    "maks",
+    "pizzaproj",
+    "thwcen",
+    "pici",
+    "shakeifc"
+   ],
+   "tip": "Clear, about 12 °C at the top in the afternoon and 8–9 °C by evening: jackets and hats. After sunset the Peak Tram queue down is usually long, so the bus or minibus is easier.",
+   "rain": "In fog or rain the Peak is pointless: have a calm indoor day at the malls near the hotel."
+  },
+  {
+   "id": "d28",
+   "d": "28.12",
+   "w": "Mon",
+   "iso": "2026-12-28",
+   "city": "hk",
    "cover": "ocean",
    "t": "Ocean Park",
    "sum": "A full day at the park: pandas, penguins, the aquarium and the cable car over the sea.",
@@ -202,9 +272,9 @@
      "txt": "Cable car to The Summit (shorter queue after lunch): penguins in Polar Adventure, Arctic Blast (OK at 121 cm). Go down on the Ocean Express train"
     },
     {
-     "t": "17:30",
+     "t": "17:00",
      "pid": "",
-     "txt": "Dinner at The Southside (one station): N+ Burger or Chef's Cuts, home in about 45 minutes"
+     "txt": "Dinner at The Southside (one station): N+ Burger or Chef's Cuts, home in about 45 minutes. Disney prep: link the tickets and DPA in the app, check the park hours"
     }
    ],
    "food": [
@@ -214,80 +284,8 @@
     "nplus",
     "chefscuts"
    ],
-   "tip": "Tickets: adult HK$538, child HK$269, usually HK$20–60 cheaper on Klook. Check the 27.12 opening hours the day before in the Daily Schedule on the park's website (in December 2025 it was 10:00–19:00). Forecast for 27.12: sunny, 9–15 °C, windy in the morning. Wind may stop the cable car — then take the Ocean Express up.",
+   "tip": "Tickets: adult HK$538, child HK$269, usually HK$20–60 cheaper on Klook. Google lists Monday hours as 10:00–18:30; check the Daily Schedule on the park's website on the evening of 27.12. Forecast for 28.12: 12–17 °C, clear and cold in the morning, cloudy later, no rain. If the cable car stops, take the Ocean Express up.",
    "rain": "Ocean Park in the rain: Grand Aquarium, pandas and penguins are indoors. The cable car may be stopped, so go up on the Ocean Express train."
-  },
-  {
-   "id": "d28",
-   "d": "28.12",
-   "w": "Mon",
-   "iso": "2026-12-28",
-   "city": "hk",
-   "cover": "peak",
-   "t": "The Peak and the Ding Ding tram",
-   "sum": "A sunny morning on the Peak, lunch at the top, down by bus and a Ding Ding tram ride. Home by evening — Disneyland is tomorrow.",
-   "items": [
-    {
-     "t": "8:45",
-     "pid": "dorsett",
-     "txt": "Metro to Central (no changes, about 30 minutes), exit J2, then a 10–15 minute walk to Garden Road"
-    },
-    {
-     "t": "9:30",
-     "pid": "peaktram",
-     "txt": "Peak Tram while the boarding queue is short. Buy the Sky Terrace combo online in advance"
-    },
-    {
-     "t": "10:00",
-     "pid": "peak",
-     "txt": "Sky Terrace 428 and the loop walk around the Peak. Morning is better: clouds are forecast later"
-    },
-    {
-     "t": "11:45",
-     "pid": "",
-     "txt": "Lunch at the top: Shake Shack, Peak Pizza or Bubba Gump (from 12:00)"
-    },
-    {
-     "t": "13:00",
-     "pid": "",
-     "txt": "Down by bus 15 or green minibus 1 to Central, about 30–40 minutes"
-    },
-    {
-     "t": "13:40",
-     "pid": "maks",
-     "txt": "Lunch option if you didn't eat at the top: Mak's Noodle, wonton noodle soup. About 10 minutes on foot from the bus terminus, near the Mid-Levels Escalator"
-    },
-    {
-     "t": "14:15",
-     "pid": "dingding",
-     "txt": "Ding Ding tram through Central, 20–30 minutes. Upper deck, front row. HK$3.3 adult, HK$1.6 child"
-    },
-    {
-     "t": "15:00",
-     "pid": "escalator",
-     "txt": "Optional, if you still have energy: Mid-Levels Escalator and an afternoon snack in SoHo"
-    },
-    {
-     "t": "15:45",
-     "pid": "dorsett",
-     "txt": "Metro home from Central. Early dinner near the hotel: Shake Shack at Metroplaza (hotel shuttle). Disney prep: link the tickets and DPA in the app, check the park hours"
-    }
-   ],
-   "food": [
-    "maks",
-    "shakepeak",
-    "peakpizza",
-    "bubba",
-    "falcone",
-    "pizzaproj",
-    "thwcen",
-    "pici",
-    "shakeifc",
-    "shakemp",
-    "feather"
-   ],
-   "tip": "The Peak is 3–4 °C colder than the city (12–17 °C below): jackets and hats. For a calmer day, swap the Peak for the Braemar Hill viewpoint: metro to Tin Hau, minibus 49M and 10–15 minutes on the trail.",
-   "rain": "In fog or rain the Peak is pointless: have a calm indoor day at the malls near the hotel."
   },
   {
    "id": "d29",

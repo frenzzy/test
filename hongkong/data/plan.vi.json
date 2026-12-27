@@ -1,5 +1,5 @@
 {
- "version": "2026-12-25f",
+ "version": "2026-12-27a",
  "days": [
   {
    "id": "d24",
@@ -177,6 +177,76 @@
    "w": "CN",
    "iso": "2026-12-27",
    "city": "hk",
+   "cover": "peak",
+   "t": "Đỉnh Victoria Peak",
+   "sum": "Ngày nắng trên Peak: làng Giáng sinh, đi dạo Lugard Road và ngắm hoàng hôn trên vịnh.",
+   "items": [
+    {
+     "t": "13:45",
+     "pid": "peak",
+     "txt": "Đỉnh Peak. Làng Giáng sinh ở Peak Road Garden (12:00–21:00): cây thông 8 m, các gian nhà gỗ bán đồ ăn và quà"
+    },
+    {
+     "t": "14:15",
+     "pid": "",
+     "txt": "Ăn trưa trên đỉnh: Peak Pizza, Shake Shack hoặc Bubba Gump có view"
+    },
+    {
+     "t": "15:15",
+     "pid": "",
+     "txt": "Lugard Road: đường bằng phẳng từ Peak Tower, khoảng 20 phút là tới điểm ngắm vịnh miễn phí. Quay lại đường cũ hoặc đi hết vòng 3,5 km, có trẻ em thì khoảng 1,5 giờ"
+    },
+    {
+     "t": "16:45",
+     "pid": "",
+     "txt": "Sân chơi Mount Austin hoặc khu vui chơi trong Peak Galleria"
+    },
+    {
+     "t": "17:30",
+     "pid": "",
+     "txt": "Hoàng hôn khoảng 17:45 và ánh đèn thành phố. Tùy thích: Sky Terrace 428, người lớn HK$80, trẻ em HK$50"
+    },
+    {
+     "t": "18:15",
+     "pid": "",
+     "txt": "Xuống Central bằng xe buýt 15 hoặc minibus xanh số 1, khoảng 30–40 phút"
+    },
+    {
+     "t": "19:00",
+     "pid": "maks",
+     "txt": "Ăn tối tùy chọn: Mak's Noodle, mì hoành thánh, cách bến cuối xe buýt khoảng 10 phút đi bộ"
+    },
+    {
+     "t": "19:45",
+     "pid": "dingding",
+     "txt": "Tùy thích, nếu còn sức: tàu điện Ding Ding qua Central, 20–30 phút. Người lớn HK$3,3, trẻ em HK$1,6"
+    },
+    {
+     "t": "20:15",
+     "pid": "dorsett",
+     "txt": "Về khách sạn bằng tàu điện ngầm từ Central, khoảng 30 phút"
+    }
+   ],
+   "food": [
+    "peakpizza",
+    "shakepeak",
+    "bubba",
+    "falcone",
+    "maks",
+    "pizzaproj",
+    "thwcen",
+    "pici",
+    "shakeifc"
+   ],
+   "tip": "Trời quang, trên đỉnh buổi chiều khoảng 12 °C, tối 8–9 °C: mang áo khoác và mũ. Sau hoàng hôn hàng chờ Peak Tram đi xuống thường dài, đi xe buýt hoặc minibus tiện hơn.",
+   "rain": "Trời sương mù hoặc mưa thì lên Peak không đáng: nghỉ ngơi trong nhà, các trung tâm thương mại gần khách sạn."
+  },
+  {
+   "id": "d28",
+   "d": "28.12",
+   "w": "T2",
+   "iso": "2026-12-28",
+   "city": "hk",
    "cover": "ocean",
    "t": "Ocean Park",
    "sum": "Cả ngày ở công viên: gấu trúc, chim cánh cụt, thủy cung, cáp treo trên biển.",
@@ -202,9 +272,9 @@
      "txt": "Cáp treo lên The Summit (sau bữa trưa đỡ đông hơn): chim cánh cụt ở Polar Adventure, Arctic Blast (trẻ cao từ 121 cm chơi được). Xuống bằng tàu Ocean Express"
     },
     {
-     "t": "17:30",
+     "t": "17:00",
      "pid": "",
-     "txt": "Ăn tối ở The Southside (một ga): N+ Burger hoặc Chef's Cuts, về khách sạn khoảng 45 phút"
+     "txt": "Ăn tối ở The Southside (một ga): N+ Burger hoặc Chef's Cuts, về khách sạn khoảng 45 phút. Chuẩn bị cho Disney: liên kết vé và DPA trong app, kiểm tra giờ mở cửa công viên"
     }
    ],
    "food": [
@@ -214,80 +284,8 @@
     "nplus",
     "chefscuts"
    ],
-   "tip": "Vé: người lớn HK$538, trẻ em HK$269, trên Klook thường rẻ hơn HK$20–60. Giờ mở cửa ngày 27.12 xem hôm trước trong Daily Schedule trên trang của công viên (tháng 12 năm 2025 là 10:00–19:00). Dự báo 27.12: nắng, 9–15 °C, buổi sáng có gió. Gió có thể làm cáp treo ngừng chạy, khi đó lên bằng tàu Ocean Express.",
+   "tip": "Vé: người lớn HK$538, trẻ em HK$269, trên Klook thường rẻ hơn HK$20–60. Theo Google, thứ Hai mở cửa 10:00–18:30; tối 27.12 kiểm tra Daily Schedule trên trang của công viên. Dự báo 28.12: 12–17 °C, sáng quang và lạnh, sau đó nhiều mây, không mưa. Nếu cáp treo ngừng chạy thì lên bằng tàu Ocean Express.",
    "rain": "Ocean Park khi mưa: Grand Aquarium, gấu trúc, chim cánh cụt đều trong nhà. Cáp treo có thể ngừng chạy, khi đó lên núi bằng tàu Ocean Express."
-  },
-  {
-   "id": "d28",
-   "d": "28.12",
-   "w": "T2",
-   "iso": "2026-12-28",
-   "city": "hk",
-   "cover": "peak",
-   "t": "Đỉnh Peak và tàu điện Ding Ding",
-   "sum": "Buổi sáng nắng trên Peak, ăn trưa trên đó, xuống bằng xe buýt rồi đi tàu điện Ding Ding. Chiều về khách sạn — mai đi Disneyland.",
-   "items": [
-    {
-     "t": "8:45",
-     "pid": "dorsett",
-     "txt": "Tàu điện ngầm đến Central (không đổi tuyến, khoảng 30 phút), cửa J2, rồi đi bộ 10–15 phút đến Garden Road"
-    },
-    {
-     "t": "9:30",
-     "pid": "peaktram",
-     "txt": "Lên Peak Tram khi hàng chờ còn ngắn. Mua trước online vé combo kèm Sky Terrace"
-    },
-    {
-     "t": "10:00",
-     "pid": "peak",
-     "txt": "Sky Terrace 428 và đi dạo vòng quanh đỉnh Peak. Nên đi buổi sáng: dự báo về sau nhiều mây"
-    },
-    {
-     "t": "11:45",
-     "pid": "",
-     "txt": "Ăn trưa trên đỉnh: Shake Shack, Peak Pizza hoặc Bubba Gump (từ 12:00)"
-    },
-    {
-     "t": "13:00",
-     "pid": "",
-     "txt": "Xuống Central bằng xe buýt 15 hoặc minibus xanh số 1, khoảng 30–40 phút"
-    },
-    {
-     "t": "13:40",
-     "pid": "maks",
-     "txt": "Ăn trưa tùy chọn nếu chưa ăn trên đỉnh: Mak's Noodle, mì hoành thánh. Cách bến cuối xe buýt khoảng 10 phút đi bộ, gần thang cuốn Mid-Levels"
-    },
-    {
-     "t": "14:15",
-     "pid": "dingding",
-     "txt": "Tàu điện Ding Ding qua Central, 20–30 phút. Tầng trên, hàng đầu. Người lớn HK$3,3, trẻ em HK$1,6"
-    },
-    {
-     "t": "15:00",
-     "pid": "escalator",
-     "txt": "Tùy thích, nếu còn sức: thang cuốn Mid-Levels và ăn xế ở SoHo"
-    },
-    {
-     "t": "15:45",
-     "pid": "dorsett",
-     "txt": "Về khách sạn bằng tàu điện ngầm từ Central. Ăn tối sớm gần khách sạn: Shake Shack ở Metroplaza (có xe đưa đón của khách sạn). Chuẩn bị cho Disney: liên kết vé và DPA trong app, kiểm tra giờ mở cửa công viên"
-    }
-   ],
-   "food": [
-    "maks",
-    "shakepeak",
-    "peakpizza",
-    "bubba",
-    "falcone",
-    "pizzaproj",
-    "thwcen",
-    "pici",
-    "shakeifc",
-    "shakemp",
-    "feather"
-   ],
-   "tip": "Trên Peak lạnh hơn dưới phố 3–4 °C (dưới phố 12–17 °C): mang áo khoác và mũ. Nếu muốn nhẹ nhàng hơn, thay Peak bằng điểm ngắm cảnh Braemar Hill: tàu điện ngầm đến Tin Hau, minibus 49M và 10–15 phút đường mòn.",
-   "rain": "Trời sương mù hoặc mưa thì lên Peak không đáng: nghỉ ngơi trong nhà, các trung tâm thương mại gần khách sạn."
   },
   {
    "id": "d29",

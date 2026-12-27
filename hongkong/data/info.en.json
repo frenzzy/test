@@ -49,9 +49,9 @@
   {
    "h": "Weather and what to pack",
    "li": [
-    "Forecast as of the evening of 25.12: 26.12 — 11–14 °C with strong wind, 27.12 — 9–15 °C, 28.12 — 12–17 °C, 29.12 — 16–21 °C.",
+    "Forecast as of 27.12: 28.12 — 12–17 °C, clear in the morning, cloudy later; 29.12 — 16–20 °C, light rain possible in the morning and evening; 30.12 — 19–22 °C.",
     "In Shenzhen on 30–31.12: 24–25 °C by day, about 15 °C at night. It cools to 7 °C by the night of 01.01, and 02.01 is 5–15 °C. A forecast this far ahead may still change.",
-    "On 28.12 the Peak is 3–4 °C colder than the city: warm jacket, hat and gloves, especially for the kids. On 26.12 the wind is cold by the water and on the ferry.",
+    "The Peak is 3–4 °C colder than the city, 8–9 °C on the evening of 27.12: warm jacket, hat and gloves, especially for the kids.",
     "Dress in layers: T-shirt, sweater or fleece, windproof jacket. Long trousers, comfortable closed shoes, a small umbrella.",
     "The temperature shown for each day updates by itself: Hong Kong from the Hong Kong Observatory, Shenzhen from Open-Meteo."
    ]
@@ -129,7 +129,7 @@
   {
    "id": "arrival",
    "when": "by 30.12",
-   "txt": "Online China arrival card for each person (available online since 20.11.2025, saves time at the border) — the National Immigration Administration app or website. Fill it in on 28.12 (a quiet day)"
+   "txt": "Online China arrival card for each person (available online since 20.11.2025, saves time at the border) — the National Immigration Administration app or website. Fill it in on the evening of 28.12"
   },
   {
    "id": "hotelok",
@@ -137,14 +137,9 @@
    "txt": "Message the Qiuguo hotel on Trip.com to confirm they accept foreigners with passports"
   },
   {
-   "id": "peak",
-   "when": "by 28.12",
-   "txt": "Peak Tram + Sky Terrace for 28.12 (combo HK$182 / child HK$118): online or on Klook, be at the tram by 9:30"
-  },
-  {
    "id": "tickets",
-   "when": "now",
-   "txt": "Ocean Park on 27.12 (Klook)"
+   "when": "27.12",
+   "txt": "Ocean Park on 28.12 (Klook)"
   },
   {
    "id": "esim",
@@ -173,8 +168,8 @@
   },
   {
    "id": "ocean",
-   "when": "26.12",
-   "txt": "Ocean Park hours for 27.12: Daily Schedule on the park's website"
+   "when": "27.12",
+   "txt": "Ocean Park hours for 28.12: Daily Schedule on the park's website"
   },
   {
    "id": "disneyapp",
