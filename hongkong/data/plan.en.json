@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27c",
+ "version": "2027-01-01a",
  "days": [
   {
    "id": "d24",
@@ -457,6 +457,11 @@
      "txt": "Optional: Shenzhen Bay Park, 15 minutes by DiDi (kids' bikes at the 山海驿 stations). Or straight back to the hotel"
     },
     {
+     "t": "14:30",
+     "pid": "melandup",
+     "txt": "Optional, instead of the park and the rest: Meland Club at Upper Hills, 2–3 hours: a maze, a long slide, a climbing wall. It is close to Lianhuashan. For something nearer the hotel — Meland at Link CentralWalk"
+    },
+    {
      "t": "15:30",
      "pid": "qiuguo",
      "txt": "Rest at the hotel"
@@ -483,7 +488,7 @@
     "gagacoco"
    ],
    "tip": "The fountain by the liner in Sea World on 1.01 runs every 30 minutes from 19:00 to 21:30. If you stay in Shekou, you can skip the light show. Instead of Shekou you can visit the Science Museum in Guangming: on 1.01 it is open 09:30–17:00, ¥50, tickets in a WeChat mini-program 6 days ahead.",
-   "rain": "Shenzhen Bay MixC (DADO is there), COCO Park or the Science Museum in Guangming."
+   "rain": "Shenzhen Bay MixC (DADO is there), COCO Park or the Science Museum in Guangming. Or the Meland indoor playground: Upper Hills or Link CentralWalk."
   },
   {
    "id": "d02",

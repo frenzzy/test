@@ -1,5 +1,5 @@
 {
- "version": "2026-12-27c",
+ "version": "2027-01-01a",
  "days": [
   {
    "id": "d24",
@@ -457,6 +457,11 @@
      "txt": "Tùy chọn: Công viên Vịnh Thâm Quyến, 15 phút đi DiDi (có xe đạp trẻ em ở các trạm «山海驿»). Hoặc về thẳng khách sạn"
     },
     {
+     "t": "14:30",
+     "pid": "melandup",
+     "txt": "Tùy chọn, thay cho công viên và nghỉ ngơi: Meland Club ở Upper Hills, 2–3 giờ: mê cung, cầu trượt dài, tường leo núi. Gần Lianhuashan. Muốn gần khách sạn hơn — Meland ở Link CentralWalk"
+    },
+    {
      "t": "15:30",
      "pid": "qiuguo",
      "txt": "Nghỉ ở khách sạn"
@@ -483,7 +488,7 @@
     "gagacoco"
    ],
    "tip": "Đài phun nước cạnh con tàu ở Sea World ngày 1.01 chạy mỗi 30 phút từ 19:00 đến 21:30 — nếu ở lại Shekou thì có thể bỏ show ánh sáng. Thay cho Shekou có thể đến Bảo tàng Khoa học ở Guangming: ngày 1.01 mở 09:30–17:00, ¥50, vé mua qua mini-program WeChat trước 6 ngày.",
-   "rain": "Shenzhen Bay MixC (có DADO), COCO Park hoặc Bảo tàng Khoa học ở Guangming."
+   "rain": "Shenzhen Bay MixC (có DADO), COCO Park hoặc Bảo tàng Khoa học ở Guangming. Hoặc khu vui chơi trong nhà Meland: Upper Hills hoặc Link CentralWalk."
   },
   {
    "id": "d02",

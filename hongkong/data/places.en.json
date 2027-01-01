@@ -1283,7 +1283,7 @@
   "note": "A waterfront with restaurants, a water show, the Nickelodeon Playtime indoor playground.",
   "kind": "sight",
   "short": "OCT Harbour",
-  "price": "Nickelodeon Playtime: price not found (roughly ¥150–250 per child).",
+  "price": "Nickelodeon Playtime: 2 adults + 1 child ¥188–241 on promo deals, from about ¥390 on Trip.com.",
   "tips": [
    "Nickelodeon Playtime: 10:00–21:00, Tuesdays until 20:00.",
    "Water show \"深蓝秘境\" at 20:00, entry from 19:25 — not verified.",
@@ -4317,6 +4317,87 @@
     "f": "img/carnival/0.jpg",
     "src": "Google Maps (visitors’ and owners’ photos)"
    }
+  ]
+ },
+ {
+  "id": "melandup",
+  "n": "Meland Club — Upper Hills",
+  "short": "Meland Upper Hills",
+  "zh": "MELAND CLUB 深业上城店",
+  "lat": 22.55863,
+  "lon": 114.06608,
+  "city": "sz",
+  "kind": "sight",
+  "address": "皇岗路5001号 深业上城 L3 T3001",
+  "phone": "+86 755 2394 7165",
+  "rating": "4.4",
+  "reviews": "87",
+  "gmaps": "https://www.google.com/maps/place/Shum+Yip+Upperhills+Tower+1/@22.5559377,114.0712096,17z/data=!4m6!3m5!1s0x3403f4682f8eedf9:0x6c76f50970154082!8m2!3d22.5559377!4d114.0712096!16s%2Fg%2F11jh6fv5y5",
+  "q": "深业上城 深圳",
+  "note": "The best option near the hotel: 6 km, about 15 minutes by taxi. A big indoor playground (4,000–6,000 m² depending on the source): a maze, a long spiral slide, a climbing wall, a ball pool, a pretend city of jobs.",
+  "price": "About ¥200 for 1 adult + 1 child, about ¥90 per extra adult.",
+  "dur": "2–3 h",
+  "kids": "Great for a 6-year-old: climbing, slides, role play.",
+  "tips": [
+   "10:00–21:00 on Trip.com; another site says until 20:00 — call first.",
+   "Usually single entry: once you leave, you are done. Eat beforehand.",
+   "Non-slip socks are needed for children and adults; about ¥5 a pair on site.",
+   "Undated reviews: the climbing area was under maintenance, the big slide runs in time slots. Ask at the entrance.",
+   "Prices converted from HK$; holiday surcharge not checked."
+  ]
+ },
+ {
+  "id": "melandcw",
+  "n": "Meland — Link CentralWalk",
+  "short": "Meland CentralWalk",
+  "zh": "MELAND 福田领展中心城店",
+  "lat": 22.53895,
+  "lon": 114.05443,
+  "city": "sz",
+  "kind": "extra",
+  "address": "福华一路3号 领展中心城 L1 RUG064A",
+  "phone": "+86 191 2932 9029",
+  "rating": "4.3",
+  "reviews": "43",
+  "gmaps": "https://www.google.com/maps/place/Yijing+Central+Walk/@22.536237,114.059542,17z/data=!4m6!3m5!1s0x3403f41af66bd05b:0x4c2559e3ed87abb4!8m2!3d22.536237!4d114.059542!16s%2Fg%2F1tf2z_0q",
+  "q": "Yijing Central Walk Shenzhen",
+  "note": "The closest to the hotel: 3.5 km, about 10 minutes by taxi; Convention & Exhibition Center metro. Smaller and older: one floor, a multi-level maze, a slide, a climbing wall, sand.",
+  "price": "About ¥155 for 1 adult + 1 child, about ¥40 per extra adult.",
+  "dur": "2–3 h",
+  "kids": "Fine for a 6-year-old, 1.5–2 hours.",
+  "tips": [
+   "10:00–21:00.",
+   "Usually single entry: once you leave, you are done. Eat beforehand.",
+   "Non-slip socks are needed for children and adults; about ¥5 a pair on site.",
+   "Reviews: quiet before 14:00, packed after 16:00 and on weekends.",
+   "Prices converted from HK$; holiday surcharge not checked."
+  ]
+ },
+ {
+  "id": "melandmixc",
+  "n": "Meland Club — MixC World",
+  "short": "Meland MixC World",
+  "zh": "MELAND CLUB 万象天地店",
+  "lat": 22.54481,
+  "lon": 113.95081,
+  "city": "sz",
+  "kind": "extra",
+  "address": "深南大道9668号 万象天地 3层 SL382",
+  "phone": "+86 755 2691 4479",
+  "rating": "4.5",
+  "reviews": "92",
+  "gmaps": "https://www.google.com/maps/place/%E8%90%AC%E8%B1%A1%E5%A4%A9%E5%9C%B0/@22.5418178,113.9557052,17z/data=!4m6!3m5!1s0x3403f17cc631d087:0x1966035930dc61f1!8m2!3d22.5418178!4d113.9557052!16s%2Fg%2F11fgkc0zl3",
+  "q": "万象天地 深圳",
+  "note": "The highest rating of the three, but farther: 15 km, 25–30 minutes by taxi; High-Tech Park metro (高新园), exit A. A pretend city of jobs, a maze, a ball pool, a sports zone.",
+  "price": "About ¥200 for 1 adult + 1 child, about ¥90 per extra adult.",
+  "dur": "2–3 h",
+  "kids": "Great for a 6-year-old, especially the sports zone.",
+  "tips": [
+   "10:00–21:00.",
+   "Usually single entry: once you leave, you are done. Eat beforehand.",
+   "Non-slip socks are needed for children and adults; about ¥5 a pair on site.",
+   "Busy on weekend afternoons.",
+   "Prices converted from HK$; holiday surcharge not checked."
   ]
  }
 ]

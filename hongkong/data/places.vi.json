@@ -1283,7 +1283,7 @@
   "note": "Bờ vịnh có nhà hàng, show nhạc nước, khu vui chơi trong nhà Nickelodeon Playtime.",
   "kind": "sight",
   "short": "OCT Harbour",
-  "price": "Nickelodeon Playtime: chưa tìm thấy giá (tham khảo ¥150–250 mỗi bé).",
+  "price": "Nickelodeon Playtime: 2 người lớn + 1 bé ¥188–241 theo khuyến mãi, trên Trip.com từ khoảng ¥390.",
   "tips": [
    "Nickelodeon Playtime: 10:00–21:00, thứ Ba đến 20:00.",
    "Show nước \"深蓝秘境\" lúc 20:00, vào từ 19:25 — chưa kiểm tra thông tin.",
@@ -4317,6 +4317,87 @@
     "f": "img/carnival/0.jpg",
     "src": "Google Maps (ảnh của khách và chủ địa điểm)"
    }
+  ]
+ },
+ {
+  "id": "melandup",
+  "n": "Meland Club — Upper Hills",
+  "short": "Meland Upper Hills",
+  "zh": "MELAND CLUB 深业上城店",
+  "lat": 22.55863,
+  "lon": 114.06608,
+  "city": "sz",
+  "kind": "sight",
+  "address": "皇岗路5001号 深业上城 L3 T3001",
+  "phone": "+86 755 2394 7165",
+  "rating": "4.4",
+  "reviews": "87",
+  "gmaps": "https://www.google.com/maps/place/Shum+Yip+Upperhills+Tower+1/@22.5559377,114.0712096,17z/data=!4m6!3m5!1s0x3403f4682f8eedf9:0x6c76f50970154082!8m2!3d22.5559377!4d114.0712096!16s%2Fg%2F11jh6fv5y5",
+  "q": "深业上城 深圳",
+  "note": "Lựa chọn tốt nhất gần khách sạn: 6 km, khoảng 15 phút đi taxi. Khu vui chơi trong nhà rộng (4.000–6.000 m² tùy nguồn): mê cung, cầu trượt xoắn dài, tường leo núi, bể bóng, thành phố nghề nghiệp.",
+  "price": "Khoảng ¥200 cho 1 người lớn + 1 bé, thêm người lớn khoảng ¥90.",
+  "dur": "2–3 giờ",
+  "kids": "Rất hợp với bé 6 tuổi: leo trèo, cầu trượt, nhập vai nghề nghiệp.",
+  "tips": [
+   "10:00–21:00 theo Trip.com; trang khác ghi đến 20:00 — nên gọi trước.",
+   "Thường chỉ vào một lần: ra ngoài là hết lượt. Nên ăn trước.",
+   "Trẻ em và người lớn đều cần tất chống trượt; mua tại chỗ khoảng ¥5 một đôi.",
+   "Đánh giá không ghi ngày: khu leo núi từng bảo trì, cầu trượt lớn chạy theo khung giờ. Hỏi ở cửa vào.",
+   "Giá quy đổi từ HK$; chưa kiểm tra phụ thu ngày lễ."
+  ]
+ },
+ {
+  "id": "melandcw",
+  "n": "Meland — Link CentralWalk",
+  "short": "Meland CentralWalk",
+  "zh": "MELAND 福田领展中心城店",
+  "lat": 22.53895,
+  "lon": 114.05443,
+  "city": "sz",
+  "kind": "extra",
+  "address": "福华一路3号 领展中心城 L1 RUG064A",
+  "phone": "+86 191 2932 9029",
+  "rating": "4.3",
+  "reviews": "43",
+  "gmaps": "https://www.google.com/maps/place/Yijing+Central+Walk/@22.536237,114.059542,17z/data=!4m6!3m5!1s0x3403f41af66bd05b:0x4c2559e3ed87abb4!8m2!3d22.536237!4d114.059542!16s%2Fg%2F1tf2z_0q",
+  "q": "Yijing Central Walk Shenzhen",
+  "note": "Gần khách sạn nhất: 3,5 km, khoảng 10 phút đi taxi; ga Convention & Exhibition Center. Nhỏ và cũ hơn: một tầng, mê cung nhiều tầng, cầu trượt, tường leo núi, khu cát.",
+  "price": "Khoảng ¥155 cho 1 người lớn + 1 bé, thêm người lớn khoảng ¥40.",
+  "dur": "2–3 giờ",
+  "kids": "Phù hợp với bé 6 tuổi, chơi 1,5–2 giờ.",
+  "tips": [
+   "10:00–21:00.",
+   "Thường chỉ vào một lần: ra ngoài là hết lượt. Nên ăn trước.",
+   "Trẻ em và người lớn đều cần tất chống trượt; mua tại chỗ khoảng ¥5 một đôi.",
+   "Theo đánh giá: trước 14:00 vắng, sau 16:00 và cuối tuần rất đông.",
+   "Giá quy đổi từ HK$; chưa kiểm tra phụ thu ngày lễ."
+  ]
+ },
+ {
+  "id": "melandmixc",
+  "n": "Meland Club — MixC World",
+  "short": "Meland MixC World",
+  "zh": "MELAND CLUB 万象天地店",
+  "lat": 22.54481,
+  "lon": 113.95081,
+  "city": "sz",
+  "kind": "extra",
+  "address": "深南大道9668号 万象天地 3层 SL382",
+  "phone": "+86 755 2691 4479",
+  "rating": "4.5",
+  "reviews": "92",
+  "gmaps": "https://www.google.com/maps/place/%E8%90%AC%E8%B1%A1%E5%A4%A9%E5%9C%B0/@22.5418178,113.9557052,17z/data=!4m6!3m5!1s0x3403f17cc631d087:0x1966035930dc61f1!8m2!3d22.5418178!4d113.9557052!16s%2Fg%2F11fgkc0zl3",
+  "q": "万象天地 深圳",
+  "note": "Điểm đánh giá cao nhất trong ba nơi nhưng xa hơn: 15 km, 25–30 phút đi taxi; ga High-Tech Park (高新园), lối ra A. Thành phố nghề nghiệp, mê cung, bể bóng, khu thể thao.",
+  "price": "Khoảng ¥200 cho 1 người lớn + 1 bé, thêm người lớn khoảng ¥90.",
+  "dur": "2–3 giờ",
+  "kids": "Rất hợp với bé 6 tuổi, nhất là khu thể thao.",
+  "tips": [
+   "10:00–21:00.",
+   "Thường chỉ vào một lần: ra ngoài là hết lượt. Nên ăn trước.",
+   "Trẻ em và người lớn đều cần tất chống trượt; mua tại chỗ khoảng ¥5 một đôi.",
+   "Chiều cuối tuần đông.",
+   "Giá quy đổi từ HK$; chưa kiểm tra phụ thu ngày lễ."
   ]
  }
 ]
